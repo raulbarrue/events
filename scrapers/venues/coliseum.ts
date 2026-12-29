@@ -4,8 +4,8 @@ import { makeId, cleanText, londonIso, finalise } from "../lib/util.js";
 import * as cheerio from "cheerio";
 import pLimit from "p-limit";
 
-// Sources: eno.org for English National Opera; londoncoliseum.org (same page template) for English National Ballet.
-// Musicals, concerts, visiting companies and other hires at the Coliseum are deliberately left out.
+// Sources: eno.org for English National Opera; londoncoliseum.org (same page template) for English National Ballet
+// and visiting ballet/opera companies. Musicals, concerts and other hires are deliberately left out.
 const LIST = "https://www.eno.org/whats-on/";
 const COLISEUM_LIST = "https://londoncoliseum.org/whats-on/";
 const ENB = "English National Ballet";
@@ -31,18 +31,26 @@ function calendar(html: string): { raw_date: string; availability?: string }[] {
   return [];
 }
 
-async function scrapeEvent(url: string, company: "English National Opera" | typeof ENB): Promise<Event | null> {
+async function scrapeEvent(url: string, source: "eno" | "hall"): Promise<Event | null> {
   const html = await get(url);
   const $ = cheerio.load(html);
-  const ballet = company === ENB;
-  const surtitle = squash($("h1.page-header__heading").first().prevAll(".surtitle").text());
-  if (ballet) {
-    if (surtitle !== ENB) return null;
-  } else if (squash($(".event-title__venue-location").first().text()) !== "London Coliseum") {
-    return null; // ENO also presents work elsewhere (Southbank, Manchester).
-  }
   const title = squash($("h1.page-header__heading").last().text());
   if (!title || /relaxed|schools|abracadopera|tour|talk|workshop/i.test(title)) return null;
+  const surtitle = squash($("h1.page-header__heading").first().prevAll(".surtitle").text());
+
+  let genre: "opera" | "ballet" = "opera";
+  let company: string | undefined = "English National Opera";
+  if (source === "eno") {
+    // ENO also presents work elsewhere (Southbank, Manchester).
+    if (squash($(".event-title__venue-location").first().text()) !== "London Coliseum") return null;
+  } else {
+    const headline = `${title} ${surtitle} ${squash($(".main-content__intro").first().text())}`;
+    if (/musical|concert|\brock\b/i.test(`${url} ${headline}`)) return null;
+    if (/\bballet\b/i.test(headline)) genre = "ballet";
+    else if (!/\bopera\b/i.test(headline)) return null;
+    company = surtitle || undefined;
+  }
+  const ballet = genre === "ballet";
 
   const performances: Performance[] = calendar(html).map((c) => {
     const [d, t] = c.raw_date.split(" ");
@@ -88,8 +96,8 @@ async function scrapeEvent(url: string, company: "English National Opera" | type
     id: makeId("coliseum", new URL(url).pathname.split("/").filter(Boolean).pop()!),
     venueId: "coliseum",
     title,
-    subtitle: (ballet ? strap : surtitle || strap) || undefined,
-    genre: ballet ? "ballet" : "opera",
+    subtitle: (company === ENB ? strap : surtitle || strap) || undefined,
+    genre,
     space: undefined,
     company,
     people: [...new Set(people)].slice(0, 8),
@@ -114,11 +122,14 @@ const scraper: Scraper = {
   venueId: "coliseum",
   async scrape() {
     const eno = await eventLinks(LIST, "https://www.eno.org/events/");
-    const hall = await eventLinks(COLISEUM_LIST, "https://londoncoliseum.org/events/");
+    // ENO productions also appear on the hall's own list; take those from eno.org only.
+    const slug = (u: string) => new URL(u).pathname;
+    const enoSlugs = new Set(eno.map(slug));
+    const hall = (await eventLinks(COLISEUM_LIST, "https://londoncoliseum.org/events/")).filter((u) => !enoSlugs.has(slug(u)));
     const limit = pLimit(3);
     const events = await Promise.all([
-      ...eno.map((u) => limit(() => scrapeEvent(u, "English National Opera"))),
-      ...hall.map((u) => limit(() => scrapeEvent(u, ENB))),
+      ...eno.map((u) => limit(() => scrapeEvent(u, "eno"))),
+      ...hall.map((u) => limit(() => scrapeEvent(u, "hall"))),
     ]);
     return events.filter((e): e is Event => e !== null);
   },

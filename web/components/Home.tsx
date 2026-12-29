@@ -9,6 +9,7 @@ import { EventCard, Grid, GridSkeleton } from "./EventCard";
 import { FilterSheet } from "./FilterSheet";
 import { GenreChips } from "./GenreChips";
 import { Sliders } from "./Icons";
+import { NotListed } from "./NotListed";
 
 const PAGE = 30;
 
@@ -102,6 +103,7 @@ export function Home() {
             {tbaOpen && <div className="mt-3"><Grid>{tba.map((e) => <EventCard key={e.id} event={e} today={today} />)}</Grid></div>}
           </details>
         )}
+        <NotListed filters={f} />
       </div>
       <FilterSheet open={sheet} filters={f} count={total} onChange={update} onClear={clear} onClose={() => setSheet(false)} />
     </>

@@ -24,9 +24,18 @@ export default async function Page({ params }: Props) {
       <p className="text-muted">{venue.area}</p>
       <div className="my-4 flex flex-wrap gap-2">
         <a className="btn !justify-start py-2 text-left" href={mapsUrl(venue)} target="_blank" rel="noopener noreferrer"><Pin className="shrink-0" /> {venue.address}</a>
-        <a className="btn" href={venue.url} target="_blank" rel="noopener noreferrer">Venue website <Out /></a>
+        {!venue.notCovered && (
+          <a className="btn" href={venue.whatsOn} target="_blank" rel="noopener noreferrer">Venue website <Out /></a>
+        )}
       </div>
-      <h2 className="section mt-6">Coming up</h2>
+      {venue.notCovered && (
+        <div className="card mt-6 p-5">
+          <p>We can&apos;t list this venue automatically yet — see what&apos;s on at {venue.name}.</p>
+          <a className="btn btn-primary mt-4 w-full sm:w-auto" href={venue.whatsOn} target="_blank" rel="noopener noreferrer">
+            Check their listings <Out />
+          </a>
+        </div>
+      )}
       <VenueEvents venueId={venue.id} />
     </div>
   );

@@ -1,21 +1,13 @@
 {
-  "generatedAt": "2026-12-29T12:16:42.695Z",
+  "generatedAt": "2026-12-29T12:17:12.890Z",
   "report": {
-    "bridge": {
-      "ok": true,
-      "events": 1,
-      "withPerformances": 0,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 127
-    },
-    "globe": {
+    "coliseum": {
       "ok": true,
       "events": 7,
       "withPerformances": 7,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 317
+      "ms": 629
     }
   }
 }

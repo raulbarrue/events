@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T12:16:42.679Z",
+ "generatedAt": "2026-12-29T12:17:12.886Z",
  "events": [
   {
    "id": "old-vic--a-christmas-carol-2026",
@@ -696,6 +696,100 @@
    ]
   },
   {
+   "id": "coliseum--nutcracker-2026",
+   "venueId": "coliseum",
+   "title": "Nutcracker",
+   "subtitle": "The magical Christmas tradition for all the family!",
+   "genre": "ballet",
+   "company": "English National Ballet",
+   "people": [
+    "Aaron S. Watkin",
+    "Arielle Smith",
+    "Pyotr Ilyich Tchaikovsky"
+   ],
+   "description": "This festive season, join Clara on a fantastical adventure where anything is possible. Embark on a journey full of delight and wonder as English National Ballet brings Nutcracker to life with over 100 dancers and musicians. It’s Christmas Eve in Edwardian London. Clara and her mother are shopping at Drosselmeyer’s Sweets & Delights Emporium where she meets an enchanted Nutcracker doll. They take home liquorice all-sorts, nougat, marzipan and of course, sugarplums, to delight their party guests.",
+   "image": "https://londoncoliseum.org/wp-content/uploads/2025/05/NUTCRACKER_FINAL_SCENE_RGB_2100x1000.jpg",
+   "url": "https://londoncoliseum.org/events/nutcracker-2026/",
+   "performances": [
+    {
+     "start": "2026-12-29T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2026-12-29T19:30:00+00:00",
+     "status": "soldout"
+    },
+    {
+     "start": "2026-12-30T14:30:00+00:00",
+     "status": "soldout"
+    },
+    {
+     "start": "2026-12-30T19:30:00+00:00",
+     "status": "soldout"
+    },
+    {
+     "start": "2026-12-31T13:30:00+00:00",
+     "status": "soldout"
+    },
+    {
+     "start": "2027-01-02T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-02T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-03T13:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-03T18:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-05T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-06T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-07T13:30:00+00:00",
+     "status": "limited",
+     "note": "Relaxed Performance"
+    },
+    {
+     "start": "2027-01-07T18:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-08T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-09T14:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-09T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-10T13:00:00+00:00",
+     "status": "limited"
+    }
+   ],
+   "runStart": "2026-12-29",
+   "runEnd": "2027-01-10",
+   "priceMin": 27.25,
+   "tags": [
+    "relaxed",
+    "family"
+   ]
+  },
+  {
    "id": "barbican--rachmaninovs-2nd-piano-concerto",
    "venueId": "barbican",
    "title": "Rachmaninov’s 2nd Piano Concerto",
@@ -1281,6 +1375,82 @@
    "runStart": "2027-01-14",
    "runEnd": "2027-03-13",
    "tags": []
+  },
+  {
+   "id": "coliseum--romeo-juliet",
+   "venueId": "coliseum",
+   "title": "Romeo & Juliet",
+   "subtitle": "One of the greatest love stories ever told.",
+   "genre": "ballet",
+   "company": "English National Ballet",
+   "people": [
+    "Rudolf Nureyev",
+    "Sergei Prokofiev"
+   ],
+   "description": "Irresistible attraction, all-consuming passion, tragic consequences: Shakespeare’s heartbreaking tale is reimagined in a ballet that is “as vital, as alive and as stirring as can be” (The Telegraph ★★★★★). Renaissance Italy, city of Verona. Tensions run high between the Montagues and the Capulets as the families stand on the brink of violence. Against the backdrop of simmering hatred, fate intervenes: love blooms across the divide. Romeo Montague and Juliet Capulet fall desperately in love.",
+   "image": "https://londoncoliseum.org/wp-content/uploads/2026/02/Romeo-and-Juliet-2000x1000-1.jpg",
+   "url": "https://londoncoliseum.org/events/romeo-juliet/",
+   "performances": [
+    {
+     "start": "2027-01-14T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-15T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-16T14:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-16T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-17T14:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-19T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-20T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-21T14:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-21T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-22T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-23T14:00:00+00:00",
+     "status": "limited",
+     "note": "Audio Described"
+    },
+    {
+     "start": "2027-01-23T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-24T13:00:00+00:00",
+     "status": "limited"
+    }
+   ],
+   "runStart": "2027-01-14",
+   "runEnd": "2027-01-24",
+   "priceMin": 27.25,
+   "tags": [
+    "audio-described"
+   ]
   },
   {
    "id": "lso-st-lukes--dutch-masters-lucie-horsch-15-jan-27",
@@ -2747,6 +2917,91 @@
    "tags": []
   },
   {
+   "id": "coliseum--la-traviata",
+   "venueId": "coliseum",
+   "title": "La traviata",
+   "subtitle": "Verdi",
+   "genre": "opera",
+   "company": "English National Opera",
+   "people": [
+    "Kevin John Edusei",
+    "Peter Konwitschny",
+    "Néstor Bayona",
+    "Alison Langer",
+    "Elin Pritchard",
+    "Egor Zhuravskii",
+    "David Stout",
+    "Bethany Horak-Hallett"
+   ],
+   "description": "A timeless story of love, society’s demands and impossible choices. Peter Konwitschny’s Olivier Award-nominated production of La traviata strips the story back to its core, capturing the raw intensity of all-consuming love and tragedy.",
+   "image": "https://www.eno.org/wp-content/uploads/2026/04/WEB-HERO-2000x1000_S2627_06_Latraviata_v2.jpg",
+   "url": "https://www.eno.org/events/la-traviata/",
+   "performances": [
+    {
+     "start": "2027-02-03T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-02-06T18:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-02-10T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-02-12T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-02-17T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-02-19T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-02-22T19:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-02-24T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-02-27T18:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-03-03T19:30:00+00:00",
+     "status": "available",
+     "note": "British Sign Language"
+    },
+    {
+     "start": "2027-03-05T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-03-08T19:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-03-10T19:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-03-13T15:00:00+00:00",
+     "status": "limited"
+    }
+   ],
+   "runStart": "2027-02-03",
+   "runEnd": "2027-03-13",
+   "priceMin": 15,
+   "durationMins": 110,
+   "tags": []
+  },
+  {
    "id": "lso-st-lukes--mahan-esfahani-friends-mahan-esfahani-and-tamsin-waley-cohen-4-feb-27",
    "venueId": "lso-st-lukes",
    "title": "Mahan Esfahani & Friends: Mahan Esfahani and Tamsin Waley-Cohen",
@@ -3577,6 +3832,55 @@
    ]
   },
   {
+   "id": "coliseum--breaking-the-waves",
+   "venueId": "coliseum",
+   "title": "Breaking the Waves",
+   "subtitle": "Missy Mazzoli & Royce Vavrek",
+   "genre": "opera",
+   "company": "English National Opera",
+   "people": [
+    "Joana Carneiro",
+    "Tinuke Craig",
+    "Missy Mazzoli",
+    "Royce Vavrek",
+    "Lauren Snouffer",
+    "Liam James Karai",
+    "Joanne Evans",
+    "Emma Bell"
+   ],
+   "description": "This hauntingly beautiful opera explores faith, heartbreak and loss with unflinching emotional intensity. Emerging as one of the most powerful contemporary operas of our time and adapted from Lars von Trier’s critically acclaimed film, Missy Mazzoli’s Breaking the Waves comes to ENO in a striking new production for 2026/27. Book your tickets to experience the drama and emotion of Breaking the Waves in a new opera production, live at the London Coliseum in 2027.",
+   "image": "https://www.eno.org/wp-content/uploads/2026/04/WEB-HERO-2000x1000_S2627_07_BreakingTheWaves.jpg",
+   "url": "https://www.eno.org/events/breaking-the-waves/",
+   "performances": [
+    {
+     "start": "2027-02-13T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-02-18T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-02-20T18:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-02-23T19:00:00+00:00",
+     "status": "limited",
+     "note": "British Sign Language"
+    },
+    {
+     "start": "2027-02-25T19:00:00+00:00",
+     "status": "limited"
+    }
+   ],
+   "runStart": "2027-02-13",
+   "runEnd": "2027-02-25",
+   "priceMin": 15,
+   "durationMins": 155,
+   "tags": []
+  },
+  {
    "id": "barbican--martha-argerich-plays-ravel",
    "venueId": "barbican",
    "title": "Martha Argerich plays Ravel",
@@ -4151,6 +4455,27 @@
    "runStart": "2027-02-21",
    "runEnd": "2027-02-21",
    "priceMin": 22,
+   "tags": []
+  },
+  {
+   "id": "coliseum--ballet-icons-gala-2027-entering-the-third-decade",
+   "venueId": "coliseum",
+   "title": "Ballet Icons Gala 2027 – Entering the Third Decade",
+   "subtitle": "After a stellar 20th anniversary celebration and a host of five-star reviews, the Ballet Icons Gala enters its third decade with a renewed ambition to surprise audiences through an unprecedented line-up of both internationally acclaimed ballet stars and exceptional emerging talents yet to be discovered by ballet lovers.",
+   "genre": "ballet",
+   "people": [],
+   "description": "The 2027 Gala will present a beautiful and diverse programme featuring beloved classical ballet highlights, rarely performed gems, and masterpieces by some of the world’s most sought-after contemporary choreographers. Once again, audiences will witness an extraordinary gathering of artists from many of the world’s leading ballet companies, including the The Royal Ballet, Paris Opera Ballet, La Scala Theatre Ballet, Berlin State Ballet, Vienna State Ballet, Bavarian State Ballet, Dutch National…",
+   "image": "https://londoncoliseum.org/wp-content/uploads/2026/06/BIG-2000-х1000.jpg",
+   "url": "https://londoncoliseum.org/events/ballet-icons-gala-2027-entering-the-third-decade/",
+   "performances": [
+    {
+     "start": "2027-02-21T19:00:00+00:00",
+     "status": "limited"
+    }
+   ],
+   "runStart": "2027-02-21",
+   "runEnd": "2027-02-21",
+   "priceMin": 40,
    "tags": []
   },
   {
@@ -4907,6 +5232,66 @@
    "priceMax": 94,
    "durationMins": 90,
    "tags": []
+  },
+  {
+   "id": "coliseum--trial-by-jury-the-zoo",
+   "venueId": "coliseum",
+   "title": "Trial by Jury & The Zoo",
+   "subtitle": "Gilbert & Sullivan and Sullivan & Rowe",
+   "genre": "opera",
+   "company": "English National Opera",
+   "people": [
+    "Peter Whelan",
+    "John Savournin",
+    "Kally Lloyd-Jones",
+    "Neal Davies",
+    "Mary Bevan",
+    "Robert Murray",
+    "Madeleine Shaw",
+    "Henry Neill"
+   ],
+   "description": "Trial by Jury & The Zoo come together in this wildly entertaining pairing. Acting as the prequel and sequel to the same ill‑fated love story, these rarely performed works are full of wit, absurdity and unexpected twists. Directed by John Savournin, enjoy a rare glimpse of Sullivan’s early work alongside the first success of one of opera’s most legendary partnerships.",
+   "image": "https://www.eno.org/wp-content/uploads/2026/04/WEB-HERO-2000x1000_S2627_08_TrialByJury_TheZoo_v2.jpg",
+   "url": "https://www.eno.org/events/trial-by-jury-the-zoo/",
+   "performances": [
+    {
+     "start": "2027-03-04T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-03-06T14:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-03-06T18:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-03-11T15:00:00+00:00",
+     "status": "limited",
+     "note": "Relaxed Performance"
+    },
+    {
+     "start": "2027-03-11T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-03-12T15:00:00+00:00",
+     "status": "limited",
+     "note": "British Sign Language"
+    },
+    {
+     "start": "2027-03-12T19:30:00+00:00",
+     "status": "limited"
+    }
+   ],
+   "runStart": "2027-03-04",
+   "runEnd": "2027-03-12",
+   "priceMin": 15,
+   "durationMins": 85,
+   "tags": [
+    "relaxed"
+   ]
   },
   {
    "id": "lso-st-lukes--dutch-masters-van-baerle-trio-5-mar-27",
@@ -12030,6 +12415,53 @@
    "performances": [],
    "runStart": "2027-09-10",
    "runEnd": "2027-09-10",
+   "tags": []
+  },
+  {
+   "id": "coliseum--swan-lake",
+   "venueId": "coliseum",
+   "title": "Swan Lake",
+   "subtitle": "Ballet de Santiago",
+   "genre": "ballet",
+   "company": "Ballet de Santiago",
+   "people": [],
+   "description": "In this breathtaking production, Tchaikovsky’s soaring score and the company’s spellbinding artistry weave a story of love, betrayal, and eternal devotion. Under the artistic leadership of internationally celebrated César Morales (former principal dancer with English National Ballet and Birmingham Royal Ballet), Ballet de Santiago presents an exquisite staging – rich in refined grace and passion – of one of the greatest works in the classical ballet repertoire.",
+   "image": "https://londoncoliseum.org/wp-content/uploads/2026/08/SB-SL-Col-onsale-2000x1000-1.jpg",
+   "url": "https://londoncoliseum.org/events/swan-lake/",
+   "performances": [
+    {
+     "start": "2027-09-21T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-09-22T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-09-23T14:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-09-23T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-09-24T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-09-25T14:30:00+01:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-09-25T19:30:00+01:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-09-21",
+   "runEnd": "2027-09-25",
+   "priceMin": 35,
+   "durationMins": 120,
    "tags": []
   },
   {

@@ -41,7 +41,7 @@ export function EventCard({ event, slots, today, children }: { event: Event; slo
             <GenrePill genre={event.genre} />
             {tag && <span className="text-xs font-medium text-muted">{tag}</span>}
           </div>
-          <h3 className="mt-1.5 line-clamp-2 font-display text-[19px] font-semibold leading-snug sm:text-[21px]">
+          <h3 className="mt-1.5 line-clamp-2 break-words font-display text-[19px] font-semibold leading-snug sm:text-[21px]">
             <Link href={`/event/${event.id}/`} prefetch={false} className="outline-none after:absolute after:inset-0 after:rounded-2xl focus-visible:after:outline-2 focus-visible:after:outline-ink group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4">
               {event.title}
             </Link>
