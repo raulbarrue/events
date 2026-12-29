@@ -2,7 +2,42 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import * as cheerio from "cheerio";
 
-const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
+// Honest identification: a personal, non-commercial listings index. Do not impersonate a browser.
+const UA_TOKEN = "CurtainUpLondon";
+const UA = `${UA_TOKEN}/0.1 (personal non-commercial London arts listings; links back to venue pages)`;
+
+// ---- robots.txt: respect Disallow rules for "*" and for our own token ----
+const robotsCache = new Map<string, Promise<{ allow: string[]; disallow: string[] }>>();
+async function robotsFor(origin: string) {
+  if (!robotsCache.has(origin)) robotsCache.set(origin, (async () => {
+    const rules = { allow: [] as string[], disallow: [] as string[] };
+    try {
+      const res = await fetch(origin + "/robots.txt", { headers: { "user-agent": UA }, signal: AbortSignal.timeout(15_000) });
+      if (!res.ok) return rules;
+      const groups: { agents: string[]; lines: [string, string][] }[] = [];
+      let cur: { agents: string[]; lines: [string, string][] } | null = null;
+      for (const raw of (await res.text()).split(/\r?\n/)) {
+        const line = raw.replace(/#.*/, "").trim(); if (!line) continue;
+        const m = line.match(/^([A-Za-z-]+)\s*:\s*(.*)$/); if (!m) continue;
+        const k = m[1].toLowerCase(), v = m[2].trim();
+        if (k === "user-agent") { if (!cur || cur.lines.length) groups.push(cur = { agents: [], lines: [] }); cur.agents.push(v.toLowerCase()); }
+        else if (cur && (k === "allow" || k === "disallow")) cur.lines.push([k, v]);
+      }
+      const mine = groups.filter((g) => g.agents.some((a) => a !== "*" && UA_TOKEN.toLowerCase().includes(a)));
+      for (const g of mine.length ? mine : groups.filter((g) => g.agents.includes("*")))
+        for (const [k, v] of g.lines) if (v) (k === "allow" ? rules.allow : rules.disallow).push(v);
+    } catch {}
+    return rules;
+  })());
+  return robotsCache.get(origin)!;
+}
+const toRe = (p: string) => new RegExp("^" + p.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, ".*").replace(/\\\$$/, "$"));
+export async function robotsAllowed(url: string): Promise<boolean> {
+  const u = new URL(url); const path = u.pathname + u.search;
+  const r = await robotsFor(u.origin);
+  const best = (list: string[]) => Math.max(-1, ...list.filter((p) => toRe(p).test(path)).map((p) => p.length));
+  return best(r.allow) >= best(r.disallow);
+}
 const CACHE_DIR = new URL("../../.cache/http/", import.meta.url);
 const CACHE_TTL_MS = Number(process.env.SCRAPE_CACHE_TTL_MS ?? 6 * 3600_000);
 
@@ -18,6 +53,7 @@ export async function get(url: string, opts: { headers?: Record<string, string>;
       if (Date.now() - raw.t < CACHE_TTL_MS) return raw.body;
     } catch {}
   }
+  if (!(await robotsAllowed(url))) throw new Error(`robots.txt disallows ${url}`);
   const retries = opts.retries ?? 2;
   let lastErr: unknown;
   for (let i = 0; i <= retries; i++) {

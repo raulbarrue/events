@@ -36,6 +36,8 @@ export const Event = z.object({
   /** Run dates (YYYY-MM-DD). Always fill; derive from performances if needed. */
   runStart: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   runEnd: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  /** true when the venue only gives a vague window (e.g. "Spring 2027"): runStart/runEnd are approximate, NOT nightly. */
+  datesApproximate: z.boolean().optional(),
   priceMin: z.number().nonnegative().optional(), // GBP
   priceMax: z.number().nonnegative().optional(),
   durationMins: z.number().int().positive().optional(),
