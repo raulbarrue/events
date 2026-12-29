@@ -54,6 +54,7 @@ jobs:
           git push
 
       - name: Upload site for GitHub Pages
+        if: vars.PAGES_ENABLED == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: web/out
@@ -73,8 +74,11 @@ jobs:
           if [ -n "$existing" ]; then gh issue comment "$existing" --body-file data/health.md
           else gh issue create --title "$title" --body-file data/health.md; fi
 
+  # Publishing is off until GitHub Pages is switched on: then add a repository variable
+  # PAGES_ENABLED = true (Settings → Secrets and variables → Actions → Variables).
   deploy:
     needs: refresh
+    if: vars.PAGES_ENABLED == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
