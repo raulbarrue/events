@@ -7,10 +7,10 @@ const UA_TOKEN = "CurtainUpLondon";
 const UA = `${UA_TOKEN}/0.1 (personal non-commercial London arts listings; links back to venue pages)`;
 
 // ---- robots.txt: respect Disallow rules for "*" and for our own token ----
-const robotsCache = new Map<string, Promise<{ allow: string[]; disallow: string[] }>>();
+const robotsCache = new Map<string, Promise<{ allow: string[]; disallow: string[]; delayMs: number }>>();
 async function robotsFor(origin: string) {
   if (!robotsCache.has(origin)) robotsCache.set(origin, (async () => {
-    const rules = { allow: [] as string[], disallow: [] as string[] };
+    const rules = { allow: [] as string[], disallow: [] as string[], delayMs: 0 };
     try {
       const res = await fetch(origin + "/robots.txt", { headers: { "user-agent": UA }, signal: AbortSignal.timeout(15_000) });
       if (!res.ok) return rules;
@@ -21,17 +21,35 @@ async function robotsFor(origin: string) {
         const m = line.match(/^([A-Za-z-]+)\s*:\s*(.*)$/); if (!m) continue;
         const k = m[1].toLowerCase(), v = m[2].trim();
         if (k === "user-agent") { if (!cur || cur.lines.length) groups.push(cur = { agents: [], lines: [] }); cur.agents.push(v.toLowerCase()); }
-        else if (cur && (k === "allow" || k === "disallow")) cur.lines.push([k, v]);
+        else if (cur && (k === "allow" || k === "disallow" || k === "crawl-delay")) cur.lines.push([k, v]);
       }
       const mine = groups.filter((g) => g.agents.some((a) => a !== "*" && UA_TOKEN.toLowerCase().includes(a)));
       for (const g of mine.length ? mine : groups.filter((g) => g.agents.includes("*")))
-        for (const [k, v] of g.lines) if (v) (k === "allow" ? rules.allow : rules.disallow).push(v);
+        for (const [k, v] of g.lines) {
+          if (k === "crawl-delay") rules.delayMs = Math.min(15, Number(v) || 0) * 1000;
+          else if (v) (k === "allow" ? rules.allow : rules.disallow).push(v);
+        }
     } catch {}
     return rules;
   })());
   return robotsCache.get(origin)!;
 }
 const toRe = (p: string) => new RegExp("^" + p.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, ".*").replace(/\\\$$/, "$"));
+// Serialise requests per origin and honour Crawl-delay (capped at 15s).
+const nextSlot = new Map<string, Promise<void>>();
+async function waitTurn(url: string) {
+  const origin = new URL(url).origin; const { delayMs } = await robotsFor(origin);
+  if (!delayMs) return;
+  const prev = nextSlot.get(origin) ?? Promise.resolve();
+  const mine: Promise<void> = prev.then(() => sleep(delayMs)).then(() => {});
+  nextSlot.set(origin, mine);
+  await prev;
+}
+
+/** Bot-challenge / interstitial pages served with HTTP 200. Treat as blocked; never cache. */
+const CHALLENGE = /Pardon Our Interruption|_Incapsula_Resource|cf-chl-|Just a moment\.\.\.|Attention Required! \| Cloudflare|challenge-platform|px-captcha|DataDome/i;
+export class BlockedError extends Error {}
+
 export async function robotsAllowed(url: string): Promise<boolean> {
   const u = new URL(url); const path = u.pathname + u.search;
   const r = await robotsFor(u.origin);
@@ -58,18 +76,22 @@ export async function get(url: string, opts: { headers?: Record<string, string>;
   let lastErr: unknown;
   for (let i = 0; i <= retries; i++) {
     try {
+      await waitTurn(url);
       const res = await fetch(url, {
         headers: { "user-agent": UA, accept: "text/html,application/json;q=0.9,*/*;q=0.8", "accept-language": "en-GB,en;q=0.9", ...opts.headers },
         redirect: "follow",
         signal: AbortSignal.timeout(30_000),
       });
+      if (res.status === 403 || res.status === 429) throw new BlockedError(`HTTP ${res.status} (blocked) for ${url}`);
       if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
       const body = await res.text();
+      if (CHALLENGE.test(body.slice(0, 20000))) throw new BlockedError(`blocked by bot challenge at ${url}`);
       await mkdir(CACHE_DIR, { recursive: true });
       await writeFile(file, JSON.stringify({ t: Date.now(), url, body }));
       return body;
     } catch (e) {
       lastErr = e;
+      if (e instanceof BlockedError) break; // don't hammer a site that said no
       if (i < retries) await sleep(800 * (i + 1));
     }
   }

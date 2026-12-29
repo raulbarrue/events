@@ -54,7 +54,7 @@ function genreOf(i: Item, lead: string, body: string): Genre {
   if (!stage) return "classical";
   if (/\bballet\b/.test(head)) return i.tags.includes("Classical music") ? "classical" : "ballet";
   const danceWords = /\b(dance|dancers|choreographer|choreographic|choreography|hip[- ]hop)\b|boy blue/;
-  const danceWork = /contemporary dance|dance (work|piece|theatre|performance)|choreograph(er|ic|y|ed)/;
+  const danceWork = /contemporary dance|dance (work|piece|theatre|performance)|choreograph(er|ic)\b/;
   if (!/musical/.test(head) && (danceWords.test(head) || danceWork.test(body.slice(0, 600).toLowerCase()))) return "dance";
   return i.tags.includes("Classical music") ? "classical" : "theatre";
 }

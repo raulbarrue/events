@@ -28,7 +28,7 @@ function parseWhen(s: string): { date?: string; time?: string } {
 
 /** Names are the <strong> runs in the programme / performer boxes. */
 function strongs($: cheerio.CheerioAPI, sel: string): string[] {
-  return $(sel).find("strong, b").map((_, el) => cleanText($(el).text(), 80).replace(/[,:;]+$/, "")).get().filter(Boolean);
+  return $(sel).find("strong, b").filter((_, el) => !$(el).find("em, i").length && !$(el).closest("em, i").length).map((_, el) => cleanText($(el).text(), 80).replace(/[,:;]+$/, "")).get().filter(Boolean);
 }
 
 async function scrapeEvent(url: string): Promise<Event | null> {
