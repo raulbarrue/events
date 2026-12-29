@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:21:25.790Z",
+  "generatedAt": "2026-12-29T14:51:06.906Z",
   "report": {
     "bridge": {
       "ok": true,
@@ -7,95 +7,13 @@
       "withPerformances": 0,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 993
+      "ms": 101
     },
-    "old-vic": {
+    "manual": {
       "ok": true,
-      "events": 5,
-      "withPerformances": 0,
+      "events": 0,
       "invalid": 0,
-      "invalidSamples": [],
-      "ms": 2340
-    },
-    "coliseum": {
-      "ok": true,
-      "events": 7,
-      "withPerformances": 7,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 3313
-    },
-    "almeida": {
-      "ok": true,
-      "events": 8,
-      "withPerformances": 0,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 3441
-    },
-    "globe": {
-      "ok": true,
-      "events": 7,
-      "withPerformances": 7,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 3551
-    },
-    "wiltons": {
-      "ok": true,
-      "events": 12,
-      "withPerformances": 12,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 4294
-    },
-    "lso-st-lukes": {
-      "ok": true,
-      "events": 29,
-      "withPerformances": 29,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 4457
-    },
-    "roh": {
-      "ok": true,
-      "events": 34,
-      "withPerformances": 33,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 4523
-    },
-    "cadogan-hall": {
-      "ok": true,
-      "events": 56,
-      "withPerformances": 56,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 5234
-    },
-    "sadlers-wells": {
-      "ok": true,
-      "events": 50,
-      "withPerformances": 49,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 5754
-    },
-    "barbican": {
-      "ok": true,
-      "events": 120,
-      "withPerformances": 119,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 8792
-    },
-    "cockpit": {
-      "ok": true,
-      "events": 16,
-      "withPerformances": 15,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 11160
+      "invalidSamples": []
     }
   }
 }

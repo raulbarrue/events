@@ -1,0 +1,13 @@
+# Saved pages inbox
+
+For venues whose websites block automated reading, save their What's On pages yourself and put them here.
+
+1. In a browser on a computer, open the venue's What's On page and scroll to the bottom so everything loads (click "Load more" if there is one).
+2. Save it: **File → Save Page As… → "Webpage, HTML only"** (Chrome/Edge: "Webpage, HTML only"; Safari: "Page Source").
+3. Put the file in the folder named after the venue, e.g. `inbox/wigmore-hall/`. On GitHub: open the folder → **Add file → Upload files**.
+4. The next daily refresh picks it up. Re-save about once a month, or when a new season is announced.
+
+Folder names: `national-theatre`, `southbank`, `wigmore-hall`, `royal-albert-hall`, `kings-place`, `young-vic`, `donmar`, `royal-court`, `the-place`.
+
+Each venue needs a small reader (`scrapers/saved/<venue>.ts`) written once, after its first saved page arrives.
+Delete old files when you add new ones. Past events drop off automatically.

@@ -33,3 +33,10 @@ Not covered automatically yet (their sites block automated requests): National T
 ## Notes for a cloud container
 
 Node's `fetch` uses the HTTPS proxy only when `NODE_USE_ENV_PROXY=1` is set, and `npm run scrape` sets it. On a normal home connection it does nothing.
+
+## Venues that block automated reading
+
+Two ways to add them by hand:
+
+- **Type them in:** add `data/manual/<venue>.yaml`, starting from `data/manual/_template.yaml`. A line like `times: Mon-Sat 19:30; Sat 14:00` generates every performance. Good for theatre runs.
+- **Save their page:** save the venue's What's On page from your browser into `inbox/<venue>/` (see `inbox/README.md`). Good for concert halls with many one-off events. Each venue needs a small reader in `scrapers/saved/<venue>.ts`, written once from a first saved page.

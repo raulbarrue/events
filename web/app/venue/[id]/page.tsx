@@ -30,7 +30,7 @@ export default async function Page({ params }: Props) {
       </div>
       {venue.notCovered && (
         <div className="card mt-6 p-5">
-          <p>We can&apos;t list this venue automatically yet — see what&apos;s on at {venue.name}.</p>
+          <p>We can&apos;t read this venue&apos;s website automatically, so anything listed here is entered by hand and may be incomplete. See everything on at {venue.name}:</p>
           <a className="btn btn-primary mt-4 w-full sm:w-auto" href={venue.whatsOn} target="_blank" rel="noopener noreferrer">
             Check their listings <Out />
           </a>

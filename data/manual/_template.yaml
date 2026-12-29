@@ -1,0 +1,31 @@
+# HAND-ENTERED LISTINGS — for venues whose websites block automated reading.
+# Copy this file to data/manual/<venue-id>.yaml (e.g. national-theatre.yaml) and fill it in.
+# Venue ids: national-theatre, southbank, wigmore-hall, royal-albert-hall, kings-place,
+#            young-vic, donmar, royal-court, the-place  (any venue id from scrapers/venues.ts works)
+# Shows are removed from the site automatically once their last date has passed.
+
+venue: national-theatre
+
+events:
+  - title: Title of the show                   # required
+    genre: theatre                             # theatre | opera | ballet | classical | dance
+    url: https://www.nationaltheatre.org.uk/   # the show's page on the venue site (Book button goes here)
+    dates: 2027-02-01 to 2027-03-28            # or a single date: 2027-02-14
+    times: Mon-Sat 19:30; Thu, Sat 14:00       # optional — every performance is generated from this
+    except: [2027-02-15]                       # optional — dates with no performance
+    extra: ["2027-03-29 14:00"]                # optional — one-off performances outside the pattern
+    # optional extras:
+    space: Lyttelton
+    subtitle: By Writer Name
+    people: [Director Name, Actor Name]
+    description: One or two sentences about the show.
+    price: £20 – £98
+    duration: 150                              # minutes
+    image: https://link-to-a-cover-photo.jpg
+
+  # Concert example (single date, single time):
+  # - title: Mahler Symphony No. 5
+  #   genre: classical
+  #   url: https://www.southbankcentre.co.uk/whats-on/...
+  #   dates: 2027-02-03
+  #   times: Wed 19:30

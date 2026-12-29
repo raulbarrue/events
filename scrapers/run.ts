@@ -8,6 +8,8 @@ import { readdir, writeFile, readFile } from "node:fs/promises";
 import { Event, type Scraper } from "./schema.js";
 import { VENUES } from "./venues.js";
 import { closeBrowser } from "./lib/browser.js";
+import { loadManual } from "./manual.js";
+import { loadSaved } from "./saved.js";
 
 const args = process.argv.slice(2);
 const print = args.includes("--print");
@@ -67,7 +69,18 @@ if (print) {
   // Keep previous data for venues that failed this run (or weren't run), so one broken site doesn't empty the listings.
   const ranOk = new Set(Object.entries(report).filter(([, v]) => v.ok && v.events > 0).map(([k]) => k));
   const kept = previous.filter((e) => !ranOk.has(e.venueId));
-  const events = [...kept, ...fresh.filter((e) => ranOk.has(e.venueId))].sort((a, b) => a.runStart.localeCompare(b.runStart));
+  // Hand-entered listings (data/manual/*.yaml) are always re-read, replacing their previous version.
+  const manual = await loadManual();
+  for (const err of manual.errors) console.warn(`manual: ${err}`);
+  report.manual = { ok: !manual.errors.length, events: manual.events.length, invalid: manual.errors.length, invalidSamples: manual.errors.slice(0, 10) };
+  // Pages saved by hand in inbox/<venue>/ (read by scrapers/saved/<venue>.ts).
+  const saved = await loadSaved();
+  Object.assign(report, saved.report);
+  for (const [k, v] of Object.entries(saved.report)) console.log(k, v.ok ? `${v.events} events from ${v.files} file(s)` : v.error);
+  manual.events.push(...saved.events.filter((e) => !manual.events.some((m) => m.id === e.id)));
+  const manualIds = new Set(manual.events.map((e) => e.id));
+  const scraped = [...kept.filter((e) => !(e as any).manual), ...fresh.filter((e) => ranOk.has(e.venueId))].filter((e) => !manualIds.has(e.id));
+  const events = [...scraped, ...manual.events.map((e) => ({ ...e, manual: true }))].sort((a, b) => a.runStart.localeCompare(b.runStart));
   await writeFile(outFile, JSON.stringify({ generatedAt: new Date().toISOString(), events }, null, 1));
   await writeFile(new URL("../data/report.json", import.meta.url), JSON.stringify({ generatedAt: new Date().toISOString(), report }, null, 2));
   console.log(`wrote ${events.length} events`);

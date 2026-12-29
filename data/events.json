@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T13:21:25.783Z",
+ "generatedAt": "2026-12-29T14:51:06.902Z",
  "events": [
   {
    "id": "old-vic--a-christmas-carol-2026",
@@ -30,29 +30,6 @@
     "captioned",
     "relaxed"
    ]
-  },
-  {
-   "id": "bridge--pride",
-   "venueId": "bridge",
-   "title": "Pride The Musical",
-   "genre": "theatre",
-   "people": [
-    "Samuel Barnett",
-    "Joe Boyle",
-    "Billy Cullum",
-    "Matthew Durkan",
-    "Gillian Elisa",
-    "Daniel Forrester",
-    "Dan Hand",
-    "Robin Hayward"
-   ],
-   "description": "Pride - A new musical based on an incredible true story",
-   "image": "https://images.ctfassets.net/le9bkneeoxws/1BQ2pRn0Ji8mXLVZIHW2np/4a7ee4bfd28bd211849ef42a21b066bf/PRIDE26_Q4_040_Post_Opening_Ticket_Agent_Buttons_LTD_AND_STAGE_DOOR_1200x600.jpg",
-   "url": "https://www.bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
-   "performances": [],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-05-08",
-   "tags": []
   },
   {
    "id": "coliseum--nutcracker-2026",
@@ -701,6 +678,29 @@
    "runStart": "2026-12-29",
    "runEnd": "2027-01-23",
    "priceMin": 34,
+   "tags": []
+  },
+  {
+   "id": "bridge--pride",
+   "venueId": "bridge",
+   "title": "Pride The Musical",
+   "genre": "theatre",
+   "people": [
+    "Samuel Barnett",
+    "Joe Boyle",
+    "Billy Cullum",
+    "Matthew Durkan",
+    "Gillian Elisa",
+    "Daniel Forrester",
+    "Dan Hand",
+    "Robin Hayward"
+   ],
+   "description": "Pride - A new musical based on an incredible true story",
+   "image": "https://images.ctfassets.net/le9bkneeoxws/1BQ2pRn0Ji8mXLVZIHW2np/4a7ee4bfd28bd211849ef42a21b066bf/PRIDE26_Q4_040_Post_Opening_Ticket_Agent_Buttons_LTD_AND_STAGE_DOOR_1200x600.jpg",
+   "url": "https://www.bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
+   "performances": [],
+   "runStart": "2026-12-29",
+   "runEnd": "2027-05-08",
    "tags": []
   },
   {
