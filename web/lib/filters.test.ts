@@ -6,8 +6,8 @@ import type { Event } from "./types";
 const base = { venueId: "roh", genre: "opera", url: "https://x.org", people: [], tags: [], description: "", performances: [] };
 const make = (id: string, extra: Partial<Event>) => ({ ...base, id: `roh--${id}`, title: id, runStart: "2027-01-01", runEnd: "2027-01-31", ...extra }) as Event;
 const events = [
-  make("early", { performances: [{ start: "2027-01-10T14:00:00+00:00", status: "available" }] }),
-  make("late", { performances: [{ start: "2027-01-10T19:30:00+00:00", status: "available" }] }),
+  make("early", { performances: [{ start: "2027-01-10T14:00:00+00:00" }] }),
+  make("late", { performances: [{ start: "2027-01-10T19:30:00+00:00" }] }),
   make("run-only", {}),
   make("vague", { datesApproximate: true }),
 ];

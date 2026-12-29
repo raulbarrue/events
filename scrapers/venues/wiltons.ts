@@ -38,10 +38,6 @@ async function listing(query: string) {
   return out;
 }
 
-const STATUS: [RegExp, Performance["status"]][] = [
-  [/sold/i, "soldout"], [/limited|selling|last/i, "limited"], [/book|available/i, "available"],
-];
-
 async function detail(item: { url: string; slug: string; title: string }, cats: string[]): Promise<Event | null> {
   const $ = await getDom(item.url);
   const body = $(".whatson-event-details-content").first();
@@ -51,10 +47,6 @@ async function detail(item: { url: string; slug: string; title: string }, cats: 
   const genre = genreFor(cats, text);
   if (!genre) return null;
 
-  // Ticket status is embedded as initial Vue state, keyed by instance id.
-  const statuses = new Map<string, string>();
-  for (const m of $.html().matchAll(/(spektrix_instance_id_\w+?_status):\s*'([^']*)'/g)) statuses.set(m[1], m[2]);
-
   const performances: Performance[] = [];
   $("#datetime_tbody_web tr").each((_, tr) => {
     const cells = $(tr).find("td");
@@ -62,12 +54,9 @@ async function detail(item: { url: string; slug: string; title: string }, cats: 
     const t = cells.eq(1).text().trim().match(/^(\d{1,2})(?:[:.](\d{2}))?\s*([ap])m/i);
     if (!date || !t) return;
     const hour = (Number(t[1]) % 12) + (t[3].toLowerCase() === "p" ? 12 : 0);
-    const key = $(tr).html()?.match(/spektrix_instance_id_\w+?_status/)?.[0];
-    const raw = (key && statuses.get(key)) || "";
     const note = cleanText(cells.slice(2, -1).text(), 100);
     performances.push({
       start: londonIso(date, `${String(hour).padStart(2, "0")}:${t[2] ?? "00"}`),
-      status: STATUS.find(([re]) => re.test(raw))?.[1] ?? "unknown",
       ...(note ? { note } : {}),
     });
   });

@@ -66,7 +66,6 @@ async function production(url: string, title: string, space: string, image: stri
       days.set(date, day);
       day.push(time ? {
         start: londonIso(date, time),
-        status: soldOut ? "soldout" : /limited/i.test($s.find(".c-event-listing__limited-label").text()) ? "limited" : "available",
         ...(note ? { note } : {}),
       } : null);
     });
@@ -78,7 +77,7 @@ async function production(url: string, title: string, space: string, image: stri
     // Every timed slot must sit where the usual pattern puts it, else the pattern is not trusted.
     if (!times || slots.some((p, i) => p && p.start.slice(11, 16) !== times[i])) continue;
     slots.forEach((p, i) => {
-      if (!p) performances.push({ start: londonIso(date, times[i]), status: "soldout", note: "Time as usual" });
+      if (!p) performances.push({ start: londonIso(date, times[i]), note: "Time as usual" });
     });
   }
 

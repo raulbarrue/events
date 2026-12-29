@@ -75,11 +75,11 @@ export function matches(e: Event, f: Filters): boolean {
   return true;
 }
 
-export interface Slot { day: string; time: string; status: Performance["status"] }
+export interface Slot { day: string; time: string }
 export interface Listing { event: Event; slots: Slot[] }
 
 export const slotsOf = (e: Event): Slot[] =>
-  e.performances.map((p) => ({ ...london(p.start), status: p.status }))
+  e.performances.map((p) => ({ ...london(p.start) }))
     .sort((a, b) => (a.day + a.time).localeCompare(b.day + b.time));
 
 /**

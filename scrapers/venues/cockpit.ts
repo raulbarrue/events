@@ -45,7 +45,7 @@ function parseTimes(lines: string[], runStart: string, runEnd: string): Performa
     for (const t of rest.matchAll(/(\d{1,2})(?:[:.](\d{2}))?\s*([ap])\.?m/gi)) {
       const hhmm = `${String((Number(t[1]) % 12) + (t[3].toLowerCase() === "p" ? 12 : 0)).padStart(2, "0")}:${t[2] ?? "00"}`;
       for (const date of dates) if (date >= runStart && date <= runEnd)
-        out.push({ start: londonIso(date, hhmm), status: "unknown", ...(matinee ? { note: "Matinee" } : {}) });
+        out.push({ start: londonIso(date, hhmm), ...(matinee ? { note: "Matinee" } : {}) });
     }
   }
   return out;

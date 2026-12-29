@@ -12,8 +12,8 @@ const offset = (date, time) => {
     .find((p) => p.type === "timeZoneName").value;
   return name.replace("GMT", "") || "+00:00";
 };
-const perf = (n, time, status = "available", note) => ({
-  start: `${day(n)}T${time}:00${offset(day(n), time)}`, status, ...(note ? { note } : {}),
+const perf = (n, time, _status, note) => ({
+  start: `${day(n)}T${time}:00${offset(day(n), time)}`, ...(note ? { note } : {}),
 });
 /** Performances every day in [from, to] (skipping every `skip`th) at the given times. */
 const run = (from, to, times, skip = 0) => {

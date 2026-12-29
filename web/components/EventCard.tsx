@@ -17,9 +17,7 @@ function Times({ slots }: { slots: Slot[] }) {
           {slots.filter((s) => s.day === d).map((s, i) => (
             <span key={s.time + i} className="inline-flex items-baseline gap-x-1.5">
               {i > 0 && <span className="text-muted">·</span>}
-              {s.status === "soldout"
-                ? <><s className="text-muted">{s.time}</s><span className="text-xs font-semibold uppercase tracking-wide text-muted">Sold out</span></>
-                : <span className="font-semibold">{s.time}</span>}
+              <span className="font-semibold">{s.time}</span>
             </span>
           ))}
         </span>

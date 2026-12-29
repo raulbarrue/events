@@ -44,11 +44,9 @@ async function scrapeEvent(url: string): Promise<Event | null> {
   if (!first.date) return null;
 
   const masthead = $(".c-prod__masthead");
-  const soldOut = /sold out/i.test(masthead.find(".c-event-buttons__row").text());
-  const limited = masthead.find(".c-btn--limited").length > 0;
   // A date range gives only first/last times, so list performances only for single-date events.
   const performances: Event["performances"] = parts.length === 1 && first.time
-    ? [{ start: londonIso(first.date, first.time), status: soldOut ? "soldout" : limited ? "limited" : "unknown" }]
+    ? [{ start: londonIso(first.date, first.time) }]
     : [];
 
   const body = $("#details .c-content-style").not(".c-prod__links-wrap").first()

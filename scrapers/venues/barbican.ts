@@ -76,9 +76,7 @@ async function performances(nid: string): Promise<Performance[]> {
     if (!date) return;
     let time = t.attr("datetime")!.slice(11, 16);
     if (m) time = `${String((Number(m[1]) % 12) + (m[3].toLowerCase() === "pm" ? 12 : 0)).padStart(2, "0")}:${m[2] ?? "00"}`;
-    const button = c.find(".instance-listing__button").text();
-    const status = /sold ?out/i.test(button) ? "soldout" : /choose seats|book/i.test(button) ? "available" : "unknown";
-    out.push({ start: londonIso(date, time), status });
+    out.push({ start: londonIso(date, time) });
   });
   return out;
 }
@@ -125,7 +123,7 @@ async function detail(i: Item): Promise<Event | null> {
 
   let perfs = i.nid ? await performances(i.nid) : [];
   // Fallback: a single-date listing gives the exact (UTC) start time.
-  if (!perfs.length && i.times.length === 1) perfs = [{ start: toLondonIso(i.times[0]), status: "unknown" }];
+  if (!perfs.length && i.times.length === 1) perfs = [{ start: toLondonIso(i.times[0]) }];
 
   const tags: string[] = [];
   if (free) tags.push("free");

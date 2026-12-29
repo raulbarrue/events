@@ -17,7 +17,6 @@ import { ShareButton } from "./ShareButton";
 
 const duration = (m: number) => [m >= 60 && `${Math.floor(m / 60)}h`, m % 60 && `${m % 60}m`].filter(Boolean).join(" ");
 
-const STATUS = { limited: "Limited", soldout: "Sold out" } as const;
 
 export function EventDetail({ event }: { event: Event }) {
   const venue = getVenue(event.venueId);
@@ -107,12 +106,9 @@ export function EventDetail({ event }: { event: Event }) {
                     {slots.filter((s) => s.day.startsWith(m)).map((s, i) => (
                       <li key={i} className="flex min-h-14 items-center gap-3 py-1 pl-4 pr-2">
                         <span className="w-16 shrink-0 sm:w-24">{fmtWeekday(s.day)} {Number(s.day.slice(8))}</span>
-                        <span className={`font-semibold tabular-nums ${s.status === "soldout" ? "text-muted line-through" : ""}`}>{s.time}</span>
+                        <span className="font-semibold tabular-nums">{s.time}</span>
                         <span className="min-w-0 flex-1 text-right text-sm">
                           {notes.get(s.day + s.time) && <span className="mr-2 text-muted">{notes.get(s.day + s.time)}</span>}
-                          {(s.status === "limited" || s.status === "soldout") && (
-                            <span className={`whitespace-nowrap rounded-full px-2 py-0.5 text-xs font-semibold ${s.status === "limited" ? "bg-warn text-warn-ink" : "bg-soft text-muted"}`}>{STATUS[s.status]}</span>
-                          )}
                         </span>
                         {today && <CalendarMenu event={event} today={today} slot={s} compact />}
                       </li>

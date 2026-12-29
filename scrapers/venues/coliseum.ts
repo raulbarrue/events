@@ -11,10 +11,6 @@ const COLISEUM_LIST = "https://londoncoliseum.org/whats-on/";
 const ENB = "English National Ballet";
 
 const squash = (s: string) => s.replace(/\s+/g, " ").trim();
-const STATUS: Record<string, Performance["status"]> = {
-  available: "available", "good-availability": "available", "selling-fast": "limited",
-  "limited-tickets": "limited", "limited-availability": "limited", "last-few": "limited", "sold-out": "soldout",
-};
 
 /** The performance calendar is embedded as a JSON array of {start, raw_date, availability, ...}. */
 function calendar(html: string): { raw_date: string; availability?: string }[] {
@@ -54,7 +50,7 @@ async function scrapeEvent(url: string, source: "eno" | "hall"): Promise<Event |
 
   const performances: Performance[] = calendar(html).map((c) => {
     const [d, t] = c.raw_date.split(" ");
-    return { start: londonIso(d, t.slice(0, 5)), status: STATUS[c.availability ?? ""] ?? "unknown" };
+    return { start: londonIso(d, t.slice(0, 5)) };
   });
 
   // Accessible performances are listed separately with their own date + time.

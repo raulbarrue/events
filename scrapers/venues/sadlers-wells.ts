@@ -104,8 +104,6 @@ async function scrapeEvent(card: Card): Promise<Event | null> {
     if (!date || !time || date < today) return;
     const price = $(el).find(".c-event-instance__price").text().match(/£\s*(\d+(?:\.\d+)?)/);
     if (price) prices.push(Number(price[1]));
-    const label = $(el).find(".c-availability-indicator__label").text();
-    const soldOut = /sold out/i.test($(el).find(".c-event-instance__actions").text());
     const noteText = squash($(el).find(".c-event-instance__note, .c-event-instance__access-term summary").map((_, n) => $(n).text()).get().join(" "));
     const notes: string[] = [];
     for (const [re, note, tag] of [
@@ -115,7 +113,6 @@ async function scrapeEvent(card: Card): Promise<Event | null> {
     ] as const) if (re.test(noteText)) { notes.push(note); if (tag) tags.add(tag); }
     performances.push({
       start: londonIso(date, time),
-      status: soldOut ? "soldout" : /limited/i.test(label) ? "limited" : /good|fair/i.test(label) ? "available" : "unknown",
       note: notes.join(", ") || undefined,
     });
   });

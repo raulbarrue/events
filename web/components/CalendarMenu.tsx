@@ -10,7 +10,7 @@ import { CalendarLinks, Modal } from "./Menu";
 
 function Picker({ event, today, initial }: { event: Event; today: string; initial?: Slot }) {
   const slots = slotsOf(event).filter((s) => s.day >= today);
-  const first = initial ?? slots.find((s) => s.status !== "soldout") ?? slots[0];
+  const first = initial ?? slots[0];
   const [sel, setSel] = useState(first ? `${first.day} ${first.time}` : "");
   const [day, setDay] = useState("");
   const [time, setTime] = useState("19:30");
@@ -41,7 +41,7 @@ function Picker({ event, today, initial }: { event: Event; today: string; initia
       <label className="text-sm font-medium">Performance
         <select className="field mt-1 w-full" value={sel} onChange={(e) => setSel(e.target.value)}>
           {slots.map((s, i) => (
-            <option key={i} value={`${s.day} ${s.time}`}>{fmtShort(s.day)}, {s.time}{s.status === "soldout" ? " (sold out)" : ""}</option>
+            <option key={i} value={`${s.day} ${s.time}`}>{fmtShort(s.day)}, {s.time}</option>
           ))}
         </select>
       </label>

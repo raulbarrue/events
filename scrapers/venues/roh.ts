@@ -65,7 +65,6 @@ async function toEvent(c: any): Promise<Event | null> {
     .filter((p: any) => !/schools|tour/i.test(p.performanceType ?? "") && toLondonIso(p.date).slice(0, 10) >= today)
     .map((p: any) => ({
       start: toLondonIso(p.date),
-      status: "unknown",
       note: /relaxed/i.test(p.performanceType) ? "Relaxed performance" : /matinee/i.test(p.performanceType) ? "Matinee" : undefined,
     }));
 

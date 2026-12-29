@@ -7,7 +7,6 @@ export type Genre = z.infer<typeof Genre>;
 /** A single dated performance. `start` is ISO 8601 WITH Europe/London offset, e.g. 2027-01-14T19:30:00+00:00 */
 export const Performance = z.object({
   start: z.string().regex(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?([+-]\d{2}:\d{2}|Z)$/),
-  status: z.enum(["available", "limited", "soldout", "unknown"]).default("unknown"),
   note: z.string().optional(), // e.g. "Relaxed performance", "Captioned", "Matinee"
 });
 export type Performance = z.infer<typeof Performance>;
