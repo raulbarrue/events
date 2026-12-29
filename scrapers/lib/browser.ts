@@ -2,11 +2,11 @@
 // Pre-installed: require('playwright') works; chromium.launch() needs no options.
 import { createRequire } from "node:module";
 const require = createRequire(import.meta.url);
-const { chromium } = require("playwright");
 
 let browserP: Promise<any> | null = null;
 function browser() {
-  return (browserP ??= chromium.launch());
+  // Loaded only when a scraper actually needs a browser, so runs without Playwright installed still work.
+  return (browserP ??= require("playwright").chromium.launch());
 }
 
 /** Load a page in a real browser and return final HTML. Optionally wait for a selector. */
