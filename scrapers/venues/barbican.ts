@@ -34,6 +34,12 @@ async function listing(category: string): Promise<Item[]> {
   return items;
 }
 
+/** Listing titles are cut off; prefer the event page's og:title (minus " | Barbican"). */
+function fullTitle($: any, fallback: string): string {
+  const og = cleanText(($('meta[property="og:title"]').attr("content") ?? "").replace(/\s*\|\s*Barbican\s*$/i, ""), 200);
+  return og && og.length >= fallback.length ? og : fallback;
+}
+
 /** Out of scope by title: talks, workshops, jazz/swing, DJ, world-music series. */
 const BAD_TITLE = /\btalk\b|masterclass|podcast|workshop|composers[’'] scheme|discovery showcase|study day|free jazz|glenn miller|frontline battle|\bDJ\b|^darbar\b|\btour\b/i;
 /** Events also tagged "Contemporary music" are dropped unless clearly classical or stage work. */
@@ -132,7 +138,7 @@ async function detail(i: Item): Promise<Event | null> {
   return finalise({
     id: makeId("barbican", i.path.split("/").pop()!),
     venueId: "barbican",
-    title: i.title,
+    title: fullTitle($, i.title),
     subtitle,
     genre: genreOf(i, lead, body),
     space,

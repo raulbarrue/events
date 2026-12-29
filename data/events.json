@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T12:17:12.886Z",
+ "generatedAt": "2026-12-29T12:21:38.536Z",
  "events": [
   {
    "id": "old-vic--a-christmas-carol-2026",
@@ -30,412 +30,6 @@
     "captioned",
     "relaxed"
    ]
-  },
-  {
-   "id": "sadlers-wells--ebony-scrooge-zoonation-2026",
-   "venueId": "sadlers-wells",
-   "title": "Ebony Scrooge",
-   "subtitle": "ZooNation",
-   "genre": "dance",
-   "space": "Sadler's Wells East",
-   "company": "ZooNation",
-   "people": [],
-   "description": "Meet Ebony, the formidable mastermind behind a renowned fashion empire. Everyone’s nightmare boss, she’s cancelled Christmas for her landmark fashion show. Surrounded by wealth, style and success, she’s about to embark on a transformative journey accompanied by three mystical visitors. As she rediscovers her Caribbean roots, will Ebony discover the true meaning of happiness?",
-   "image": "https://images.sadlerswells.com/uploads/2026/02/ebony-scrooge-2700x1080-image-only_-Photography-Johan-Persson-Design-Gallusness-scaled.jpg?resize=960%2C960",
-   "url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/",
-   "performances": [
-    {
-     "start": "2026-12-29T19:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2026-12-30T14:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2026-12-30T19:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2026-12-31T14:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2027-01-02T14:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2027-01-02T19:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-03T14:30:00+00:00",
-     "status": "limited"
-    }
-   ],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-01-03",
-   "priceMin": 15,
-   "tags": [
-    "family"
-   ]
-  },
-  {
-   "id": "sadlers-wells--the-snowman-2026",
-   "venueId": "sadlers-wells",
-   "title": "The Snowman",
-   "subtitle": "Let your imagination take flight",
-   "genre": "dance",
-   "space": "Peacock Theatre",
-   "people": [],
-   "description": "Join us for the world premiere of a brand-new production of The Snowman™ as it lands in London for Christmas 2026. For 32 years, The Snowman has enchanted theatre audiences, now, discover the next chapter of this much-loved story. Based on Raymond Briggs’ cherished book, The Rep’s sparkling new production features Howard Blake’s iconic score including the classic ‘Walking in the Air’, beautifully crafted puppets and of course, a gravity-defying friendship.",
-   "image": "https://images.sadlerswells.com/uploads/2026/11/Snowman-201026-JP00893-scaled.jpg?resize=960%2C960",
-   "url": "https://www.sadlerswells.com/whats-on/the-snowman-2026/",
-   "performances": [
-    {
-     "start": "2026-12-29T14:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2026-12-30T11:00:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2026-12-30T14:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2026-12-31T11:00:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2026-12-31T14:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-02T11:00:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-02T14:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2027-01-03T11:00:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-03T14:30:00+00:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-01-03",
-   "priceMin": 30,
-   "tags": [
-    "premiere"
-   ]
-  },
-  {
-   "id": "sadlers-wells--matthew-bournes-new-adventures-cinderella",
-   "venueId": "sadlers-wells",
-   "title": "Cinderella",
-   "subtitle": "Matthew Bourne's New Adventures",
-   "genre": "dance",
-   "space": "Sadler's Wells Theatre",
-   "company": "Matthew Bourne's New Adventures",
-   "people": [],
-   "description": "New Adventures return to Sadler’s Wells this Christmas with the 30th Anniversary celebration of one of their most popular and beloved productions, Matthew Bourne’s Cinderella – a thrilling and evocative love story, set in London during the Second World War. Matthew Bourne’s epic interpretation of the classic fairytale, has, at its heart, a true war-time romance.",
-   "image": "https://images.sadlerswells.com/uploads/2026/06/8429_54_CIND_Sadlers_WebImage_2700x1080px_v1_opt1-scaled.jpg?resize=960%2C960",
-   "url": "https://www.sadlerswells.com/whats-on/matthew-bournes-new-adventures-cinderella/",
-   "performances": [
-    {
-     "start": "2026-12-29T14:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2026-12-29T19:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2026-12-30T14:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2026-12-30T19:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2026-12-31T14:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2027-01-02T14:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2027-01-02T19:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2027-01-03T14:00:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2027-01-05T19:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-06T19:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-07T14:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2027-01-07T19:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-08T19:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2027-01-09T14:30:00+00:00",
-     "status": "limited",
-     "note": "Audio described"
-    },
-    {
-     "start": "2027-01-09T19:30:00+00:00",
-     "status": "limited",
-     "note": "BSL interpreted, Post-show talk"
-    },
-    {
-     "start": "2027-01-10T14:00:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-12T19:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-13T19:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-14T14:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2027-01-14T19:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2027-01-15T19:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-16T14:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2027-01-16T19:30:00+00:00",
-     "status": "limited"
-    },
-    {
-     "start": "2027-01-17T14:00:00+00:00",
-     "status": "limited"
-    }
-   ],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-01-17",
-   "priceMin": 15,
-   "tags": [
-    "audio-described"
-   ]
-  },
-  {
-   "id": "barbican--beethovens-ninth",
-   "venueId": "barbican",
-   "title": "Beethoven’s Ninth",
-   "subtitle": "Beethoven",
-   "genre": "classical",
-   "space": "Hall",
-   "company": "Philharmonia Orchestra",
-   "people": [
-    "Beethoven",
-    "Christopher Warren-Green",
-    "Martin James Bartlett",
-    "Felicity Tomkins",
-    "Samantha Price",
-    "Seán Tester",
-    "Andri Björn Róbertsson",
-    "Coro Spezzato"
-   ],
-   "description": "Celebrate the power and passion of Beethoven’s greatest works in an unforgettable and monumental evening of music and majesty. This all-Beethoven programme features two towering masterpieces performed by the Philharmonia Orchestra under the baton of Christopher Warren-Green . The evening opens with the bold and commanding Piano Concerto No. 5 ‘Emperor’ , a work of heroic spirit and lyrical beauty.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/CL_2027_Raymond%20Gubbay_Beethoven%20Ninth.png.avif?itok=yijK_Am4",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/beethovens-ninth",
-   "performances": [
-    {
-     "start": "2026-12-29T19:30:00+00:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2026-12-29",
-   "runEnd": "2026-12-29",
-   "priceMin": 27.5,
-   "tags": []
-  },
-  {
-   "id": "barbican--hamlet-hail-to-the-thief",
-   "venueId": "barbican",
-   "title": "Hamlet Hail to the Thief",
-   "genre": "theatre",
-   "space": "Barbican Theatre",
-   "people": [
-    "Jess Williams",
-    "Samuel Blenkin",
-    "Ami Tredrea",
-    "Paul Hilton",
-    "Claudia Harrison",
-    "Alby Baldwin",
-    "Brandon Grace",
-    "Felipe Pacheco"
-   ],
-   "description": "Shakespeare’s great tragedy and Radiohead’s critically acclaimed album collide for a mesmerising live experience that fuses theatre, music and movement. In this frenetic distillation of Shakespeare's masterpiece, music becomes part of the narrative.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/HHTTT_BarbicanWebsite_0.jpg.avif?itok=VwC6MP8G",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief",
-   "performances": [
-    {
-     "start": "2026-12-29T14:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2026-12-29T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2026-12-30T14:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2026-12-30T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2026-12-31T14:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-02T14:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-02T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-04T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-05T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-06T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-07T14:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-07T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-08T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-09T14:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-09T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-11T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-12T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-13T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-14T14:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-14T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-15T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-16T14:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-16T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-18T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-19T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-20T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-21T14:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-21T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-22T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-23T14:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-01-23T19:45:00+00:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-01-23",
-   "priceMin": 34,
-   "tags": []
   },
   {
    "id": "roh--the-nutcracker-peter-wright",
@@ -790,32 +384,409 @@
    ]
   },
   {
-   "id": "barbican--rachmaninovs-2nd-piano-concerto",
+   "id": "sadlers-wells--ebony-scrooge-zoonation-2026",
+   "venueId": "sadlers-wells",
+   "title": "Ebony Scrooge",
+   "subtitle": "ZooNation",
+   "genre": "dance",
+   "space": "Sadler's Wells East",
+   "company": "ZooNation",
+   "people": [],
+   "description": "Meet Ebony, the formidable mastermind behind a renowned fashion empire. Everyone’s nightmare boss, she’s cancelled Christmas for her landmark fashion show. Surrounded by wealth, style and success, she’s about to embark on a transformative journey accompanied by three mystical visitors. As she rediscovers her Caribbean roots, will Ebony discover the true meaning of happiness?",
+   "image": "https://images.sadlerswells.com/uploads/2026/02/ebony-scrooge-2700x1080-image-only_-Photography-Johan-Persson-Design-Gallusness-scaled.jpg?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/",
+   "performances": [
+    {
+     "start": "2026-12-29T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2026-12-30T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2026-12-30T19:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2026-12-31T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-02T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-02T19:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-03T14:30:00+00:00",
+     "status": "limited"
+    }
+   ],
+   "runStart": "2026-12-29",
+   "runEnd": "2027-01-03",
+   "priceMin": 15,
+   "tags": [
+    "family"
+   ]
+  },
+  {
+   "id": "sadlers-wells--the-snowman-2026",
+   "venueId": "sadlers-wells",
+   "title": "The Snowman",
+   "subtitle": "Let your imagination take flight",
+   "genre": "dance",
+   "space": "Peacock Theatre",
+   "people": [],
+   "description": "Join us for the world premiere of a brand-new production of The Snowman™ as it lands in London for Christmas 2026. For 32 years, The Snowman has enchanted theatre audiences, now, discover the next chapter of this much-loved story. Based on Raymond Briggs’ cherished book, The Rep’s sparkling new production features Howard Blake’s iconic score including the classic ‘Walking in the Air’, beautifully crafted puppets and of course, a gravity-defying friendship.",
+   "image": "https://images.sadlerswells.com/uploads/2026/11/Snowman-201026-JP00893-scaled.jpg?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/the-snowman-2026/",
+   "performances": [
+    {
+     "start": "2026-12-29T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2026-12-30T11:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2026-12-30T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2026-12-31T11:00:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2026-12-31T14:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-02T11:00:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-02T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-03T11:00:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-03T14:30:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2026-12-29",
+   "runEnd": "2027-01-03",
+   "priceMin": 30,
+   "tags": [
+    "premiere"
+   ]
+  },
+  {
+   "id": "sadlers-wells--matthew-bournes-new-adventures-cinderella",
+   "venueId": "sadlers-wells",
+   "title": "Cinderella",
+   "subtitle": "Matthew Bourne's New Adventures",
+   "genre": "dance",
+   "space": "Sadler's Wells Theatre",
+   "company": "Matthew Bourne's New Adventures",
+   "people": [],
+   "description": "New Adventures return to Sadler’s Wells this Christmas with the 30th Anniversary celebration of one of their most popular and beloved productions, Matthew Bourne’s Cinderella – a thrilling and evocative love story, set in London during the Second World War. Matthew Bourne’s epic interpretation of the classic fairytale, has, at its heart, a true war-time romance.",
+   "image": "https://images.sadlerswells.com/uploads/2026/06/8429_54_CIND_Sadlers_WebImage_2700x1080px_v1_opt1-scaled.jpg?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/matthew-bournes-new-adventures-cinderella/",
+   "performances": [
+    {
+     "start": "2026-12-29T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2026-12-29T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2026-12-30T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2026-12-30T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2026-12-31T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-02T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-02T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-03T14:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-05T19:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-06T19:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-07T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-07T19:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-08T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-09T14:30:00+00:00",
+     "status": "limited",
+     "note": "Audio described"
+    },
+    {
+     "start": "2027-01-09T19:30:00+00:00",
+     "status": "limited",
+     "note": "BSL interpreted, Post-show talk"
+    },
+    {
+     "start": "2027-01-10T14:00:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-12T19:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-13T19:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-14T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-14T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-15T19:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-16T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-16T19:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-17T14:00:00+00:00",
+     "status": "limited"
+    }
+   ],
+   "runStart": "2026-12-29",
+   "runEnd": "2027-01-17",
+   "priceMin": 15,
+   "tags": [
+    "audio-described"
+   ]
+  },
+  {
+   "id": "barbican--beethovens-ninth",
    "venueId": "barbican",
-   "title": "Rachmaninov’s 2nd Piano Concerto",
-   "subtitle": "Georges Bizet, Sergei Rachmaninov, Edward Elgar",
+   "title": "Beethoven’s Ninth",
+   "subtitle": "Beethoven",
    "genre": "classical",
    "space": "Hall",
    "company": "Philharmonia Orchestra",
    "people": [
-    "Georges Bizet",
-    "Sergei Rachmaninov",
-    "Edward Elgar",
-    "Toby Purser",
-    "Sam Armstrong"
+    "Beethoven",
+    "Christopher Warren-Green",
+    "Martin James Bartlett",
+    "Felicity Tomkins",
+    "Samantha Price",
+    "Seán Tester",
+    "Andri Björn Róbertsson",
+    "Coro Spezzato"
    ],
-   "description": "Enjoy an evening of classical music's most beloved compositions including Elgar’s Enigma Variations and Rachmaninov’s sublime Piano Concerto No.2 Spend an evening with loved ones, enjoying the festive cheer with a beautiful programme celebrating the connections we hold dear. Commence the evening with Elgar's Enigma Variations, 14 musical portraits of the composer’s friends and family, the first of which was dedicated to the composer’s wife Alice. The best known of the variations, No.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/470A2888%20.jpg.avif?itok=HUtRE2Ci",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/rachmaninovs-2nd-piano-concerto",
+   "description": "Celebrate the power and passion of Beethoven’s greatest works in an unforgettable and monumental evening of music and majesty. This all-Beethoven programme features two towering masterpieces performed by the Philharmonia Orchestra under the baton of Christopher Warren-Green. The evening opens with the bold and commanding Piano Concerto No. 5 ‘Emperor’, a work of heroic spirit and lyrical beauty.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/CL_2027_Raymond%20Gubbay_Beethoven%20Ninth.png.avif?itok=yijK_Am4",
+   "url": "https://www.barbican.org.uk/whats-on/2026/event/beethovens-ninth",
    "performances": [
     {
-     "start": "2026-12-30T19:30:00+00:00",
+     "start": "2026-12-29T19:30:00+00:00",
      "status": "available"
     }
    ],
-   "runStart": "2026-12-30",
-   "runEnd": "2026-12-30",
-   "priceMin": 26,
+   "runStart": "2026-12-29",
+   "runEnd": "2026-12-29",
+   "priceMin": 27.5,
+   "tags": []
+  },
+  {
+   "id": "barbican--hamlet-hail-to-the-thief",
+   "venueId": "barbican",
+   "title": "Hamlet Hail to the Thief",
+   "genre": "theatre",
+   "space": "Barbican Theatre",
+   "people": [
+    "Jess Williams",
+    "Samuel Blenkin",
+    "Ami Tredrea",
+    "Paul Hilton",
+    "Claudia Harrison",
+    "Alby Baldwin",
+    "Brandon Grace",
+    "Felipe Pacheco"
+   ],
+   "description": "Shakespeare’s great tragedy and Radiohead’s critically acclaimed album collide for a mesmerising live experience that fuses theatre, music and movement. In this frenetic distillation of Shakespeare's masterpiece, music becomes part of the narrative.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/HHTTT_BarbicanWebsite_0.jpg.avif?itok=VwC6MP8G",
+   "url": "https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief",
+   "performances": [
+    {
+     "start": "2026-12-29T14:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2026-12-29T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2026-12-30T14:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2026-12-30T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2026-12-31T14:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-02T14:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-02T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-04T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-05T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-06T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-07T14:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-07T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-08T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-09T14:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-09T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-11T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-12T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-13T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-14T14:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-14T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-15T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-16T14:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-16T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-18T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-19T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-20T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-21T14:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-21T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-22T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-23T14:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-23T19:45:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2026-12-29",
+   "runEnd": "2027-01-23",
+   "priceMin": 34,
    "tags": []
   },
   {
@@ -1042,6 +1013,35 @@
    "tags": []
   },
   {
+   "id": "barbican--rachmaninovs-2nd-piano-concerto",
+   "venueId": "barbican",
+   "title": "Rachmaninov’s 2nd Piano Concerto",
+   "subtitle": "Georges Bizet, Sergei Rachmaninov, Edward Elgar",
+   "genre": "classical",
+   "space": "Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Georges Bizet",
+    "Sergei Rachmaninov",
+    "Edward Elgar",
+    "Toby Purser",
+    "Sam Armstrong"
+   ],
+   "description": "Enjoy an evening of classical music's most beloved compositions including Elgar’s Enigma Variations and Rachmaninov’s sublime Piano Concerto No.2 Spend an evening with loved ones, enjoying the festive cheer with a beautiful programme celebrating the connections we hold dear. Commence the evening with Elgar's Enigma Variations, 14 musical portraits of the composer’s friends and family, the first of which was dedicated to the composer’s wife Alice. The best known of the variations, No.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/470A2888%20.jpg.avif?itok=HUtRE2Ci",
+   "url": "https://www.barbican.org.uk/whats-on/2026/event/rachmaninovs-2nd-piano-concerto",
+   "performances": [
+    {
+     "start": "2026-12-30T19:30:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2026-12-30",
+   "runEnd": "2026-12-30",
+   "priceMin": 26,
+   "tags": []
+  },
+  {
    "id": "cadogan-hall--ballet-nights-the-new-years-day-concert-2027",
    "venueId": "cadogan-hall",
    "title": "Ballet Nights",
@@ -1145,7 +1145,7 @@
     "Russell Thomas",
     "Sir Simon Rattle"
    ],
-   "description": "Experience the breadth of composer John Adams’ music, from relentless, pulsating minimalism to a powerful exploration of faith and social justice. One of a handful of true American greats, John Adams has enjoyed a long history with the LSO. These concerts form part of a journey into Adams’ unique world, marking his 80th birthday in 2027, beginning with his ‘symphony in one movement’ Frenzy .",
+   "description": "Experience the breadth of composer John Adams’ music, from relentless, pulsating minimalism to a powerful exploration of faith and social justice. One of a handful of true American greats, John Adams has enjoyed a long history with the LSO. These concerts form part of a journey into Adams’ unique world, marking his 80th birthday in 2027, beginning with his ‘symphony in one movement’ Frenzy.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Untitled%20design%20%2852%29.jpg.avif?itok=bhm1seJ0",
    "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrasir-simon-rattle-1",
    "performances": [
@@ -1241,7 +1241,7 @@
     "Chloe Lu Ye",
     "Mr Switch"
    ],
-   "description": "Symphonic Fusion offers a programme of striking creativity, where the city’s rich musical heritage and contemporary spirit are brought to life by the young musicians who define its future. The programme opens with Dani Howard’s Coalescence , a vivid orchestral portrait inspired by nature reclaiming urban cityscapes.",
+   "description": "Symphonic Fusion offers a programme of striking creativity, where the city’s rich musical heritage and contemporary spirit are brought to life by the young musicians who define its future. The programme opens with Dani Howard’s Coalescence, a vivid orchestral portrait inspired by nature reclaiming urban cityscapes.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/25%20-%20%28c%29%20-%20David%20Monteith-Hodge%20-%20Photographise%20please%20credit%20-%20LSSO%20Rehearsal%20130926%20-%20%28DMH_1527%29.jpg.avif?itok=0ij6vRpN",
    "url": "https://www.barbican.org.uk/whats-on/2027/event/london-schools-symphony-orchestra-symphonic-fusion",
    "performances": [
@@ -1297,31 +1297,6 @@
    "tags": []
   },
   {
-   "id": "barbican--london-symphony-orchestrajohn-adams",
-   "venueId": "barbican",
-   "title": "London Symphony Orchestra/John Adams",
-   "subtitle": "John Adams",
-   "genre": "classical",
-   "space": "Hall",
-   "people": [
-    "John Adams",
-    "Víkingur Ólafsson"
-   ],
-   "description": "A feast of John Adams including the fizzing Short Ride and a coruscating piano concerto composed for tonight’s soloist, Víkingur Ólafsson. Melodic, addictively rhythmic, uplifting and celebratory, the music of John Adams is a treat for the ears. Tonight’s concert, part of a series marking his 80th birthday, features the most exuberant of his many works, from the white heat of Short Ride in a Fast Machine to the urgent minimalist energy of ‘The Chairman Dances’ from Adams’ opera Nixon in China .",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/John%20Adams%20%E2%94%AC%C2%AE%20Riccardo%20Musacchio..jpg.avif?itok=GGZQk3Ux",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrajohn-adams",
-   "performances": [
-    {
-     "start": "2027-01-13T19:00:00+00:00",
-     "status": "soldout"
-    }
-   ],
-   "runStart": "2027-01-13",
-   "runEnd": "2027-01-13",
-   "priceMin": 22,
-   "tags": []
-  },
-  {
    "id": "roh--dark-nights",
    "venueId": "roh",
    "title": "Dark Nights",
@@ -1350,6 +1325,31 @@
    "priceMin": 15,
    "priceMax": 25,
    "durationMins": 90,
+   "tags": []
+  },
+  {
+   "id": "barbican--london-symphony-orchestrajohn-adams",
+   "venueId": "barbican",
+   "title": "London Symphony Orchestra/John Adams",
+   "subtitle": "John Adams",
+   "genre": "classical",
+   "space": "Hall",
+   "people": [
+    "John Adams",
+    "Víkingur Ólafsson"
+   ],
+   "description": "A feast of John Adams including the fizzing Short Ride and a coruscating piano concerto composed for tonight’s soloist, Víkingur Ólafsson. Melodic, addictively rhythmic, uplifting and celebratory, the music of John Adams is a treat for the ears. Tonight’s concert, part of a series marking his 80th birthday, features the most exuberant of his many works, from the white heat of Short Ride in a Fast Machine to the urgent minimalist energy of ‘The Chairman Dances’ from Adams’ opera Nixon in China.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/John%20Adams%20%E2%94%AC%C2%AE%20Riccardo%20Musacchio..jpg.avif?itok=GGZQk3Ux",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrajohn-adams",
+   "performances": [
+    {
+     "start": "2027-01-13T19:00:00+00:00",
+     "status": "soldout"
+    }
+   ],
+   "runStart": "2027-01-13",
+   "runEnd": "2027-01-13",
+   "priceMin": 22,
    "tags": []
   },
   {
@@ -1481,33 +1481,6 @@
    "priceMin": 15.5,
    "priceMax": 17.5,
    "durationMins": 65,
-   "tags": []
-  },
-  {
-   "id": "barbican--beatrice-rana-in-recital",
-   "venueId": "barbican",
-   "title": "Beatrice Rana in Recital",
-   "subtitle": "Johann Sebastian Bach, Claude Debussy, Frederic Chopin",
-   "genre": "classical",
-   "space": "Hall",
-   "people": [
-    "Johann Sebastian Bach",
-    "Claude Debussy",
-    "Frederic Chopin",
-    "Beatrice Rana"
-   ],
-   "description": "Emotion, imagination and mind-boggling skill – this solo programme from Italian pianist Beatrice Rana has everything a piano fan could wish for. Discover why Italian pianist Beatrice Rana is regarded as one of the most exciting performers of her generation. Combining astonishing technical brilliance with sensitivity, imagination and expressive depth, she brings fresh perspective to some of the piano repertoire's most captivating works.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/BR1%20%281%29.jpg.avif?itok=LMFvn02h",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/beatrice-rana-in-recital",
-   "performances": [
-    {
-     "start": "2027-01-15T19:30:00+00:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-01-15",
-   "runEnd": "2027-01-15",
-   "priceMin": 24,
    "tags": []
   },
   {
@@ -1820,6 +1793,33 @@
    "tags": []
   },
   {
+   "id": "barbican--beatrice-rana-in-recital",
+   "venueId": "barbican",
+   "title": "Beatrice Rana in Recital",
+   "subtitle": "Johann Sebastian Bach, Claude Debussy, Frederic Chopin",
+   "genre": "classical",
+   "space": "Hall",
+   "people": [
+    "Johann Sebastian Bach",
+    "Claude Debussy",
+    "Frederic Chopin",
+    "Beatrice Rana"
+   ],
+   "description": "Emotion, imagination and mind-boggling skill – this solo programme from Italian pianist Beatrice Rana has everything a piano fan could wish for. Discover why Italian pianist Beatrice Rana is regarded as one of the most exciting performers of her generation. Combining astonishing technical brilliance with sensitivity, imagination and expressive depth, she brings fresh perspective to some of the piano repertoire's most captivating works.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/BR1%20%281%29.jpg.avif?itok=LMFvn02h",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/beatrice-rana-in-recital",
+   "performances": [
+    {
+     "start": "2027-01-15T19:30:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-01-15",
+   "runEnd": "2027-01-15",
+   "priceMin": 24,
+   "tags": []
+  },
+  {
    "id": "lso-st-lukes--figure-contented-rest-16-jan-27",
    "venueId": "lso-st-lukes",
    "title": "FIGURE: Contented Rest",
@@ -1887,7 +1887,7 @@
     "Olivia Chaney",
     "Passepartout Duo"
    ],
-   "description": "Night Tracks, live in concert: Olivia Chaney, Passepartout Duo and the BBC Symphony Orchestra present a programme for adventurous minds, inspired by the popular BBC Radio 3 and Radio 3 Unwind show. As night falls, folk singer Olivia Chaney and sonic adventurers Passepartout Duo join the BBC Symphony Orchestra for a special live edition of Night Tracks , presented by Sara Mohr-Pietsch and Hannah Peel .",
+   "description": "Night Tracks, live in concert: Olivia Chaney, Passepartout Duo and the BBC Symphony Orchestra present a programme for adventurous minds, inspired by the popular BBC Radio 3 and Radio 3 Unwind show. As night falls, folk singer Olivia Chaney and sonic adventurers Passepartout Duo join the BBC Symphony Orchestra for a special live edition of Night Tracks, presented by Sara Mohr-Pietsch and Hannah Peel.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Olivia%20Chaney%201920x1080.jpg.avif?itok=gAgAvKyC",
    "url": "https://www.barbican.org.uk/whats-on/2027/event/total-immersion-music-for-wellbeing-night-tracks-live",
    "performances": [
@@ -2107,6 +2107,54 @@
    "tags": []
   },
   {
+   "id": "roh--gotterdammerung-barrie-kosky",
+   "venueId": "roh",
+   "title": "Götterdämmerung",
+   "subtitle": "Richard Wagner",
+   "genre": "opera",
+   "space": "Main Stage",
+   "company": "The Royal Opera",
+   "people": [
+    "Richard Wagner",
+    "Barrie Kosky"
+   ],
+   "description": "Director Barrie Kosky situates this rich apocalyptic drama in a contemporary world of dream-like turmoil. A stellar cast, together with the full forces of the Orchestra of the Royal Opera House and Royal Opera Chorus, bring opera’s greatest journey to its shattering end.",
+   "image": "https://images.prismic.io/royal-opera-house/adzDYJ1ZCF7ETIa6_GOTTERDAMMERUNG_RBO_0120FinalFinal_WEB.jpg?auto=format,compress&rect=0,67,4500,3375&w=960&h=720",
+   "url": "https://www.rbo.org.uk/production/gotterdammerung-barrie-kosky",
+   "performances": [
+    {
+     "start": "2027-01-21T16:00:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-01-24T14:30:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-01-27T16:00:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-01-30T16:00:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-02-03T16:00:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-02-07T14:30:00+00:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-01-21",
+   "runEnd": "2027-02-07",
+   "priceMin": 60,
+   "priceMax": 420,
+   "durationMins": 370,
+   "tags": []
+  },
+  {
    "id": "sadlers-wells--martha-graham-dance-programme-b",
    "venueId": "sadlers-wells",
    "title": "Dancing Our Times - Programme B",
@@ -2161,54 +2209,6 @@
    "runStart": "2027-01-21",
    "runEnd": "2027-01-21",
    "priceMin": 29,
-   "tags": []
-  },
-  {
-   "id": "roh--gotterdammerung-barrie-kosky",
-   "venueId": "roh",
-   "title": "Götterdämmerung",
-   "subtitle": "Richard Wagner",
-   "genre": "opera",
-   "space": "Main Stage",
-   "company": "The Royal Opera",
-   "people": [
-    "Richard Wagner",
-    "Barrie Kosky"
-   ],
-   "description": "Director Barrie Kosky situates this rich apocalyptic drama in a contemporary world of dream-like turmoil. A stellar cast, together with the full forces of the Orchestra of the Royal Opera House and Royal Opera Chorus, bring opera’s greatest journey to its shattering end.",
-   "image": "https://images.prismic.io/royal-opera-house/adzDYJ1ZCF7ETIa6_GOTTERDAMMERUNG_RBO_0120FinalFinal_WEB.jpg?auto=format,compress&rect=0,67,4500,3375&w=960&h=720",
-   "url": "https://www.rbo.org.uk/production/gotterdammerung-barrie-kosky",
-   "performances": [
-    {
-     "start": "2027-01-21T16:00:00+00:00",
-     "status": "unknown"
-    },
-    {
-     "start": "2027-01-24T14:30:00+00:00",
-     "status": "unknown"
-    },
-    {
-     "start": "2027-01-27T16:00:00+00:00",
-     "status": "unknown"
-    },
-    {
-     "start": "2027-01-30T16:00:00+00:00",
-     "status": "unknown"
-    },
-    {
-     "start": "2027-02-03T16:00:00+00:00",
-     "status": "unknown"
-    },
-    {
-     "start": "2027-02-07T14:30:00+00:00",
-     "status": "unknown"
-    }
-   ],
-   "runStart": "2027-01-21",
-   "runEnd": "2027-02-07",
-   "priceMin": 60,
-   "priceMax": 420,
-   "durationMins": 370,
    "tags": []
   },
   {
@@ -2694,36 +2694,6 @@
    "tags": []
   },
   {
-   "id": "barbican--lawrence-power-and-vilde-frang-travellers-tales",
-   "venueId": "barbican",
-   "title": "Lawrence Power and Vilde Frang: Travellers Tales",
-   "subtitle": "Franz Schubert, George Enescu, Krzysztof Penderecki, Johann Sebastian Bach",
-   "genre": "classical",
-   "space": "Hall",
-   "people": [
-    "Franz Schubert",
-    "George Enescu",
-    "Krzysztof Penderecki",
-    "Johann Sebastian Bach",
-    "Vilde Frang",
-    "Lawrence Power",
-    "Jessie Rodger"
-   ],
-   "description": "Two world-class string players come together to perform a captivating sequence of music that interacts with film and animated designs. Acclaimed violinist Vilde Frang and violist and Barbican artist-in-residence Lawrence Power join forces with creative director Jessie Rodger in this richly imaginative evening of music, exploring their mutual and solo repertoire against a backdrop of moving image ranging from from Enesco’s haunting The Fiddler to the uproarious story of Ferdinand the Bull .",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/Traveller%27s%20tale%20photo%20%28Matthew%20Johnson%29.jpg.avif?itok=dW8Q4Za6",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/lawrence-power-and-vilde-frang-travellers-tales",
-   "performances": [
-    {
-     "start": "2027-02-01T19:30:00+00:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-02-01",
-   "runEnd": "2027-02-01",
-   "priceMin": 19,
-   "tags": []
-  },
-  {
    "id": "roh--recitals-at-lunch",
    "venueId": "roh",
    "title": "Recitals at Lunch",
@@ -2772,6 +2742,36 @@
    "priceMin": 16,
    "priceMax": 16,
    "durationMins": 50,
+   "tags": []
+  },
+  {
+   "id": "barbican--lawrence-power-and-vilde-frang-travellers-tales",
+   "venueId": "barbican",
+   "title": "Lawrence Power and Vilde Frang: Travellers Tales",
+   "subtitle": "Franz Schubert, George Enescu, Krzysztof Penderecki, Johann Sebastian Bach",
+   "genre": "classical",
+   "space": "Hall",
+   "people": [
+    "Franz Schubert",
+    "George Enescu",
+    "Krzysztof Penderecki",
+    "Johann Sebastian Bach",
+    "Vilde Frang",
+    "Lawrence Power",
+    "Jessie Rodger"
+   ],
+   "description": "Two world-class string players come together to perform a captivating sequence of music that interacts with film and animated designs. Acclaimed violinist Vilde Frang and violist and Barbican artist-in-residence Lawrence Power join forces with creative director Jessie Rodger in this richly imaginative evening of music, exploring their mutual and solo repertoire against a backdrop of moving image ranging from from Enesco’s haunting The Fiddler to the uproarious story of Ferdinand the Bull.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/Traveller%27s%20tale%20photo%20%28Matthew%20Johnson%29.jpg.avif?itok=dW8Q4Za6",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/lawrence-power-and-vilde-frang-travellers-tales",
+   "performances": [
+    {
+     "start": "2027-02-01T19:30:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-02-01",
+   "runEnd": "2027-02-01",
+   "priceMin": 19,
    "tags": []
   },
   {
@@ -2859,64 +2859,6 @@
    "tags": []
   },
   {
-   "id": "barbican--philip-glass-dances",
-   "venueId": "barbican",
-   "title": "Philip Glass: Dances",
-   "subtitle": "Philip Glass",
-   "genre": "classical",
-   "space": "Hall",
-   "company": "James McVinnie Ensemble",
-   "people": [
-    "Philip Glass"
-   ],
-   "description": "Pulsing with hypnotic energy and raw creative force, a rare chance to experience Philip Glass' Dance Nos. 1-5, performed by James McVinnie Ensemble — trusted interpreters of Glass’s early works.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/c%20Sally%20Cohn.jpg.avif?itok=PsEtxcJI",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/philip-glass-dances",
-   "performances": [
-    {
-     "start": "2027-02-03T19:30:00+00:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-02-03",
-   "runEnd": "2027-02-03",
-   "priceMin": 26.5,
-   "tags": []
-  },
-  {
-   "id": "barbican--plexus-polaire-a-dolls-house",
-   "venueId": "barbican",
-   "title": "Plexus Polaire: A Doll’s House",
-   "genre": "theatre",
-   "space": "Theatre",
-   "people": [],
-   "description": "Masterfully crafted life-sized puppets and striking visuals combine in this remarkable take on Ibsen's classic drama about grabbing hold of freedom. And then there are spiders... Nora lives a seemingly perfect domestic life with her husband, Torvald.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/A%20Dolls%20House_Credit_Johan%20Karlsson.jpg.avif?itok=gOZO-jTn",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/plexus-polaire-a-dolls-house",
-   "performances": [
-    {
-     "start": "2027-02-03T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-02-04T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-02-05T19:45:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-02-06T19:45:00+00:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-02-03",
-   "runEnd": "2027-02-06",
-   "priceMin": 24,
-   "tags": []
-  },
-  {
    "id": "coliseum--la-traviata",
    "venueId": "coliseum",
    "title": "La traviata",
@@ -2999,6 +2941,64 @@
    "runEnd": "2027-03-13",
    "priceMin": 15,
    "durationMins": 110,
+   "tags": []
+  },
+  {
+   "id": "barbican--philip-glass-dances",
+   "venueId": "barbican",
+   "title": "Philip Glass: Dances",
+   "subtitle": "Philip Glass",
+   "genre": "classical",
+   "space": "Hall",
+   "company": "James McVinnie Ensemble",
+   "people": [
+    "Philip Glass"
+   ],
+   "description": "Pulsing with hypnotic energy and raw creative force, a rare chance to experience Philip Glass' Dance Nos. 1-5, performed by James McVinnie Ensemble — trusted interpreters of Glass’s early works.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-12/c%20Sally%20Cohn.jpg.avif?itok=PsEtxcJI",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/philip-glass-dances",
+   "performances": [
+    {
+     "start": "2027-02-03T19:30:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-02-03",
+   "runEnd": "2027-02-03",
+   "priceMin": 26.5,
+   "tags": []
+  },
+  {
+   "id": "barbican--plexus-polaire-a-dolls-house",
+   "venueId": "barbican",
+   "title": "Plexus Polaire: A Doll’s House",
+   "genre": "theatre",
+   "space": "Theatre",
+   "people": [],
+   "description": "Masterfully crafted life-sized puppets and striking visuals combine in this remarkable take on Ibsen's classic drama about grabbing hold of freedom. And then there are spiders... Nora lives a seemingly perfect domestic life with her husband, Torvald.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/A%20Dolls%20House_Credit_Johan%20Karlsson.jpg.avif?itok=gOZO-jTn",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/plexus-polaire-a-dolls-house",
+   "performances": [
+    {
+     "start": "2027-02-03T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-02-04T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-02-05T19:45:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-02-06T19:45:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-02-03",
+   "runEnd": "2027-02-06",
+   "priceMin": 24,
    "tags": []
   },
   {
@@ -3803,35 +3803,6 @@
    ]
   },
   {
-   "id": "barbican--london-symphony-orchestra-family-concert",
-   "venueId": "barbican",
-   "title": "London Symphony Orchestra: Family Concert",
-   "subtitle": "Ludwig van Beethoven, Rachel Leach",
-   "genre": "classical",
-   "space": "Hall",
-   "company": "London Symphony Orchestra",
-   "people": [
-    "Ludwig van Beethoven",
-    "Rachel Leach",
-    "William Long"
-   ],
-   "description": "A whistle-stop tour of Beethoven’s best bits! Discover his larger-than-life personality, his greatest music, and what once made him fling his food at a waiter!",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2024-04/classical_2024_LSO_FamilyConcert_image.jpg.avif?itok=MNeBGVp3",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestra-family-concert",
-   "performances": [
-    {
-     "start": "2027-02-13T14:30:00+00:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-02-13",
-   "runEnd": "2027-02-13",
-   "priceMin": 16,
-   "tags": [
-    "family"
-   ]
-  },
-  {
    "id": "coliseum--breaking-the-waves",
    "venueId": "coliseum",
    "title": "Breaking the Waves",
@@ -3879,6 +3850,35 @@
    "priceMin": 15,
    "durationMins": 155,
    "tags": []
+  },
+  {
+   "id": "barbican--london-symphony-orchestra-family-concert",
+   "venueId": "barbican",
+   "title": "London Symphony Orchestra: Family Concert – Why did Beethoven Throw the Stew?",
+   "subtitle": "Ludwig van Beethoven, Rachel Leach",
+   "genre": "classical",
+   "space": "Hall",
+   "company": "London Symphony Orchestra",
+   "people": [
+    "Ludwig van Beethoven",
+    "Rachel Leach",
+    "William Long"
+   ],
+   "description": "A whistle-stop tour of Beethoven’s best bits! Discover his larger-than-life personality, his greatest music, and what once made him fling his food at a waiter!",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2024-04/classical_2024_LSO_FamilyConcert_image.jpg.avif?itok=MNeBGVp3",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestra-family-concert",
+   "performances": [
+    {
+     "start": "2027-02-13T14:30:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-02-13",
+   "runEnd": "2027-02-13",
+   "priceMin": 16,
+   "tags": [
+    "family"
+   ]
   },
   {
    "id": "barbican--martha-argerich-plays-ravel",
@@ -4131,81 +4131,6 @@
    "tags": []
   },
   {
-   "id": "sadlers-wells--breakin-convention-back-to-the-lab-2027",
-   "venueId": "sadlers-wells",
-   "title": "Breakin’ Convention: Back to the Lab 2027",
-   "subtitle": "Back to the Lab invites you to witness and influence the development of four brand-new works by exciting hip hop theatre artists: Yuyao Huang – China, Joshua Nash – UK, Marina Melero – Madrid, Corey Owens – UK",
-   "genre": "dance",
-   "space": "Lilian Baylis Studio",
-   "people": [],
-   "description": "This showcase is the culmination of a two-week choreographic intensive, where artists have had the opportunity to test, learn and try new approaches to making work under the expert guidance of Breakin’ Convention’s faculty of celebrated mentors. Facilitated by Artistic Director Jonzi D, the audience is encouraged to share their thoughts and reflections on the works they’ve seen, to help guide the artists as they hone their craft.",
-   "image": "https://images.sadlerswells.com/uploads/2026/12/back_to_the_lab-scaled.jpg?resize=960%2C960",
-   "url": "https://www.sadlerswells.com/whats-on/breakin-convention-back-to-the-lab-2027/",
-   "performances": [
-    {
-     "start": "2027-02-20T19:45:00+00:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-02-20",
-   "runEnd": "2027-02-20",
-   "priceMin": 8,
-   "tags": []
-  },
-  {
-   "id": "barbican--gbsr-duo-james-weeks-blue-hours",
-   "venueId": "barbican",
-   "title": "GBSR Duo: James Weeks’ Blue Hours",
-   "genre": "classical",
-   "space": "St Giles' Cripplegate",
-   "people": [
-    "GBSR Duo"
-   ],
-   "description": "As afternoon turns to evening, listen to James Weeks’ Blue Hours unfold in St Giles’ Cripplegate, watching the changing sky through its stained glass windows. Blue Hours invites sustained listening and a chance to slow down, settle in and become immersed in sound.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Shausen%20SR%20gong%20%C2%A9%20Damian%20Griffiths%20%281%29.jpg.avif?itok=XygnAN-U",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/gbsr-duo-james-weeks-blue-hours",
-   "performances": [
-    {
-     "start": "2027-02-20T15:30:00+00:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-02-20",
-   "runEnd": "2027-02-20",
-   "priceMin": 31.5,
-   "tags": []
-  },
-  {
-   "id": "barbican--robert-levin-in-residence-bach-reimagined",
-   "venueId": "barbican",
-   "title": "Robert Levin in Residence: Bach Reimagined",
-   "subtitle": "JS Bach",
-   "genre": "classical",
-   "space": "Milton Court Concert Hall",
-   "people": [
-    "JS Bach",
-    "Eclectic Voices",
-    "Scott Stroman",
-    "Robert Levin",
-    "David Dolan",
-    "Emma Kirkby",
-    "Piran Legg"
-   ],
-   "description": "Enjoy an evening of Bach’s music, performed by acclaimed singers and instrumentalists, culminating in the composer's thrilling Magnificat. Conductor Scott Stroman leads adventurous choir Eclectic Voices and the Blaze Ensemble in a continuing creative collaboration with pianists Robert Levin and David Dolan , both renowned for their work in classical elaboration and improvisation.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/ScottStroman_S01_005_crop_exp%20copy.jpg.avif?itok=OwjIUbLT",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/robert-levin-in-residence-bach-reimagined",
-   "performances": [
-    {
-     "start": "2027-02-20T19:30:00+00:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-02-20",
-   "runEnd": "2027-02-20",
-   "priceMin": 30,
-   "tags": []
-  },
-  {
    "id": "globe--king-john",
    "venueId": "globe",
    "title": "King John",
@@ -4402,6 +4327,81 @@
    "tags": []
   },
   {
+   "id": "sadlers-wells--breakin-convention-back-to-the-lab-2027",
+   "venueId": "sadlers-wells",
+   "title": "Breakin’ Convention: Back to the Lab 2027",
+   "subtitle": "Back to the Lab invites you to witness and influence the development of four brand-new works by exciting hip hop theatre artists: Yuyao Huang – China, Joshua Nash – UK, Marina Melero – Madrid, Corey Owens – UK",
+   "genre": "dance",
+   "space": "Lilian Baylis Studio",
+   "people": [],
+   "description": "This showcase is the culmination of a two-week choreographic intensive, where artists have had the opportunity to test, learn and try new approaches to making work under the expert guidance of Breakin’ Convention’s faculty of celebrated mentors. Facilitated by Artistic Director Jonzi D, the audience is encouraged to share their thoughts and reflections on the works they’ve seen, to help guide the artists as they hone their craft.",
+   "image": "https://images.sadlerswells.com/uploads/2026/12/back_to_the_lab-scaled.jpg?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/breakin-convention-back-to-the-lab-2027/",
+   "performances": [
+    {
+     "start": "2027-02-20T19:45:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-02-20",
+   "runEnd": "2027-02-20",
+   "priceMin": 8,
+   "tags": []
+  },
+  {
+   "id": "barbican--gbsr-duo-james-weeks-blue-hours",
+   "venueId": "barbican",
+   "title": "GBSR Duo: James Weeks’ Blue Hours",
+   "genre": "classical",
+   "space": "St Giles' Cripplegate",
+   "people": [
+    "GBSR Duo"
+   ],
+   "description": "As afternoon turns to evening, listen to James Weeks’ Blue Hours unfold in St Giles’ Cripplegate, watching the changing sky through its stained glass windows. Blue Hours invites sustained listening and a chance to slow down, settle in and become immersed in sound.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Shausen%20SR%20gong%20%C2%A9%20Damian%20Griffiths%20%281%29.jpg.avif?itok=XygnAN-U",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/gbsr-duo-james-weeks-blue-hours",
+   "performances": [
+    {
+     "start": "2027-02-20T15:30:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-02-20",
+   "runEnd": "2027-02-20",
+   "priceMin": 31.5,
+   "tags": []
+  },
+  {
+   "id": "barbican--robert-levin-in-residence-bach-reimagined",
+   "venueId": "barbican",
+   "title": "Robert Levin in Residence: Bach Reimagined",
+   "subtitle": "JS Bach",
+   "genre": "classical",
+   "space": "Milton Court Concert Hall",
+   "people": [
+    "JS Bach",
+    "Eclectic Voices",
+    "Scott Stroman",
+    "Robert Levin",
+    "David Dolan",
+    "Emma Kirkby",
+    "Piran Legg"
+   ],
+   "description": "Enjoy an evening of Bach’s music, performed by acclaimed singers and instrumentalists, culminating in the composer's thrilling Magnificat. Conductor Scott Stroman leads adventurous choir Eclectic Voices and the Blaze Ensemble in a continuing creative collaboration with pianists Robert Levin and David Dolan, both renowned for their work in classical elaboration and improvisation.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/ScottStroman_S01_005_crop_exp%20copy.jpg.avif?itok=OwjIUbLT",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/robert-levin-in-residence-bach-reimagined",
+   "performances": [
+    {
+     "start": "2027-02-20T19:30:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-02-20",
+   "runEnd": "2027-02-20",
+   "priceMin": 30,
+   "tags": []
+  },
+  {
    "id": "cadogan-hall--salomon-orchestra-performs-prokofiev-and-shostakovich",
    "venueId": "cadogan-hall",
    "title": "Salomon Orchestra",
@@ -4430,6 +4430,27 @@
    "tags": []
   },
   {
+   "id": "coliseum--ballet-icons-gala-2027-entering-the-third-decade",
+   "venueId": "coliseum",
+   "title": "Ballet Icons Gala 2027 – Entering the Third Decade",
+   "subtitle": "After a stellar 20th anniversary celebration and a host of five-star reviews, the Ballet Icons Gala enters its third decade with a renewed ambition to surprise audiences through an unprecedented line-up of both internationally acclaimed ballet stars and exceptional emerging talents yet to be discovered by ballet lovers.",
+   "genre": "ballet",
+   "people": [],
+   "description": "The 2027 Gala will present a beautiful and diverse programme featuring beloved classical ballet highlights, rarely performed gems, and masterpieces by some of the world’s most sought-after contemporary choreographers. Once again, audiences will witness an extraordinary gathering of artists from many of the world’s leading ballet companies, including the The Royal Ballet, Paris Opera Ballet, La Scala Theatre Ballet, Berlin State Ballet, Vienna State Ballet, Bavarian State Ballet, Dutch National…",
+   "image": "https://londoncoliseum.org/wp-content/uploads/2026/06/BIG-2000-х1000.jpg",
+   "url": "https://londoncoliseum.org/events/ballet-icons-gala-2027-entering-the-third-decade/",
+   "performances": [
+    {
+     "start": "2027-02-21T19:00:00+00:00",
+     "status": "limited"
+    }
+   ],
+   "runStart": "2027-02-21",
+   "runEnd": "2027-02-21",
+   "priceMin": 40,
+   "tags": []
+  },
+  {
    "id": "barbican--london-symphony-orchestrasir-antonio-pappano-0",
    "venueId": "barbican",
    "title": "London Symphony Orchestra/Sir Antonio Pappano",
@@ -4455,64 +4476,6 @@
    "runStart": "2027-02-21",
    "runEnd": "2027-02-21",
    "priceMin": 22,
-   "tags": []
-  },
-  {
-   "id": "coliseum--ballet-icons-gala-2027-entering-the-third-decade",
-   "venueId": "coliseum",
-   "title": "Ballet Icons Gala 2027 – Entering the Third Decade",
-   "subtitle": "After a stellar 20th anniversary celebration and a host of five-star reviews, the Ballet Icons Gala enters its third decade with a renewed ambition to surprise audiences through an unprecedented line-up of both internationally acclaimed ballet stars and exceptional emerging talents yet to be discovered by ballet lovers.",
-   "genre": "ballet",
-   "people": [],
-   "description": "The 2027 Gala will present a beautiful and diverse programme featuring beloved classical ballet highlights, rarely performed gems, and masterpieces by some of the world’s most sought-after contemporary choreographers. Once again, audiences will witness an extraordinary gathering of artists from many of the world’s leading ballet companies, including the The Royal Ballet, Paris Opera Ballet, La Scala Theatre Ballet, Berlin State Ballet, Vienna State Ballet, Bavarian State Ballet, Dutch National…",
-   "image": "https://londoncoliseum.org/wp-content/uploads/2026/06/BIG-2000-х1000.jpg",
-   "url": "https://londoncoliseum.org/events/ballet-icons-gala-2027-entering-the-third-decade/",
-   "performances": [
-    {
-     "start": "2027-02-21T19:00:00+00:00",
-     "status": "limited"
-    }
-   ],
-   "runStart": "2027-02-21",
-   "runEnd": "2027-02-21",
-   "priceMin": 40,
-   "tags": []
-  },
-  {
-   "id": "barbican--guildhall-school-lisola-disabitata-by-joseph-haydn",
-   "venueId": "barbican",
-   "title": "Guildhall School: L’isola disabitata by Joseph Haydn",
-   "genre": "opera",
-   "space": "Silk Street Theatre",
-   "people": [
-    "Joseph Haydn",
-    "Dominic Wheeler",
-    "Martin Lloyd-Evans"
-   ],
-   "description": "What happens when a life is entirely shaped by a belief that turns out to be false? Delve into Joseph Haydn’s immensely expressive, four-hander dramatic opera.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/2027_Spring_Season_digital%20assets_LIsolata_1920x1080_no%20text.jpg.avif?itok=Rfeo4fL5",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/guildhall-school-lisola-disabitata-by-joseph-haydn",
-   "performances": [
-    {
-     "start": "2027-02-22T19:00:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-02-24T19:00:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-02-26T19:00:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-03-01T19:00:00+00:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-02-22",
-   "runEnd": "2027-03-01",
-   "priceMin": 30,
    "tags": []
   },
   {
@@ -4587,6 +4550,43 @@
    "tags": [
     "audio-described"
    ]
+  },
+  {
+   "id": "barbican--guildhall-school-lisola-disabitata-by-joseph-haydn",
+   "venueId": "barbican",
+   "title": "Guildhall School: L’isola disabitata by Joseph Haydn",
+   "genre": "opera",
+   "space": "Silk Street Theatre",
+   "people": [
+    "Joseph Haydn",
+    "Dominic Wheeler",
+    "Martin Lloyd-Evans"
+   ],
+   "description": "What happens when a life is entirely shaped by a belief that turns out to be false? Delve into Joseph Haydn’s immensely expressive, four-hander dramatic opera.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/2027_Spring_Season_digital%20assets_LIsolata_1920x1080_no%20text.jpg.avif?itok=Rfeo4fL5",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/guildhall-school-lisola-disabitata-by-joseph-haydn",
+   "performances": [
+    {
+     "start": "2027-02-22T19:00:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-02-24T19:00:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-02-26T19:00:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-03-01T19:00:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-02-22",
+   "runEnd": "2027-03-01",
+   "priceMin": 30,
+   "tags": []
   },
   {
    "id": "cadogan-hall--ballet-nights-030-from-paris-with-love",
@@ -5000,70 +5000,6 @@
    "tags": []
   },
   {
-   "id": "sadlers-wells--company-wayne-mcgregor-deepstaria-2027",
-   "venueId": "sadlers-wells",
-   "title": "Deepstaria",
-   "subtitle": "Company Wayne McGregor",
-   "genre": "dance",
-   "space": "Sadler's Wells Theatre",
-   "company": "Company Wayne McGregor",
-   "people": [],
-   "description": "Since the beginning of time, humankind has had a fascination with the void. From deep sea to deep space, these dark mysterious zones ignite both our imagination and our desire to explore our world to its limits. In returning to our stage Deepstaria – a title inspired by an enigmatic species of jellyfish with a stellar-sounding name – Wayne McGregor conjures a highly sensory, meditative pure dance and acoustic experience which reflects on our profound relationship with the void and our own…",
-   "image": "https://images.sadlerswells.com/uploads/2026/09/LEAD-IMAGE-Deepstaria-Company-Wayne-McGregor--Ravi-Deepres-2700-x-1080px-scaled.png?resize=960%2C960",
-   "url": "https://www.sadlerswells.com/whats-on/company-wayne-mcgregor-deepstaria-2027/",
-   "performances": [
-    {
-     "start": "2027-03-04T19:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-03-05T19:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-03-06T19:30:00+00:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-03-04",
-   "runEnd": "2027-03-06",
-   "priceMin": 15,
-   "tags": []
-  },
-  {
-   "id": "barbican--witness",
-   "venueId": "barbican",
-   "title": "WITNESS",
-   "genre": "theatre",
-   "space": "The Pit",
-   "people": [],
-   "description": "A powerful theatrical adaptation of Alex Wheatle’s novella exploring courage, loyalty and the price of telling the truth. Following an exclusion for a fight he did not start, Cornell finds himself in a Pupil Referral Unit full of young people who have been marginalised from mainstream schools. Here, Cornell is befriended by Ryan, a boy whose family hold a fearsome reputation.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/Witness_1.jpg.avif?itok=sShP1OKF",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/witness",
-   "performances": [
-    {
-     "start": "2027-03-04T19:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-03-05T19:30:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-03-06T14:00:00+00:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-03-06T19:30:00+00:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-03-04",
-   "runEnd": "2027-03-06",
-   "priceMin": 21.5,
-   "tags": []
-  },
-  {
    "id": "roh--les-boreades-rb-schlather",
    "venueId": "roh",
    "title": "Les Boréades",
@@ -5294,6 +5230,70 @@
    ]
   },
   {
+   "id": "sadlers-wells--company-wayne-mcgregor-deepstaria-2027",
+   "venueId": "sadlers-wells",
+   "title": "Deepstaria",
+   "subtitle": "Company Wayne McGregor",
+   "genre": "dance",
+   "space": "Sadler's Wells Theatre",
+   "company": "Company Wayne McGregor",
+   "people": [],
+   "description": "Since the beginning of time, humankind has had a fascination with the void. From deep sea to deep space, these dark mysterious zones ignite both our imagination and our desire to explore our world to its limits. In returning to our stage Deepstaria – a title inspired by an enigmatic species of jellyfish with a stellar-sounding name – Wayne McGregor conjures a highly sensory, meditative pure dance and acoustic experience which reflects on our profound relationship with the void and our own…",
+   "image": "https://images.sadlerswells.com/uploads/2026/09/LEAD-IMAGE-Deepstaria-Company-Wayne-McGregor--Ravi-Deepres-2700-x-1080px-scaled.png?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/company-wayne-mcgregor-deepstaria-2027/",
+   "performances": [
+    {
+     "start": "2027-03-04T19:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-03-05T19:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-03-06T19:30:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-03-04",
+   "runEnd": "2027-03-06",
+   "priceMin": 15,
+   "tags": []
+  },
+  {
+   "id": "barbican--witness",
+   "venueId": "barbican",
+   "title": "WITNESS",
+   "genre": "theatre",
+   "space": "The Pit",
+   "people": [],
+   "description": "A powerful theatrical adaptation of Alex Wheatle’s novella exploring courage, loyalty and the price of telling the truth. Following an exclusion for a fight he did not start, Cornell finds himself in a Pupil Referral Unit full of young people who have been marginalised from mainstream schools. Here, Cornell is befriended by Ryan, a boy whose family hold a fearsome reputation.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/Witness_1.jpg.avif?itok=sShP1OKF",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/witness",
+   "performances": [
+    {
+     "start": "2027-03-04T19:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-03-05T19:30:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-03-06T14:00:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-03-06T19:30:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-03-04",
+   "runEnd": "2027-03-06",
+   "priceMin": 21.5,
+   "tags": []
+  },
+  {
    "id": "lso-st-lukes--dutch-masters-van-baerle-trio-5-mar-27",
    "venueId": "lso-st-lukes",
    "title": "Dutch Masters: Van Baerle Trio",
@@ -5353,34 +5353,6 @@
    "tags": []
   },
   {
-   "id": "barbican--sakari-oramo-conducts-berliozs-symphonie-fantastique",
-   "venueId": "barbican",
-   "title": "Sakari Oramo conducts Berlioz’s Symphonie Fantastique",
-   "subtitle": "Alban Berg, Hector Berlioz",
-   "genre": "classical",
-   "space": "Hall",
-   "company": "BBC Symphony Orchestra",
-   "people": [
-    "Alban Berg",
-    "Hector Berlioz",
-    "Sakari Oramo",
-    "Anu Komsi"
-   ],
-   "description": "Swirling ball scene, grotesque witches dance, brutal execution and fatal attraction. Sakari Oramo pairs Berlioz’s Symphonie fantastique with the equally fervid imagination of Alban Berg.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-04/1_Sakari_Oramo_PURPLE.png.avif?itok=GnlugkDt",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/sakari-oramo-conducts-berliozs-symphonie-fantastique",
-   "performances": [
-    {
-     "start": "2027-03-05T19:30:00+00:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-03-05",
-   "runEnd": "2027-03-05",
-   "priceMin": 22,
-   "tags": []
-  },
-  {
    "id": "roh--il-trittico-richard-jones",
    "venueId": "roh",
    "title": "Il trittico",
@@ -5423,6 +5395,34 @@
    "priceMin": 12,
    "priceMax": 306,
    "durationMins": 220,
+   "tags": []
+  },
+  {
+   "id": "barbican--sakari-oramo-conducts-berliozs-symphonie-fantastique",
+   "venueId": "barbican",
+   "title": "Sakari Oramo conducts Berlioz’s Symphonie Fantastique",
+   "subtitle": "Alban Berg, Hector Berlioz",
+   "genre": "classical",
+   "space": "Hall",
+   "company": "BBC Symphony Orchestra",
+   "people": [
+    "Alban Berg",
+    "Hector Berlioz",
+    "Sakari Oramo",
+    "Anu Komsi"
+   ],
+   "description": "Swirling ball scene, grotesque witches dance, brutal execution and fatal attraction. Sakari Oramo pairs Berlioz’s Symphonie fantastique with the equally fervid imagination of Alban Berg.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-04/1_Sakari_Oramo_PURPLE.png.avif?itok=GnlugkDt",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/sakari-oramo-conducts-berliozs-symphonie-fantastique",
+   "performances": [
+    {
+     "start": "2027-03-05T19:30:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-03-05",
+   "runEnd": "2027-03-05",
+   "priceMin": 22,
    "tags": []
   },
   {
@@ -5486,7 +5486,7 @@
    "space": "Sadler's Wells Theatre",
    "company": "Scottish Ballet",
    "people": [],
-   "description": "Coppélia is the ★★★★★ ‘blistering, glossy blockbuster’ (The List) that took the 2022 Edinburgh International Festival by storm, wowing critics and audiences alike. This thrilling version of the ballet, which tells the story of Silicon Valley’s hottest new inventor Dr Coppélius and his latest AI creation ‘Coppélia’, is choreographed and directed by UK-based duo Morgann Runacre-Temple and Jessica Wright (known as Jess and Morgs), who recently made their Paris Opera Ballet debut with a major new…",
+   "description": "Coppélia is the ‘blistering, glossy blockbuster’ (The List) that took the 2022 Edinburgh International Festival by storm, wowing critics and audiences alike. This thrilling version of the ballet, which tells the story of Silicon Valley’s hottest new inventor Dr Coppélius and his latest AI creation ‘Coppélia’, is choreographed and directed by UK-based duo Morgann Runacre-Temple and Jessica Wright (known as Jess and Morgs), who recently made their Paris Opera Ballet debut with a major new…",
    "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Coppelia-Scottish-Ballet-2700-x-1080--Cem-Gultepe-scaled.jpg?resize=960%2C960",
    "url": "https://www.sadlerswells.com/whats-on/scottish-ballet-coppelia-2027/",
    "performances": [
@@ -5582,7 +5582,7 @@
   {
    "id": "barbican--boston-symphony-orchestra-beethoven-piano-concerto-no-1-p",
    "venueId": "barbican",
-   "title": "Boston Symphony Orchestra: Beethoven Piano Concerto No 1 & P",
+   "title": "Boston Symphony Orchestra: Beethoven Piano Concerto No 1 & Petrushka",
    "subtitle": "Ludwig van Beethoven, Igor Stravinsky",
    "genre": "classical",
    "space": "Hall",
@@ -5648,7 +5648,7 @@
   {
    "id": "barbican--boston-symphony-orchestra-beethoven-piano-concerto-no-2-f",
    "venueId": "barbican",
-   "title": "Boston Symphony Orchestra: Beethoven Piano Concerto No 2 & F",
+   "title": "Boston Symphony Orchestra: Beethoven Piano Concerto No 2 & Firebird",
    "subtitle": "Ludwig van Beethoven, Igor Stravinsky",
    "genre": "classical",
    "space": "Hall",
@@ -5674,7 +5674,7 @@
   {
    "id": "barbican--junior-guildhall-10-piece-perc-ensemble-wind-orchestra",
    "venueId": "barbican",
-   "title": "Junior Guildhall 10 Piece, Perc Ensemble & Wind Orchestra",
+   "title": "Junior Guildhall 10 Piece, Percussion Ensemble & Wind Orchestra",
    "genre": "classical",
    "space": "Milton Court Concert Hall",
    "people": [],
@@ -5695,7 +5695,7 @@
   {
    "id": "barbican--boston-symphony-orchestra-beethoven-the-rite-of-spring",
    "venueId": "barbican",
-   "title": "Boston Symphony Orchestra ; Beethoven & The Rite of Spring",
+   "title": "Boston Symphony Orchestra: Beethoven Symphony No 5 & The Rite of Spring",
    "subtitle": "Ludwig van Beethoven, Igor Stravinsky",
    "genre": "classical",
    "space": "Hall",
@@ -6371,7 +6371,7 @@
     "Tate Justus",
     "Amiya Brown"
    ],
-   "description": "Music artist Perfume Genius and choreographer Kate Wallich bring us their collaboration The Lesson, where his experimental pop meets her distinctive choreographic lens. The Lesson is a raw live music and dance performance inspired by The Piano Teacher , Elfriede Jelinek’s notorious novel, adapted by Michael Haneke.",
+   "description": "Music artist Perfume Genius and choreographer Kate Wallich bring us their collaboration The Lesson, where his experimental pop meets her distinctive choreographic lens. The Lesson is a raw live music and dance performance inspired by The Piano Teacher, Elfriede Jelinek’s notorious novel, adapted by Michael Haneke.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/370A8583%20%281%29.jpg.avif?itok=iHiVq0zq",
    "url": "https://www.barbican.org.uk/whats-on/2027/event/perfume-genius-kate-wallich-the-lesson",
    "performances": [
@@ -6571,7 +6571,7 @@
     "Stephen Whitson",
     "Fabian Aloise"
    ],
-   "description": "Based on the iconic Japanese manga phenomenon, this ★★★★★, 'exhilarating' (The Stage) new musical is on 'a whole other level' (The Guardian). With over 30 million copies sold worldwide, this ' triumphant, fantastical manga thriller' ( WhatsOnStage ) by Tsugumi Ohba and Takeshi Obata is a global sensation that has captivated audiences worldwide.",
+   "description": "Based on the iconic Japanese manga phenomenon, this 'exhilarating' (The Stage) new musical is on 'a whole other level' (The Guardian). With over 30 million copies sold worldwide, this ' triumphant, fantastical manga thriller' (WhatsOnStage) by Tsugumi Ohba and Takeshi Obata is a global sensation that has captivated audiences worldwide.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/PRIORITY%20-%20Death%20Note-0075%201%20%281%29.jpg.avif?itok=3IL2VyQj",
    "url": "https://www.barbican.org.uk/whats-on/2027/event/death-note-the-musical",
    "performances": [
@@ -6896,7 +6896,7 @@
   {
    "id": "barbican--love-icebox",
    "venueId": "barbican",
-   "title": "Love, Icebox",
+   "title": "Love, Icebox: Alice Sara Ott, Isabelle Huppert & Bryce Dessner",
    "subtitle": "John Cage, Bryce Dessner, Erik Satie",
    "genre": "classical",
    "space": "Hall",
@@ -7435,7 +7435,7 @@
   {
    "id": "barbican--czech-philharmonic-bartered-bride-rachmaninoff-concerto-2",
    "venueId": "barbican",
-   "title": "Czech Philharmonic: Bartered Bride, Rachmaninoff Concerto 2",
+   "title": "Czech Philharmonic/Semyon Bychkov: Bartered Bride, Rachmaninoff Piano Concerto No 2 & Symphonic Dances",
    "subtitle": "Bedřich Smetana, Sergei Rachmaninoff",
    "genre": "classical",
    "space": "Hall",
@@ -7481,7 +7481,7 @@
   {
    "id": "barbican--britten-sinfonia-cartoon-capers-and-liminal-loops",
    "venueId": "barbican",
-   "title": "Britten Sinfonia: Cartoon Capers and Liminal Loops",
+   "title": "Cartoon Capers and Liminal Loops – John Adams at 80",
    "subtitle": "John Adams, Donnacha Dennehy, Jessie Montgomery",
    "genre": "classical",
    "space": "Milton Court Concert Hall",
@@ -7510,7 +7510,7 @@
   {
    "id": "barbican--czech-philharmonic-vltava-rachmaninoffs-paganini",
    "venueId": "barbican",
-   "title": "Czech Philharmonic: Vltava, Rachmaninoff's Paganini",
+   "title": "Czech Philharmonic/Semyon Bychkov: Rachmaninoff's Rhapsody on a Theme of Paganini & Symphony No 2",
    "subtitle": "Bedřich Smetana, Sergei Rachmaninoff",
    "genre": "classical",
    "space": "Hall",
@@ -7649,7 +7649,7 @@
   {
    "id": "barbican--london-symphony-orchestrahalf-six-fix-americas-voice",
    "venueId": "barbican",
-   "title": "London Symphony Orchestra/Half Six Fix - America's Voice",
+   "title": "London Symphony Orchestra/Half Six Fix – America's Voice",
    "subtitle": "Charles Ives, George Gershwin arr Robert Russell Bennett",
    "genre": "classical",
    "space": "Hall",
@@ -8484,7 +8484,7 @@
   {
    "id": "barbican--total-immersion-the-music-of-rebecca-saunders-chamber-mus",
    "venueId": "barbican",
-   "title": "Total Immersion: The Music of Rebecca Saunders - Chamber Mus",
+   "title": "Total Immersion: The Music of Rebecca Saunders - Chamber Music",
    "genre": "classical",
    "space": "Milton Court Concert Hall",
    "people": [],
@@ -8513,7 +8513,7 @@
     "Rebecca Saunders",
     "Jack Seen"
    ],
-   "description": "Lash – Acts of Love: the UK premiere, in a concert staging, of Rebecca Saunders’s extraordinary new opera. “I wanted to ask…” A woman is suspended in the immediate aftermath of a death. She recounts fantasies and memories of love, loss, sex and sickness: the starting point for Lash , Rebecca Saunders’s and Ed Atkins’s uncompromising interrogation of passion, truth and the very physical business of being human.",
+   "description": "Lash – Acts of Love: the UK premiere, in a concert staging, of Rebecca Saunders’s extraordinary new opera. “I wanted to ask…” A woman is suspended in the immediate aftermath of a death. She recounts fantasies and memories of love, loss, sex and sickness: the starting point for Lash, Rebecca Saunders’s and Ed Atkins’s uncompromising interrogation of passion, truth and the very physical business of being human.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-04/1_SO_Rebecca_Saunders_3_YELLOW.png.avif?itok=lZVhPjKr",
    "url": "https://www.barbican.org.uk/whats-on/2027/event/total-immersion-rebecca-saunderss-lash-acts-of-love",
    "performances": [
@@ -8586,46 +8586,6 @@
    "tags": []
   },
   {
-   "id": "sadlers-wells--phoenix-dance-sincerely",
-   "venueId": "sadlers-wells",
-   "title": "Sincerely, The Breakfast Club",
-   "subtitle": "Phoenix Dance Theatre",
-   "genre": "dance",
-   "space": "Sadler's Wells East",
-   "company": "Phoenix Dance Theatre",
-   "people": [],
-   "description": "Inspired by the 1985 classic The Breakfast Club comes a new dance theatre work by Phoenix Dance Theatre. Through a multicultural lens for a new generation, Sincerely, The Breakfast Club reveals how shared vulnerability can break down stereotypes and create moments of genuine connection. Set within the confines of a school library, five strangers emerge from their cliques, realising that they have more in common than they once thought.",
-   "image": "https://images.sadlerswells.com/uploads/2026/12/Pheonix_TheBreakfastClub_imageonly_Square.jpg?resize=960%2C960",
-   "url": "https://www.sadlerswells.com/whats-on/phoenix-dance-sincerely/",
-   "performances": [
-    {
-     "start": "2027-04-28T19:30:00+01:00",
-     "status": "available",
-     "note": "BSL interpreted, Post-show talk"
-    },
-    {
-     "start": "2027-04-29T19:30:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-04-30T19:30:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-05-01T14:30:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-05-01T19:30:00+01:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-04-28",
-   "runEnd": "2027-05-01",
-   "priceMin": 15,
-   "tags": []
-  },
-  {
    "id": "roh--london-city-ballet-27",
    "venueId": "roh",
    "title": "London City Ballet",
@@ -8666,6 +8626,46 @@
    "priceMin": 6,
    "priceMax": 63,
    "durationMins": 70,
+   "tags": []
+  },
+  {
+   "id": "sadlers-wells--phoenix-dance-sincerely",
+   "venueId": "sadlers-wells",
+   "title": "Sincerely, The Breakfast Club",
+   "subtitle": "Phoenix Dance Theatre",
+   "genre": "dance",
+   "space": "Sadler's Wells East",
+   "company": "Phoenix Dance Theatre",
+   "people": [],
+   "description": "Inspired by the 1985 classic The Breakfast Club comes a new dance theatre work by Phoenix Dance Theatre. Through a multicultural lens for a new generation, Sincerely, The Breakfast Club reveals how shared vulnerability can break down stereotypes and create moments of genuine connection. Set within the confines of a school library, five strangers emerge from their cliques, realising that they have more in common than they once thought.",
+   "image": "https://images.sadlerswells.com/uploads/2026/12/Pheonix_TheBreakfastClub_imageonly_Square.jpg?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/phoenix-dance-sincerely/",
+   "performances": [
+    {
+     "start": "2027-04-28T19:30:00+01:00",
+     "status": "available",
+     "note": "BSL interpreted, Post-show talk"
+    },
+    {
+     "start": "2027-04-29T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-30T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-05-01T14:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-05-01T19:30:00+01:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-04-28",
+   "runEnd": "2027-05-01",
+   "priceMin": 15,
    "tags": []
   },
   {
@@ -8965,38 +8965,6 @@
    "tags": []
   },
   {
-   "id": "barbican--london-symphony-orchestrasir-antonio-pappano-1",
-   "venueId": "barbican",
-   "title": "London Symphony Orchestra/Sir Antonio Pappano",
-   "subtitle": "Ernest Chausson, Bernard Foccroulle, Alexander Scriabin",
-   "genre": "classical",
-   "space": "Hall",
-   "company": "London Symphony Orchestra",
-   "people": [
-    "Ernest Chausson",
-    "Bernard Foccroulle",
-    "Alexander Scriabin",
-    "Sir Antonio Pappano",
-    "Stéphane Degout",
-    "Sasha Cooke"
-   ],
-   "description": "Chausson and Scriabin transport us to intoxicating musical realms, plus a world premiere by the celebrated organist and composer Bernard Foccroulle. Passions run high in two dreamy, high-Romantic tone poems. Scored for soprano and orchestra and set against an oceanic backdrop, Chausson’s Poème de l’amour et de la mer blends the rich universes of Wagner and Debussy as it charts the course of a love affair.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/classical_2027_sashacooke_image.jpg.avif?itok=I-AQo9Gl",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrasir-antonio-pappano-1",
-   "performances": [
-    {
-     "start": "2027-05-06T19:00:00+01:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-05-06",
-   "runEnd": "2027-05-06",
-   "priceMin": 22,
-   "tags": [
-    "premiere"
-   ]
-  },
-  {
    "id": "roh--female-power",
    "venueId": "roh",
    "title": "Female Power",
@@ -9079,6 +9047,38 @@
    "priceMax": 128,
    "durationMins": 150,
    "tags": []
+  },
+  {
+   "id": "barbican--london-symphony-orchestrasir-antonio-pappano-1",
+   "venueId": "barbican",
+   "title": "London Symphony Orchestra/Sir Antonio Pappano",
+   "subtitle": "Ernest Chausson, Bernard Foccroulle, Alexander Scriabin",
+   "genre": "classical",
+   "space": "Hall",
+   "company": "London Symphony Orchestra",
+   "people": [
+    "Ernest Chausson",
+    "Bernard Foccroulle",
+    "Alexander Scriabin",
+    "Sir Antonio Pappano",
+    "Stéphane Degout",
+    "Sasha Cooke"
+   ],
+   "description": "Chausson and Scriabin transport us to intoxicating musical realms, plus a world premiere by the celebrated organist and composer Bernard Foccroulle. Passions run high in two dreamy, high-Romantic tone poems. Scored for soprano and orchestra and set against an oceanic backdrop, Chausson’s Poème de l’amour et de la mer blends the rich universes of Wagner and Debussy as it charts the course of a love affair.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/classical_2027_sashacooke_image.jpg.avif?itok=I-AQo9Gl",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestrasir-antonio-pappano-1",
+   "performances": [
+    {
+     "start": "2027-05-06T19:00:00+01:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-05-06",
+   "runEnd": "2027-05-06",
+   "priceMin": 22,
+   "tags": [
+    "premiere"
+   ]
   },
   {
    "id": "barbican--yeol-eum-son-plays-rachmaninovs-third-piano-concerto",
@@ -9393,7 +9393,7 @@
     "Gianandrea Noseda",
     "Nikolaj Szeps-Znaider"
    ],
-   "description": "Sibelius’ icy Violin Concerto offers a breathtaking window onto snow-swept Finland, while Prokofiev conjures comedy and nightmares in two vivid ballet suites. Prokofiev’s operas contain some of his most characterful music – this concert begins with the lyrical grandeur and neo-Classical elegance of the Summer Night Suite from Betrothal in a Monastery .",
+   "description": "Sibelius’ icy Violin Concerto offers a breathtaking window onto snow-swept Finland, while Prokofiev conjures comedy and nightmares in two vivid ballet suites. Prokofiev’s operas contain some of his most characterful music – this concert begins with the lyrical grandeur and neo-Classical elegance of the Summer Night Suite from Betrothal in a Monastery.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/classical_2027_ZnaiderNikola_image.jpg.avif?itok=n_obJwno",
    "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestragianandrea-noseda",
    "performances": [
@@ -9453,7 +9453,7 @@
   {
    "id": "barbican--dalia-stasevska-conducts-isabelle-faust",
    "venueId": "barbican",
-   "title": "Dalia Stasevska conducts Isabelle Faust",
+   "title": "Dalia Stasevska conducts Isabelle Faust in Berg’s Violin Concerto",
    "subtitle": "Jean Sibelius, Alban Berg, John Adams",
    "genre": "classical",
    "space": "Hall",
@@ -9540,7 +9540,7 @@
   {
    "id": "barbican--il-pomo-doro-stradellis-san-giovanni-battista",
    "venueId": "barbican",
-   "title": "Il Pomo D'Oro: Stradelli's San Giovanni Battista",
+   "title": "Il Pomo D'Oro: Stradella's San Giovanni Battista",
    "subtitle": "Alessandro Stradella",
    "genre": "classical",
    "space": "Hall",
@@ -9761,7 +9761,7 @@
     "Aslıhan And Say",
     "Serdar Barçın"
    ],
-   "description": "The world-renowned classical pianist crosses into jazz, reimagining his classical arrangements and exploring the art of improvisation with his jazz quintet. Say Plays Jazz marks a new chapter for world-renowned pianist and composer Fazıl Say , bringing his classical voice into dialogue with the freedom and improvisational energy of jazz.",
+   "description": "The world-renowned classical pianist crosses into jazz, reimagining his classical arrangements and exploring the art of improvisation with his jazz quintet. Say Plays Jazz marks a new chapter for world-renowned pianist and composer Fazıl Say, bringing his classical voice into dialogue with the freedom and improvisational energy of jazz.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-10/1236x696-fazil-say-100.png.avif?itok=u83N2QyZ",
    "url": "https://www.barbican.org.uk/whats-on/2027/event/fazil-say",
    "performances": [
@@ -9964,7 +9964,7 @@
   {
    "id": "barbican--gewandhausorchester-beethovens-piano-concerto",
    "venueId": "barbican",
-   "title": "Gewandhausorchester: Beethoven's Piano Concerto",
+   "title": "Gewandhausorchester: Beethoven's Piano Concerto No 3 & Symphony No 3",
    "subtitle": "Ludwig van Beethoven",
    "genre": "classical",
    "space": "Hall",
@@ -9991,7 +9991,7 @@
   {
    "id": "barbican--gewandhausorchester-beethovens-piano-concerto-no-4",
    "venueId": "barbican",
-   "title": "Gewandhausorchester: Beethoven's Piano Concerto No 4 &",
+   "title": "Gewandhausorchester: Beethoven's Piano Concerto No 4 & Symphony No 7",
    "subtitle": "Ludwig van Beethoven",
    "genre": "classical",
    "space": "Hall",
@@ -10155,7 +10155,7 @@
   {
    "id": "barbican--gewandhausorchester-beethovens-symphony-no-6-concerto",
    "venueId": "barbican",
-   "title": "Gewandhausorchester: Beethoven's Symphony No 6; Concerto",
+   "title": "Gewandhausorchester: Beethoven's Symphony No 6 & Piano Concerto No 5",
    "subtitle": "Ludwig van Beethoven",
    "genre": "classical",
    "space": "Hall",
@@ -10165,7 +10165,7 @@
     "Andris Nelsons",
     "Lang Lang"
    ],
-   "description": "Two giants of the concert hall, the Gewandhausorchester and household-name pianist Lang Lang, perform Beethoven’s last and greatest piano concerto. With Andris Nelsons steering the Gewandhaus , you’ll be swept along on waves of glorious sound. The evening begins with the composer’s crowd-pleasing Pastoral Symphony.",
+   "description": "Two giants of the concert hall, the Gewandhausorchester and household-name pianist Lang Lang, perform Beethoven’s last and greatest piano concerto. With Andris Nelsons steering the Gewandhaus, you’ll be swept along on waves of glorious sound. The evening begins with the composer’s crowd-pleasing Pastoral Symphony.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Gewandhausorchester%20Leipzig%20%C2%A9%20Jens%20Gerber.jpg.avif?itok=p1JbCPw0",
    "url": "https://www.barbican.org.uk/whats-on/2027/event/gewandhausorchester-beethovens-symphony-no-6-concerto",
    "performances": [
@@ -10182,7 +10182,7 @@
   {
    "id": "barbican--stephanie-kayal-and-abed-kobeissy-galactic-crush-2",
    "venueId": "barbican",
-   "title": "Stephanie Kayal and Abed Kobeissy: Galactic Crush 2",
+   "title": "Stephanie Kayal and Abed Kobeissy: Galactic Crush 2 – Into the Cold",
    "genre": "dance",
    "space": "The Pit",
    "people": [
@@ -10368,7 +10368,7 @@
     "Alice Sara Ott",
     "Academy of St Martin in the Field"
    ],
-   "description": "Alice Sara Ott and Academy of St Martin in the Fields collaborate for the first time to perform one of Alice’s signature pieces and a powerful programme of Ravel, Stravinsky and Mozart. As part of her Barbican Residency, pianist Alice Sara Ott makes her first appearance with Academy of St Martin in the Fields , performing one of her signature works alongside a programme of music from distinct composers that intertwine in a harmonious mosaic of sounds.",
+   "description": "Alice Sara Ott and Academy of St Martin in the Fields collaborate for the first time to perform one of Alice’s signature pieces and a powerful programme of Ravel, Stravinsky and Mozart. As part of her Barbican Residency, pianist Alice Sara Ott makes her first appearance with Academy of St Martin in the Fields, performing one of her signature works alongside a programme of music from distinct composers that intertwine in a harmonious mosaic of sounds.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/26C46S_-_Alice_Sara_Ott_-_Julian_.2e16d0ba.fill-1439x617_Pp5xr58.jpg.avif?itok=9UCOyOPJ",
    "url": "https://www.barbican.org.uk/whats-on/2027/event/alice-sara-ott-academy-of-st-martins-in-the-fields",
    "performances": [
@@ -10500,13 +10500,124 @@
    "tags": []
   },
   {
+   "id": "globe--mother-courage-and-her-children",
+   "venueId": "globe",
+   "title": "Mother Courage and Her Children",
+   "subtitle": "Bertolt Brecht",
+   "genre": "theatre",
+   "space": "Globe Theatre",
+   "people": [
+    "Bertolt Brecht",
+    "James Maloney",
+    "Elle While"
+   ],
+   "description": "Michelle Terry returns as Mother Courage for a strictly limited run of Brecht's protest play in London's iconic Globe Theatre.",
+   "image": "https://images.shakespearesglobe.com/uploads/2026/01/Website_1600x1000_2_Mother-Courage-2027.jpg?resize=960%2C600",
+   "url": "https://www.shakespearesglobe.com/whats-on/mother-courage-and-her-children/",
+   "performances": [
+    {
+     "start": "2027-06-10T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-06-11T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-06-12T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-06-14T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-06-15T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-06-16T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-06-18T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-06-19T14:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-06-24T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-06-25T14:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-06-26T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-06-29T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-06-30T14:00:00+01:00",
+     "status": "available",
+     "note": "Audio described performance, Relaxed performance"
+    },
+    {
+     "start": "2027-07-02T19:30:00+01:00",
+     "status": "available",
+     "note": "British Sign Language performance"
+    },
+    {
+     "start": "2027-07-03T14:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-07-12T19:30:00+01:00",
+     "status": "available",
+     "note": "Captioned performance"
+    },
+    {
+     "start": "2027-07-14T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-07-15T14:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-07-16T19:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-07-17T14:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-07-17T19:30:00+01:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-06-10",
+   "runEnd": "2027-07-17",
+   "priceMin": 5,
+   "priceMax": 94,
+   "durationMins": 150,
+   "tags": []
+  },
+  {
    "id": "barbican--fiddler-on-the-roof",
    "venueId": "barbican",
    "title": "Fiddler on the Roof",
    "genre": "theatre",
    "space": "Theatre",
    "people": [],
-   "description": "A theatrical triumph, Regent’s Park Open Air Theatre’s critically acclaimed, Olivier Award-winning production returns to our stage for a strictly limited run. Brought to life by a powerhouse creative team, the landmark production includes direction by Jordan Fein ( Oklahoma!, Into The Woods ), choreography by Julia Cheng ( Cabaret ) and design by Tom Scutt (2024 Tony Award winner for Cabaret ).",
+   "description": "A theatrical triumph, Regent’s Park Open Air Theatre’s critically acclaimed, Olivier Award-winning production returns to our stage for a strictly limited run. Brought to life by a powerhouse creative team, the landmark production includes direction by Jordan Fein (Oklahoma!, Into The Woods), choreography by Julia Cheng (Cabaret) and design by Tom Scutt (2024 Tony Award winner for Cabaret).",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2025-06/Photography%20by_%20Marc%20Brenner%20%285%29.jpg.avif?itok=DrvVR1Y1",
    "url": "https://www.barbican.org.uk/whats-on/2027/event/fiddler-on-the-roof",
    "performances": [
@@ -10869,117 +10980,6 @@
    "tags": []
   },
   {
-   "id": "globe--mother-courage-and-her-children",
-   "venueId": "globe",
-   "title": "Mother Courage and Her Children",
-   "subtitle": "Bertolt Brecht",
-   "genre": "theatre",
-   "space": "Globe Theatre",
-   "people": [
-    "Bertolt Brecht",
-    "James Maloney",
-    "Elle While"
-   ],
-   "description": "Michelle Terry returns as Mother Courage for a strictly limited run of Brecht's protest play in London's iconic Globe Theatre.",
-   "image": "https://images.shakespearesglobe.com/uploads/2026/01/Website_1600x1000_2_Mother-Courage-2027.jpg?resize=960%2C600",
-   "url": "https://www.shakespearesglobe.com/whats-on/mother-courage-and-her-children/",
-   "performances": [
-    {
-     "start": "2027-06-10T19:30:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-06-11T19:30:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-06-12T19:30:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-06-14T19:30:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-06-15T19:30:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-06-16T19:30:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-06-18T19:30:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-06-19T14:00:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-06-24T19:30:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-06-25T14:00:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-06-26T19:30:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-06-29T19:30:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-06-30T14:00:00+01:00",
-     "status": "available",
-     "note": "Audio described performance, Relaxed performance"
-    },
-    {
-     "start": "2027-07-02T19:30:00+01:00",
-     "status": "available",
-     "note": "British Sign Language performance"
-    },
-    {
-     "start": "2027-07-03T14:00:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-07-12T19:30:00+01:00",
-     "status": "available",
-     "note": "Captioned performance"
-    },
-    {
-     "start": "2027-07-14T19:30:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-07-15T14:00:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-07-16T19:30:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-07-17T14:00:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-07-17T19:30:00+01:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-06-10",
-   "runEnd": "2027-07-17",
-   "priceMin": 5,
-   "priceMax": 94,
-   "durationMins": 150,
-   "tags": []
-  },
-  {
    "id": "roh--next-generation-festival-27",
    "venueId": "roh",
    "title": "Next Generation Festival 2027",
@@ -11088,7 +11088,7 @@
     "Jonathan Morton",
     "Caroline Shaw"
    ],
-   "description": "The Pulitzer Prize-winning composer and vocalist joins forces with the pioneering Scottish Ensemble in a rare collaboration that places the artist's voice at its heart. Singing her own music, including songs inspired by Scottish texts, Caroline Shaw 's distinctive sound world is set alongside works by JS Bach , John Adams and Philip Glass .",
+   "description": "The Pulitzer Prize-winning composer and vocalist joins forces with the pioneering Scottish Ensemble in a rare collaboration that places the artist's voice at its heart. Singing her own music, including songs inspired by Scottish texts, Caroline Shaw 's distinctive sound world is set alongside works by JS Bach, John Adams and Philip Glass.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-04/Caroline%20Shaw%20724%20-%20credit%20Kait%20Moreno%202017.jpg.avif?itok=YiXjvP49",
    "url": "https://www.barbican.org.uk/whats-on/2027/event/scottish-ensemble-caroline-shaw",
    "performances": [
@@ -11161,36 +11161,6 @@
    "tags": []
   },
   {
-   "id": "barbican--london-symphony-orchestraelim-chan",
-   "venueId": "barbican",
-   "title": "London Symphony Orchestra/Elim Chan",
-   "subtitle": "John Adams, Laila Arafah, Joel Järventausta, Yunho Jeong",
-   "genre": "classical",
-   "space": "Hall",
-   "company": "London Symphony Orchestra",
-   "people": [
-    "John Adams",
-    "Laila Arafah",
-    "Joel Järventausta",
-    "Yunho Jeong",
-    "Elim Chan",
-    "James Fountain"
-   ],
-   "description": "A chance to hear new works by composers from the LSO Helen Hamlyn Panufnik Composers’ Scheme, plus high energy from US composer John Adams. Tonight’s concert is a feast of new music, composed by recent alumni of the LSO Helen Hamlyn Panufnik Composers’ Scheme. The scheme offers six early-career composers the chance to write for a symphony orchestra and hear their work performed by one of the world’s finest ensembles.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/LSO%20Chan%20Barbican%20080226%200183.jpg.avif?itok=F0ACqzeo",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestraelim-chan",
-   "performances": [
-    {
-     "start": "2027-06-17T19:00:00+01:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-06-17",
-   "runEnd": "2027-06-17",
-   "priceMin": 22,
-   "tags": []
-  },
-  {
    "id": "roh--heritage-classics",
    "venueId": "roh",
    "title": "Heritage Classics",
@@ -11243,6 +11213,36 @@
    "tags": []
   },
   {
+   "id": "barbican--london-symphony-orchestraelim-chan",
+   "venueId": "barbican",
+   "title": "London Symphony Orchestra/Elim Chan",
+   "subtitle": "John Adams, Laila Arafah, Joel Järventausta, Yunho Jeong",
+   "genre": "classical",
+   "space": "Hall",
+   "company": "London Symphony Orchestra",
+   "people": [
+    "John Adams",
+    "Laila Arafah",
+    "Joel Järventausta",
+    "Yunho Jeong",
+    "Elim Chan",
+    "James Fountain"
+   ],
+   "description": "A chance to hear new works by composers from the LSO Helen Hamlyn Panufnik Composers’ Scheme, plus high energy from US composer John Adams. Tonight’s concert is a feast of new music, composed by recent alumni of the LSO Helen Hamlyn Panufnik Composers’ Scheme. The scheme offers six early-career composers the chance to write for a symphony orchestra and hear their work performed by one of the world’s finest ensembles.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/LSO%20Chan%20Barbican%20080226%200183.jpg.avif?itok=F0ACqzeo",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/london-symphony-orchestraelim-chan",
+   "performances": [
+    {
+     "start": "2027-06-17T19:00:00+01:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-06-17",
+   "runEnd": "2027-06-17",
+   "priceMin": 22,
+   "tags": []
+  },
+  {
    "id": "lso-st-lukes--free-friday-lunchtime-concert-18-june-27",
    "venueId": "lso-st-lukes",
    "title": "Free Friday Lunchtime Concert",
@@ -11269,32 +11269,6 @@
    "tags": [
     "free"
    ]
-  },
-  {
-   "id": "sadlers-wells--five-dances",
-   "venueId": "sadlers-wells",
-   "title": "Five Dances",
-   "subtitle": "Five new works. One extraordinary night out.",
-   "genre": "dance",
-   "space": "Sadler's Wells East",
-   "people": [],
-   "description": "In Summer 2027, journey to Sadler’s Wells East for a brand-new choreographic adventure – introducing Five Dances. Five Dances is a building-wide festival takeover created with five of the most exciting artists working with dance in the United Kingdom today: Chandenie Gobardhan, Liam Francis, Malcolm Sutherland, Ray Young and Simeon Campbell.",
-   "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Five-Dances--Oliver-Rosser_2700x1080-master-OR-scaled.jpg?resize=960%2C960",
-   "url": "https://www.sadlerswells.com/whats-on/five-dances/",
-   "performances": [
-    {
-     "start": "2027-06-18T19:00:00+01:00",
-     "status": "available"
-    },
-    {
-     "start": "2027-06-19T19:00:00+01:00",
-     "status": "available"
-    }
-   ],
-   "runStart": "2027-06-18",
-   "runEnd": "2027-06-19",
-   "priceMin": 30,
-   "tags": []
   },
   {
    "id": "roh--hercules-barrie-kosky",
@@ -11352,6 +11326,32 @@
    ]
   },
   {
+   "id": "sadlers-wells--five-dances",
+   "venueId": "sadlers-wells",
+   "title": "Five Dances",
+   "subtitle": "Five new works. One extraordinary night out.",
+   "genre": "dance",
+   "space": "Sadler's Wells East",
+   "people": [],
+   "description": "In Summer 2027, journey to Sadler’s Wells East for a brand-new choreographic adventure – introducing Five Dances. Five Dances is a building-wide festival takeover created with five of the most exciting artists working with dance in the United Kingdom today: Chandenie Gobardhan, Liam Francis, Malcolm Sutherland, Ray Young and Simeon Campbell.",
+   "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Five-Dances--Oliver-Rosser_2700x1080-master-OR-scaled.jpg?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/five-dances/",
+   "performances": [
+    {
+     "start": "2027-06-18T19:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-06-19T19:00:00+01:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-06-18",
+   "runEnd": "2027-06-19",
+   "priceMin": 30,
+   "tags": []
+  },
+  {
    "id": "barbican--vox-anima-london-singers-and-voces8-let-my-love",
    "venueId": "barbican",
    "title": "Vox Anima London Singers and VOCES8: Let My Love…",
@@ -11367,7 +11367,7 @@
     "Barnaby Smith",
     "VOCES8"
    ],
-   "description": "Trace through profoundly human stories with the extraordinary power of the voice as Vox Anima London returns for a spectacular collaboration with the internationally acclaimed vocal ensemble, VOCES8. At the heart of this concert is Requiem by VOCES8 's composer-in-residence, Taylor Scott Davis , a moving piece that explores loss, remembrance, and the enduring promise of hope.",
+   "description": "Trace through profoundly human stories with the extraordinary power of the voice as Vox Anima London returns for a spectacular collaboration with the internationally acclaimed vocal ensemble, VOCES8. At the heart of this concert is Requiem by VOCES8 's composer-in-residence, Taylor Scott Davis, a moving piece that explores loss, remembrance, and the enduring promise of hope.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Voces8_1600x900-31-1600x900.jpg.avif?itok=wCxG8g_G",
    "url": "https://www.barbican.org.uk/whats-on/2027/event/vox-anima-london-singers-and-voces8-let-my-love",
    "performances": [
@@ -11652,7 +11652,7 @@
   {
    "id": "barbican--total-immersion-the-world-of-tove-jansson",
    "venueId": "barbican",
-   "title": "Total Immersion: The World of Tove Jansson",
+   "title": "Total Immersion: The World of Tove Jansson - Seasons in Moominvalley",
    "subtitle": "Jean Sibelius, Outi Tarkiainen, Lauri Porra",
    "genre": "classical",
    "space": "Hall",
@@ -12815,7 +12815,7 @@
     "Alice Sara Ott",
     "Andrew Staples"
    ],
-   "description": "Alice Sara Ott and Benjamin Appl unite for the world premiere of a new interpretation of Schubert’s Winterreise, directed by Andrew Staples. As part of her Barbican Residency, pianist Alice Sara Ott joins baritone Benjamin Appl for the world premiere of a new staging of Schubert’s Winterreise .",
+   "description": "Alice Sara Ott and Benjamin Appl unite for the world premiere of a new interpretation of Schubert’s Winterreise, directed by Andrew Staples. As part of her Barbican Residency, pianist Alice Sara Ott joins baritone Benjamin Appl for the world premiere of a new staging of Schubert’s Winterreise.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/Schubert%E2%80%99s%20Winterreise%20ASO.jpg.avif?itok=yuu6yY_H",
    "url": "https://www.barbican.org.uk/whats-on/2027/event/schuberts-winterreise-alice-sara-ott-benjamin-appl",
    "performances": [

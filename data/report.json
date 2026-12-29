@@ -1,13 +1,21 @@
 {
-  "generatedAt": "2026-12-29T12:17:12.890Z",
+  "generatedAt": "2026-12-29T12:21:38.541Z",
   "report": {
-    "coliseum": {
+    "sadlers-wells": {
       "ok": true,
-      "events": 7,
-      "withPerformances": 7,
+      "events": 50,
+      "withPerformances": 49,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 629
+      "ms": 1677
+    },
+    "barbican": {
+      "ok": true,
+      "events": 120,
+      "withPerformances": 119,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 4238
     }
   }
 }

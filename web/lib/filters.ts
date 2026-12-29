@@ -129,16 +129,20 @@ export function upcoming(events: Event[], today: string): Event[] {
 export const runLabel = (e: Event, today: string) =>
   e.datesApproximate ? `Dates TBA · ${fmtMonth(e.runStart)}` : fmtRun(e.runStart, e.runEnd, today);
 
+/** £15, £19.50 */
+const gbp = (n: number) => `£${Number.isInteger(n) ? n : n.toFixed(2)}`;
+
 export function priceLabel(e: Event): string {
   if (e.priceMin === undefined) return "";
-  if (e.priceMin === 0) return e.priceMax ? `Free – £${e.priceMax}` : "Free";
-  return `From £${e.priceMin}`;
+  if (e.priceMin === 0) return e.priceMax ? `Free – ${gbp(e.priceMax)}` : "Free";
+  return `From ${gbp(e.priceMin)}`;
 }
 
 export function priceRange(e: Event): string {
   if (e.priceMin === undefined) return "See venue for prices";
-  if (e.priceMax !== undefined && e.priceMax > e.priceMin) return `${e.priceMin === 0 ? "Free" : `£${e.priceMin}`} – £${e.priceMax}`;
-  return e.priceMin === 0 ? "Free" : `£${e.priceMin}`;
+  if (e.priceMax !== undefined && e.priceMax > e.priceMin) return `${e.priceMin === 0 ? "Free" : gbp(e.priceMin)} – ${gbp(e.priceMax)}`;
+  if (e.priceMin === 0) return "Free";
+  return e.priceMax === undefined ? `From ${gbp(e.priceMin)}` : gbp(e.priceMin);
 }
 
 export function highlightTag(e: Event, today: string): string | null {

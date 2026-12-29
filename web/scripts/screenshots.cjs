@@ -11,10 +11,12 @@ const base = process.env.BASE || "http://localhost:4174";
   const data = await (await fetch(`${base}/data/events.json`)).json();
   const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London" }).format(new Date());
   const ahead = (e) => e.performances.filter((p) => p.start.slice(0, 10) >= today).length;
-  // An event with several performances, ideally with a description and people.
-  const pick = [...data.events]
-    .filter((e) => ahead(e) >= 4 && !e.datesApproximate)
-    .sort((a, b) => Number(!!b.description) + Number(b.people.length > 0) - Number(!!a.description) - Number(a.people.length > 0) || ahead(b) - ahead(a))[0] || data.events[0];
+  // For the event shot: a handful of performances starting soon, ideally with a description and people.
+  const first = (e) => e.performances.map((p) => p.start.slice(0, 10)).filter((d) => d >= today).sort()[0];
+  const score = (e) => Number(!!e.description) + Number(e.people.length > 0) + Number(!!e.durationMins);
+  const pick = data.events
+    .filter((e) => ahead(e) >= 4 && ahead(e) <= 20 && !e.datesApproximate)
+    .sort((a, b) => score(b) - score(a) || first(a).localeCompare(first(b)))[0] || data.events[0];
   const long = [...data.events].sort((a, b) => b.title.length - a.title.length)[0];
   const vague = data.events.find((e) => e.datesApproximate);
 

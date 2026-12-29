@@ -32,6 +32,12 @@ try { previous = JSON.parse(await readFile(outFile, "utf8")).events ?? []; } cat
 const LOWBROW = /\bmusic of (hans )?zimmer|zimmer vs|john williams|film music|movie (music|classics)|symphonic cinema|in concert:? (the )?film|\bcandlelight\b|\btribute\b|\bvs\.? williams|disney|video game|anime|\bABBA\b|queen symphonic|motown|musicals? (gala|in concert)|west end (stars|gala)|conservatory:|drama school|\bstudents?\b production|graduate showcase/i;
 const isLowbrow = (e: Event) => LOWBROW.test(`${e.title} ${e.subtitle ?? ""}`);
 
+/** Cosmetic cleanup common to all venues. */
+function tidy(e: Event): Event {
+  const d = e.description.replace(/\s*[★☆]+\s*/g, " ").replace(/\(\s+/g, "(").replace(/\s+\)/g, ")").replace(/\bthis\s+,/g, "this").replace(/\s+([,.;:])/g, "$1").replace(/\s{2,}/g, " ").trim();
+  return { ...e, description: d };
+}
+
 const report: Record<string, any> = {};
 const fresh: Event[] = [];
 await Promise.all(scrapers.map(async (s) => {
@@ -41,7 +47,7 @@ await Promise.all(scrapers.map(async (s) => {
     const ok: Event[] = []; const errors: string[] = [];
     for (const r of raw) {
       const p = Event.safeParse(r);
-      if (p.success) { if (!isLowbrow(p.data)) ok.push(p.data); } else errors.push(`${(r as any)?.title ?? "?"}: ${p.error.issues.map((i) => i.path.join(".") + " " + i.message).join("; ")}`);
+      if (p.success) { if (!isLowbrow(p.data)) ok.push(tidy(p.data)); } else errors.push(`${(r as any)?.title ?? "?"}: ${p.error.issues.map((i) => i.path.join(".") + " " + i.message).join("; ")}`);
     }
     const ids = new Set<string>(); const deduped = ok.filter((e) => !ids.has(e.id) && ids.add(e.id));
     fresh.push(...deduped);

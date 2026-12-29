@@ -22,7 +22,7 @@ export function VenueGrid() {
             {VENUES.filter((v) => v.tier === tier).map((v) => {
               const n = data && now ? data.events.filter((e) => e.venueId === v.id && e.runEnd >= today).length : null;
               return (
-                <li key={v.id} className="card relative flex flex-col p-4 transition-colors hover:border-ink/30">
+                <li key={v.id} className="card relative flex flex-col px-3 py-4 sm:px-4 transition-colors hover:border-ink/30">
                   <Link href={`/venue/${v.id}/`} prefetch={false} className="font-display text-lg font-semibold leading-snug outline-none after:absolute after:inset-0 after:rounded-2xl focus-visible:after:outline-2 focus-visible:after:outline-ink sm:text-xl">
                     {v.short}
                   </Link>
@@ -34,8 +34,8 @@ export function VenueGrid() {
                     {v.notCovered && !n ? null : <span className="text-muted">{n === null ? "" : n === 0 ? "None listed" : `${n} upcoming`}</span>}
                   </span>
                   {v.notCovered && !n && (
-                    <a href={v.whatsOn} target="_blank" rel="noopener noreferrer" className="relative z-10 -mb-3 flex min-h-11 items-center gap-1 text-sm font-medium underline underline-offset-4">
-                      Check their listings <Out width={16} height={16} />
+                    <a href={v.whatsOn} target="_blank" rel="noopener noreferrer" className="relative z-10 -mb-3 flex min-h-11 items-center gap-1 whitespace-nowrap text-[13px] font-medium underline sm:text-sm underline-offset-4">
+                      Check their listings <Out width={15} height={15} className="shrink-0" />
                     </a>
                   )}
                 </li>
