@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T15:34:22.865Z",
+ "generatedAt": "2026-12-29T21:02:29.042Z",
  "events": [
   {
    "id": "old-vic--a-christmas-carol-2026",
@@ -30,29 +30,6 @@
     "captioned",
     "relaxed"
    ]
-  },
-  {
-   "id": "bridge--pride",
-   "venueId": "bridge",
-   "title": "Pride The Musical",
-   "genre": "theatre",
-   "people": [
-    "Samuel Barnett",
-    "Joe Boyle",
-    "Billy Cullum",
-    "Matthew Durkan",
-    "Gillian Elisa",
-    "Daniel Forrester",
-    "Dan Hand",
-    "Robin Hayward"
-   ],
-   "description": "Pride - A new musical based on an incredible true story",
-   "image": "https://images.ctfassets.net/le9bkneeoxws/1BQ2pRn0Ji8mXLVZIHW2np/4a7ee4bfd28bd211849ef42a21b066bf/PRIDE26_Q4_040_Post_Opening_Ticket_Agent_Buttons_LTD_AND_STAGE_DOOR_1200x600.jpg",
-   "url": "https://www.bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
-   "performances": [],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-05-08",
-   "tags": []
   },
   {
    "id": "roh--the-nutcracker-peter-wright",
@@ -595,6 +572,77 @@
    "tags": [
     "premiere"
    ]
+  },
+  {
+   "id": "bridge--pride",
+   "venueId": "bridge",
+   "title": "Pride The Musical",
+   "genre": "theatre",
+   "people": [
+    "Samuel Barnett",
+    "Joe Boyle",
+    "Billy Cullum",
+    "Matthew Durkan",
+    "Gillian Elisa",
+    "Daniel Forrester",
+    "Dan Hand",
+    "Robin Hayward"
+   ],
+   "description": "Pride - A new musical based on an incredible true story",
+   "image": "https://images.ctfassets.net/le9bkneeoxws/1BQ2pRn0Ji8mXLVZIHW2np/4a7ee4bfd28bd211849ef42a21b066bf/PRIDE26_Q4_040_Post_Opening_Ticket_Agent_Buttons_LTD_AND_STAGE_DOOR_1200x600.jpg",
+   "url": "https://www.bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
+   "performances": [],
+   "runStart": "2026-12-29",
+   "runEnd": "2027-05-08",
+   "tags": []
+  },
+  {
+   "id": "national-theatre--cloud-9",
+   "venueId": "national-theatre",
+   "title": "Cloud 9",
+   "genre": "theatre",
+   "space": "Lyttelton Theatre",
+   "people": [],
+   "description": "What happens when identity, power and desire collide across time? Caryl Churchill’s daring classic is reimagined by Dominic Cooke in a bold new production.",
+   "image": "https://images.nationaltheatre.org.uk/uploads/2026/05/Cloud-9-National-Theatre-1500x1500-1.jpg?resize=900%2C900&gravity",
+   "url": "https://www.nationaltheatre.org.uk/productions/cloud-9/",
+   "performances": [],
+   "runStart": "2026-12-29",
+   "runEnd": "2027-01-13",
+   "tags": [],
+   "manual": true
+  },
+  {
+   "id": "national-theatre--the-jungle-book",
+   "venueId": "national-theatre",
+   "title": "The Jungle Book",
+   "genre": "theatre",
+   "space": "Olivier Theatre",
+   "people": [],
+   "description": "This autumn, the beloved tale is reimagined and this thrilling new adaptation brings the jungle roaring to life on the Olivier stage.",
+   "image": "https://images.nationaltheatre.org.uk/uploads/2026/03/The-Jungle-Book-National-Theatre-2000x2000-1.jpg?resize=900%2C900&gravity",
+   "url": "https://www.nationaltheatre.org.uk/productions/the-jungle-book/",
+   "performances": [],
+   "runStart": "2026-12-29",
+   "runEnd": "2027-02-06",
+   "tags": [],
+   "manual": true
+  },
+  {
+   "id": "national-theatre--the-rise-and-fall-of-little-voice",
+   "venueId": "national-theatre",
+   "title": "The Rise and Fall of Little Voice",
+   "genre": "theatre",
+   "space": "Dorfman Theatre",
+   "people": [],
+   "description": "Jim Cartwright’s modern classic returns in a major new production featuring Francesca Mills (Silent Witness), directed by Robert Hastie (Standing at the Sky’s Edge).",
+   "image": "https://images.nationaltheatre.org.uk/uploads/2026/08/The-Rise-and-Fall-of-Little-Voice-National-Theatre-aw2-1500x1500-1.jpg?resize=900%2C900&gravity",
+   "url": "https://www.nationaltheatre.org.uk/productions/the-rise-and-fall-of-little-voice/",
+   "performances": [],
+   "runStart": "2026-12-29",
+   "runEnd": "2027-01-23",
+   "tags": [],
+   "manual": true
   },
   {
    "id": "roh--the-magic-flute-david-mcvicar",
@@ -3049,6 +3097,22 @@
    "runEnd": "2027-02-06",
    "priceMin": 15,
    "tags": []
+  },
+  {
+   "id": "national-theatre--samira",
+   "venueId": "national-theatre",
+   "title": "Samira",
+   "genre": "theatre",
+   "space": "Dorfman Theatre",
+   "people": [],
+   "description": "Thrilling, funny and provocative, Samira is a new play by Carmen Nasr (Under the Shadow), with May Calamawy and Joshua McGuire.",
+   "image": "https://images.nationaltheatre.org.uk/uploads/2026/09/Samira-artwork-National-Theatre-1500x1500-1.jpg?resize=900%2C900&gravity",
+   "url": "https://www.nationaltheatre.org.uk/productions/samira/",
+   "performances": [],
+   "runStart": "2027-02-04",
+   "runEnd": "2027-03-13",
+   "tags": [],
+   "manual": true
   },
   {
    "id": "sadlers-wells--pontes-ferreira-repertorio-n3",
