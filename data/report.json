@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T21:05:26.087Z",
+  "generatedAt": "2026-12-29T21:18:41.000Z",
   "report": {
-    "bridge": {
+    "southbank": {
       "ok": true,
-      "events": 1,
-      "withPerformances": 0,
+      "events": 48,
+      "withPerformances": 48,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 92
+      "ms": 2191
     },
     "manual": {
       "ok": true,

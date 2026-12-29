@@ -28,6 +28,12 @@ export default async function Page({ params }: Props) {
           <a className="btn" href={venue.whatsOn} target="_blank" rel="noopener noreferrer">Venue website <Out /></a>
         )}
       </div>
+      {venue.coverageNote && (
+        <p className="card mt-6 p-5 text-sm text-muted">
+          {venue.coverageNote}{" "}
+          <a className="font-medium text-ink underline underline-offset-4" href={venue.whatsOn} target="_blank" rel="noopener noreferrer">Full programme ↗</a>
+        </p>
+      )}
       {venue.notCovered && (
         <div className="card mt-6 p-5">
           <p>We can&apos;t read this venue&apos;s website automatically, so anything listed here is entered by hand and may be incomplete. See everything on at {venue.name}:</p>

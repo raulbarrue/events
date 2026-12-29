@@ -15,6 +15,8 @@ export interface Venue {
   whatsOn: string;
   /** Not yet covered automatically (site blocks automated requests): UI links straight to whatsOn. */
   notCovered?: true;
+  /** Shown on the venue page when only part of its programme is listed. */
+  coverageNote?: string;
 }
 
 export const VENUES: Venue[] = [
@@ -22,7 +24,7 @@ export const VENUES: Venue[] = [
   { id: "coliseum", name: "London Coliseum (ENO & English National Ballet)", short: "London Coliseum", area: "Covent Garden", address: "St Martin's Ln, London WC2N 4ES", lat: 51.5099, lng: -0.1265, url: "https://www.londoncoliseum.org", genres: ["opera", "ballet"], tier: "major", whatsOn: "https://www.eno.org/whats-on/" },
   { id: "sadlers-wells", name: "Sadler's Wells", short: "Sadler's Wells", area: "Islington", address: "Rosebery Ave, London EC1R 4TN", lat: 51.5292, lng: -0.1061, url: "https://www.sadlerswells.com", genres: ["dance", "ballet"], tier: "major", whatsOn: "https://www.sadlerswells.com/whats-on/" },
   { id: "the-place", name: "The Place", short: "The Place", area: "Euston", address: "17 Duke's Rd, London WC1H 9PY", lat: 51.5272, lng: -0.1296, url: "https://www.theplace.org.uk", genres: ["dance"], tier: "independent", whatsOn: "https://www.theplace.org.uk/whats-on", notCovered: true },
-  { id: "southbank", name: "Southbank Centre", short: "Southbank Centre", area: "South Bank", address: "Belvedere Rd, London SE1 8XX", lat: 51.5060, lng: -0.1166, url: "https://www.southbankcentre.co.uk", genres: ["classical", "dance", "opera"], tier: "major", whatsOn: "https://www.southbankcentre.co.uk/whats-on/", notCovered: true },
+  { id: "southbank", name: "Southbank Centre", short: "Southbank Centre", area: "South Bank", address: "Belvedere Rd, London SE1 8XX", lat: 51.5060, lng: -0.1166, url: "https://www.southbankcentre.co.uk", genres: ["classical", "dance", "opera"], tier: "major", whatsOn: "https://www.southbankcentre.co.uk/whats-on/", coverageNote: "Listed here: concerts by the resident London Philharmonic, Philharmonia and Orchestra of the Age of Enlightenment. Visiting orchestras, dance and everything else are on Southbank's own site." },
   { id: "barbican", name: "Barbican", short: "Barbican", area: "City", address: "Silk St, London EC2Y 8DS", lat: 51.5202, lng: -0.0938, url: "https://www.barbican.org.uk", genres: ["classical", "theatre", "dance", "opera"], tier: "major", whatsOn: "https://www.barbican.org.uk/whats-on" },
   { id: "lso-st-lukes", name: "LSO St Luke's", short: "LSO St Luke's", area: "Old Street", address: "161 Old St, London EC1V 9NG", lat: 51.5253, lng: -0.0927, url: "https://www.lso.co.uk", genres: ["classical"], tier: "major", whatsOn: "https://www.lso.co.uk/whats-on/" },
   { id: "wigmore-hall", name: "Wigmore Hall", short: "Wigmore Hall", area: "Marylebone", address: "36 Wigmore St, London W1U 2BP", lat: 51.5160, lng: -0.1491, url: "https://www.wigmore-hall.org.uk", genres: ["classical"], tier: "major", whatsOn: "https://www.wigmore-hall.org.uk/whats-on", notCovered: true },

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T21:05:26.074Z",
+ "generatedAt": "2026-12-29T21:18:40.991Z",
  "events": [
   {
    "id": "old-vic--a-christmas-carol-2026",
@@ -1988,6 +1988,35 @@
    "tags": []
   },
   {
+   "id": "southbank--lpo-sibeliuss-first",
+   "venueId": "southbank",
+   "title": "Sibelius’s First",
+   "subtitle": "Andrea Tarrodi, Jacob Mühlrad, Göran & Martin Fröst, Sibelius",
+   "genre": "classical",
+   "space": "Queen Elizabeth Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Anja Bihlmaier",
+    "Martin Fröst",
+    "Andrea Tarrodi",
+    "Jacob Mühlrad",
+    "Göran & Martin Fröst",
+    "Sibelius"
+   ],
+   "description": "The music of the North is alive with colour; you just need to listen. A bright, rippling song. A flash of multicoloured plumage. The iridescent marvel of the Aurora Borealis. The music of the North is alive with colour; you just need to listen, and no-one makes listening more of an adventure than Swedish clarinettist extraordinaire Martin Fröst.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270120_Martin-Frost_c-Sony-Music-Entertainment.jpg",
+   "url": "https://lpo.org.uk/event/sibeliuss-first/",
+   "performances": [
+    {
+     "start": "2027-01-20T18:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-01-20",
+   "runEnd": "2027-01-20",
+   "priceMin": 20.5,
+   "tags": []
+  },
+  {
    "id": "roh--gotterdammerung-barrie-kosky",
    "venueId": "roh",
    "title": "Götterdämmerung",
@@ -2489,6 +2518,34 @@
    "tags": []
   },
   {
+   "id": "southbank--lpo-hilary-hahn-plays-mozart",
+   "venueId": "southbank",
+   "title": "Hilary Hahn plays Mozart",
+   "subtitle": "R Schumann, Mozart, Brahms",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Karina Canellakis",
+    "Hilary Hahn",
+    "R Schumann",
+    "Mozart",
+    "Brahms"
+   ],
+   "description": "Witness a true superstar among violinists. They called it ‘Beethoven’s Tenth’, but when Brahms wrote his First Symphony he was very much his own man, and this mighty musical struggle is filled with a profound poetry and warmth. It’s ideal for LPO Principal Guest Conductor Karina Canellakis: critics have praised her ‘explosive chemistry’ with the LPO, and she’ll bring the same electricity to a Shakespearean overture by Brahms’s mentor Robert Schumann, and the teenage Mozart’s delightfully…",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270127_Hilary-Hahn_c-Chris-Lee-1.jpg",
+   "url": "https://lpo.org.uk/event/hilary-hahn-plays-mozart/",
+   "performances": [
+    {
+     "start": "2027-01-27T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-01-27",
+   "runEnd": "2027-01-27",
+   "priceMin": 19.5,
+   "tags": []
+  },
+  {
    "id": "wiltons--the-dead-2",
    "venueId": "wiltons",
    "title": "James Joyce’s The Dead",
@@ -2518,6 +2575,36 @@
    "priceMin": 14.5,
    "priceMax": 29,
    "durationMins": 125,
+   "tags": []
+  },
+  {
+   "id": "southbank--oae-a-viennese-house-party",
+   "venueId": "southbank",
+   "title": "A Viennese House Party",
+   "subtitle": "Mozart, Dittersdorf, Vanhal, Haydn",
+   "genre": "classical",
+   "space": "Queen Elizabeth Hall",
+   "company": "Orchestra of the Age of Enlightenment",
+   "people": [
+    "Jane Gower",
+    "Matthew Truscott",
+    "Mozart",
+    "Dittersdorf",
+    "Vanhal",
+    "Haydn"
+   ],
+   "description": "Lights up on four friends who get together to play string quartets (wild boys!). History remembers two of them as the greatest composers who ever lived – but who are the other two?",
+   "image": "https://oae.co.uk/wp-content/uploads/2026/04/27.01-A-Viennese-House-Party-1920x1080-Title-with-Jane.jpg",
+   "url": "https://oae.co.uk/event/a-viennese-house-party/",
+   "performances": [
+    {
+     "start": "2027-01-28T19:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-01-28",
+   "runEnd": "2027-01-28",
+   "priceMin": 18,
+   "priceMax": 84,
    "tags": []
   },
   {
@@ -3206,6 +3293,34 @@
    "tags": []
   },
   {
+   "id": "southbank--lpo-beethoven-and-tchaikovsky",
+   "venueId": "southbank",
+   "title": "Beethoven & Tchaikovsky",
+   "subtitle": "Unsuk Chin, Beethoven, Tchaikovsky",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Nikolaj Szeps-Znaider",
+    "Minsoo Sohn",
+    "Unsuk Chin",
+    "Beethoven",
+    "Tchaikovsky"
+   ],
+   "description": "A no-holds-barred autobiography, told in some music's greatest melodies. ‘Suddenly, with force!’ It’s 200 years since the death of Ludwig van Beethoven, but a spirit as unstoppable as his simply can’t be kept down. Unsuk Chin’s personal tribute to Beethoven is a brilliant upbeat to the First Piano Concerto by the man himself – music doesn’t get much more joyful. Pianist Minsoo Sohn immersed himself in Beethoven’s world for four years of acclaimed concerts, recordings and writings.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/210725_1530-Minsoo-Sohn-©-Sofia-Lambrou.jpg",
+   "url": "https://lpo.org.uk/event/beethoven-and-tchaikovsky/",
+   "performances": [
+    {
+     "start": "2027-02-06T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-06",
+   "runEnd": "2027-02-06",
+   "priceMin": 19.5,
+   "tags": []
+  },
+  {
    "id": "barbican--london-symphony-orchestraalain-altinoglu",
    "venueId": "barbican",
    "title": "London Symphony Orchestra/Alain Altinoglu",
@@ -3237,6 +3352,34 @@
    "tags": [
     "premiere"
    ]
+  },
+  {
+   "id": "southbank--phil-elgar-symphony-no-1-with-alexander-soddy",
+   "venueId": "southbank",
+   "title": "Elgar Symphony No. 1 with Alexander Soddy",
+   "subtitle": "Vaughan Williams, Mozart, Elgar",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Alexander Soddy",
+    "Piotr Anderszewski",
+    "Vaughan Williams",
+    "Mozart",
+    "Elgar"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. String radiance, Mozartian drama and Elgarian nobility shape this richly contrasted afternoon.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/05/30164337/Alexander-Soddy-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/elgar-symphony-no-1-with-alexander-soddy/",
+   "performances": [
+    {
+     "start": "2027-02-07T15:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-07",
+   "runEnd": "2027-02-07",
+   "priceMin": 15,
+   "tags": []
   },
   {
    "id": "wiltons--sense-and-sensibility",
@@ -3425,6 +3568,34 @@
    ]
   },
   {
+   "id": "southbank--lpo-strauss-saint-saens",
+   "venueId": "southbank",
+   "title": "Strauss & Saint-Saëns",
+   "subtitle": "Ives, R Strauss, Saint-Saëns",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Kahchun Wong",
+    "Iveta Apkalna",
+    "Ives",
+    "R Strauss",
+    "Saint-Saëns"
+   ],
+   "description": "High-voltage music, big questions, unforgettable moments. The orchestra pauses, the silence itself seems to quiver – and then with a single, mighty blast, the organ raises the roof. No-one who’s heard Saint-Saëns’s Third Symphony live ever forgets how it got its nickname, and if you haven’t heard it live you haven’t really heard it. That goes double for Richard Strauss’s Also sprach Zarathustra; one composer’s attempt to retell the entire history of humanity in ear-dazzling orchestral sound.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270210_Kakchun-Wong_c-Angie-Kremer-1.jpg",
+   "url": "https://lpo.org.uk/event/strauss-saint-saens/",
+   "performances": [
+    {
+     "start": "2027-02-10T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-10",
+   "runEnd": "2027-02-10",
+   "priceMin": 19.5,
+   "tags": []
+  },
+  {
    "id": "lso-st-lukes--mahan-esfahani-friends-solo-concert-11-feb-27",
    "venueId": "lso-st-lukes",
    "title": "Mahan Esfahani & Friends: Solo Concert",
@@ -3607,6 +3778,60 @@
    "priceMin": 15,
    "priceMax": 19,
    "durationMins": 120,
+   "tags": []
+  },
+  {
+   "id": "southbank--phil-steve-reich-at-90",
+   "venueId": "southbank",
+   "title": "Philharmonia Chamber Players: Steve Reich at 90",
+   "subtitle": "Reich",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Reich"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. The Philharmonia’s percussion section take centre stage as the Philharmonia Chamber Players celebrate the 90th birthday of the great American minimalist Steve Reich.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2020/02/04171007/Philharmonia_Percussion_20.01.19_022_credit-Belinda-Lawley_medium-res-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/steve-reich-at-90/",
+   "performances": [
+    {
+     "start": "2027-02-11T18:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-11",
+   "runEnd": "2027-02-11",
+   "priceMin": 0,
+   "priceMax": 0,
+   "tags": [
+    "free"
+   ]
+  },
+  {
+   "id": "southbank--phil-beethoven-1-reichs-desert-music",
+   "venueId": "southbank",
+   "title": "Beethoven 1 & Reich’s Desert Music",
+   "subtitle": "Adams, Beethoven, Reich",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Santtu-Matias Rouvali",
+    "Adams",
+    "Beethoven",
+    "Reich"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. Prices & Discounts",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/05/30170718/Beethoven-1-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/beethoven-1-reichs-desert-music/",
+   "performances": [
+    {
+     "start": "2027-02-11T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-11",
+   "runEnd": "2027-02-11",
+   "priceMin": 15,
    "tags": []
   },
   {
@@ -3916,6 +4141,66 @@
    "tags": []
   },
   {
+   "id": "southbank--lpo-lpo-showcase-junior-artists-2027",
+   "venueId": "southbank",
+   "title": "LPO Showcase: Junior Artists",
+   "subtitle": "Beethoven, Price, Barbara Harbach, Michael Taplin",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Shira Samuels-Shragg",
+    "Beethoven",
+    "Price",
+    "Barbara Harbach",
+    "Michael Taplin",
+    "Coleridge-Taylor"
+   ],
+   "description": "The LPO Junior Artists programme supports the progression of talented teenage musicians from backgrounds currently under-represented in professional UK orchestras. Junior Artists spend a season with us and become fully immersed in the workings of the LPO. They are each mentored by a member of the Orchestra, and take part in a variety of performances, behind-the-scenes activities and skills workshops, as well as events to inspire future generations of young musicians.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/LPO-Junior-Artist-_c-Benjamin-Ealovega.jpg",
+   "url": "https://lpo.org.uk/event/lpo-showcase-junior-artists-2027/",
+   "performances": [
+    {
+     "start": "2027-02-17T18:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-17",
+   "runEnd": "2027-02-17",
+   "priceMin": 0,
+   "priceMax": 0,
+   "tags": [
+    "free"
+   ]
+  },
+  {
+   "id": "southbank--lpo-shostakovichs-tenth",
+   "venueId": "southbank",
+   "title": "Paavo Järvi conducts Shostakovich’s Tenth",
+   "subtitle": "Tormis, Beethoven, Shostakovich",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Paavo Järvi",
+    "Benjamin Grosvenor",
+    "Tormis",
+    "Beethoven",
+    "Shostakovich"
+   ],
+   "description": "When words fail, music speaks. Music can speak even when words are silenced. In the last days of Stalin’s Russia, composers knew better than to voice their fears out loud. But a classical symphony can’t be subversive – can it? Shostakovich’s Tenth is a gripping musical testament to oppression, hiding in plain sight, and in the hands of a conductor like Paavo Järvi, our Chief Conductor & Artistic Advisor Designate, every note will hit home.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270217_Paavo-Jarvi_c-Kaupo-Kikkas-e1789748410428.jpg",
+   "url": "https://lpo.org.uk/event/shostakovichs-tenth/",
+   "performances": [
+    {
+     "start": "2027-02-17T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-17",
+   "runEnd": "2027-02-17",
+   "priceMin": 19.5,
+   "tags": []
+  },
+  {
    "id": "barbican--london-symphony-orchestrasir-antonio-pappano",
    "venueId": "barbican",
    "title": "London Symphony Orchestra/Sir Antonio Pappano",
@@ -3972,6 +4257,34 @@
    "priceMin": 6.5,
    "priceMax": 29.5,
    "durationMins": 90,
+   "tags": []
+  },
+  {
+   "id": "southbank--oae-the-rite-of-spring",
+   "venueId": "southbank",
+   "title": "The Rite of Spring",
+   "subtitle": "Stravinsky, Rimsky-Korsakov",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Orchestra of the Age of Enlightenment",
+   "people": [
+    "Vladimir Jurowski",
+    "Stravinsky",
+    "Rimsky-Korsakov"
+   ],
+   "description": "Paris, 1913. The premiere of The Rite of Spring. Rhythmic detonations tear through the orchestra, pushing the instruments to their limits with raw energy.",
+   "image": "https://oae.co.uk/wp-content/uploads/2026/04/27.02-The-Rite-of-Spring-1920x1080-Title-with-Vlad.jpg",
+   "url": "https://oae.co.uk/event/the-rite-of-spring/",
+   "performances": [
+    {
+     "start": "2027-02-18T19:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-18",
+   "runEnd": "2027-02-18",
+   "priceMin": 18,
+   "priceMax": 99,
+   "durationMins": 100,
    "tags": []
   },
   {
@@ -4058,6 +4371,33 @@
    "runStart": "2027-02-19",
    "runEnd": "2027-02-21",
    "priceMin": 22,
+   "tags": []
+  },
+  {
+   "id": "southbank--lpo-goreckis-third-symphony",
+   "venueId": "southbank",
+   "title": "Górecki’s Third Symphony",
+   "subtitle": "Górecki, Prokofiev",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Andrey Boreyko",
+    "Iwona Sobotka",
+    "Górecki",
+    "Prokofiev"
+   ],
+   "description": "From grief to glory, experience a symphony that moved the world. From the depths of despair, a woman’s voice soars pure and free: ‘Oh, sing for him, God’s little songbirds / Since his mother cannot find him’. In 1976, when Henryk Górecki wrote his Third Symphony in Communist-occupied Poland, he was making a powerful statement of hope. He never imagined that his haunting ‘Symphony of Sorrowful Songs’ would become a global phenomenon, touching hearts on every continent.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270206_Iwona-Sobotka_c-Lukasz-Rajchert.jpg",
+   "url": "https://lpo.org.uk/event/goreckis-third-symphony/",
+   "performances": [
+    {
+     "start": "2027-02-19T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-19",
+   "runEnd": "2027-02-19",
+   "priceMin": 19.5,
    "tags": []
   },
   {
@@ -4598,6 +4938,34 @@
    ]
   },
   {
+   "id": "southbank--lpo-pekka-kuusisto-plays-sibelius",
+   "venueId": "southbank",
+   "title": "Pekka Kuusisto plays Sibelius",
+   "subtitle": "George Benjamin, Sibelius, Tippett",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Edward Gardner",
+    "Pekka Kuusisto",
+    "George Benjamin",
+    "Sibelius",
+    "Tippett"
+   ],
+   "description": "Experience music at its most original and most vital. Life, death, and everything in between. On a black river, a swan sings a deathless lament. High above a frozen landscape, a violin swoops and soars. And a whole orchestra breathes as one, as Michael Tippett grows a living, feeling symphony from the tiniest of cells.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270224_Pekka-Kuusisto_c-Bard-Gundersen.jpg",
+   "url": "https://lpo.org.uk/event/pekka-kuusisto-plays-sibelius/",
+   "performances": [
+    {
+     "start": "2027-02-24T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-24",
+   "runEnd": "2027-02-24",
+   "priceMin": 19.5,
+   "tags": []
+  },
+  {
    "id": "cadogan-hall--royal-philharmonic-orchestra-2026-27-beethoven-and-dvorak",
    "venueId": "cadogan-hall",
    "title": "Royal Philharmonic Orchestra",
@@ -4790,6 +5158,92 @@
    "tags": []
   },
   {
+   "id": "southbank--lpo-lpo-showcase-future-firsts-and-the-royal-academy-of-music-2027",
+   "venueId": "southbank",
+   "title": "LPO Showcase: Future Firsts and the Royal Academy of Music",
+   "subtitle": "Sohy, Ravel",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Enyi Okpara",
+    "Sohy",
+    "Ravel"
+   ],
+   "description": "The LPO’s renowned Future Firsts programme bridges the transition between education and the music profession for sixteen talented early-career orchestral musicians each year. We are so proud that alumni Future Firsts can now be found playing in the best orchestras in the world – including the LPO!",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/LPO-Future-First-_c-Greg-Felton.jpg",
+   "url": "https://lpo.org.uk/event/lpo-showcase-future-firsts-and-the-royal-academy-of-music-2027/",
+   "performances": [
+    {
+     "start": "2027-02-27T18:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-27",
+   "runEnd": "2027-02-27",
+   "priceMin": 0,
+   "priceMax": 0,
+   "tags": [
+    "free"
+   ]
+  },
+  {
+   "id": "southbank--lpo-faures-requiem",
+   "venueId": "southbank",
+   "title": "Fauré’s Requiem",
+   "subtitle": "Judith Weir, Fauré, Vaughan Williams",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Edward Gardner",
+    "Louise Alder",
+    "Gerald Finley",
+    "Judith Weir",
+    "Fauré",
+    "Vaughan Williams"
+   ],
+   "description": "When human voices come together in harmony, nothing can match their power. The London Philharmonic Choir turns 80 this year, and it’s celebrating with two heartfelt prayers for peace. Fauré’s Requiem finds serenity in sorrow, in music whose beauty has made this one of the best-loved of all choral masterpieces. Vaughan Williams’s Dona Nobis Pacem is a stirring plea for sanity, composed in an anxious decade.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270227_Louise-Alder_c-Will-Alder.jpg",
+   "url": "https://lpo.org.uk/event/faures-requiem/",
+   "performances": [
+    {
+     "start": "2027-02-27T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-27",
+   "runEnd": "2027-02-27",
+   "priceMin": 19.5,
+   "tags": []
+  },
+  {
+   "id": "southbank--phil-beethoven-2-and-taveners-protecting-veil",
+   "venueId": "southbank",
+   "title": "Beethoven 2 & Tavener’s Protecting Veil",
+   "subtitle": "Elgar, Tavener, Beethoven",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Andrew Manze",
+    "Steven Isserlis",
+    "Elgar",
+    "Tavener",
+    "Beethoven"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. Poise, playfulness and sheer musical personality run through this sparkling afternoon.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/05/12104627/Steven-Isserlis-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/beethoven-2-and-taveners-protecting-veil/",
+   "performances": [
+    {
+     "start": "2027-02-28T15:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-28",
+   "runEnd": "2027-02-28",
+   "priceMin": 15,
+   "tags": []
+  },
+  {
    "id": "cadogan-hall--haydn-the-creation-with-london-concert-choir-2027",
    "venueId": "cadogan-hall",
    "title": "Haydn: The Creation",
@@ -4973,6 +5427,34 @@
    "priceMin": 12,
    "priceMax": 16,
    "durationMins": 90,
+   "tags": []
+  },
+  {
+   "id": "southbank--lpo-javier-perianes-plays-schumann",
+   "venueId": "southbank",
+   "title": "Javier Perianes plays Schumann",
+   "subtitle": "Webern, R Schumann, Brahms (orch. Schoenberg)",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Thomas Guggeis",
+    "Javier Perianes",
+    "Webern",
+    "R Schumann",
+    "Brahms (orch. Schoenberg)"
+   ],
+   "description": "Passion and playfulness collide. ‘Peace, peace in the lark’s song, in the gusts of the wind, in the waves of grass!’ runs the poem that inspired Webern’s gorgeous Im Sommerwind, as all of nature echoes the artist’s dreams. Robert Schumann’s lovely Piano Concerto is filled with coded love-messages to his wife Clara, and if any pianist can bring out both its passion and its playfulness, it’s Javier Perianes – hailed by The Times for his ‘evident modesty and utter brilliance’.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270303_Javier-Perianes_c-Marco-Borggreve.jpg",
+   "url": "https://lpo.org.uk/event/javier-perianes-plays-schumann/",
+   "performances": [
+    {
+     "start": "2027-03-03T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-03",
+   "runEnd": "2027-03-03",
+   "priceMin": 19.5,
    "tags": []
   },
   {
@@ -5227,6 +5709,34 @@
    "tags": []
   },
   {
+   "id": "southbank--phil-beethoven-3-and-lindbergs-violin-concerto",
+   "venueId": "southbank",
+   "title": "Beethoven 3 & Lindberg’s Violin Concerto",
+   "subtitle": "Sibelius, Lindberg, Beethoven",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Esa-Pekka Salonen",
+    "Johan Dalene",
+    "Sibelius",
+    "Lindberg",
+    "Beethoven"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. A sense of scale, vision and fearless imagination runs through this compelling programme. Esa-Pekka Salonen conducts Sibelius’s Symphony No.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/05/02161830/20260225_Image_Concert_Salonen_Olafsson_RFH_43_Marc-Gascoigne-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/beethoven-3-and-lindbergs-violin-concerto/",
+   "performances": [
+    {
+     "start": "2027-03-04T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-04",
+   "runEnd": "2027-03-04",
+   "priceMin": 15,
+   "tags": []
+  },
+  {
    "id": "roh--il-trittico-richard-jones",
    "venueId": "roh",
    "title": "Il trittico",
@@ -5467,6 +5977,66 @@
    "tags": []
   },
   {
+   "id": "southbank--lpo-renee-fleming",
+   "venueId": "southbank",
+   "title": "Renée Fleming & Dvořák’s New World Symphony",
+   "subtitle": "Kevin Puts, Dvořák",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Tianyi Lu",
+    "Renée Fleming",
+    "Lucas Meachem",
+    "Kevin Puts",
+    "Dvořák"
+   ],
+   "description": "Renée Fleming returns. Don't miss the chance to hear one of the supreme voices of our time. ‘Unforgettable’ was how one critic described Renée Fleming’s 2022 performance with the LPO, and there’s no getting away from it: Fleming’s rich, radiant soprano is one of the supreme voices of the century.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270310_Renee-Fleming_c-Andrew-Eccles.jpg",
+   "url": "https://lpo.org.uk/event/renee-fleming/",
+   "performances": [
+    {
+     "start": "2027-03-10T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-10",
+   "runEnd": "2027-03-10",
+   "priceMin": 19.5,
+   "tags": []
+  },
+  {
+   "id": "southbank--oae-st-john-passion-2027",
+   "venueId": "southbank",
+   "title": "St John Passion",
+   "subtitle": "JS Bach",
+   "genre": "classical",
+   "space": "Queen Elizabeth Hall",
+   "company": "Orchestra of the Age of Enlightenment",
+   "people": [
+    "Hilary Cronin",
+    "Rebecca Leggett",
+    "Hugo Hymas",
+    "Nick Pritchard",
+    "Raoul Steffani",
+    "Florian Störtz",
+    "John Butt",
+    "JS Bach"
+   ],
+   "description": "John Butt conducts Bach’s earliest surviving passion. An intense musical drama in which the eternal and mortal collide as the raw, human tragedy of Jesus’ death plays out against the backdrop of divine history.",
+   "image": "https://oae.co.uk/wp-content/uploads/2026/04/27.03-St-John-Passion-1920x1080-Title-with-Nick.jpg",
+   "url": "https://oae.co.uk/event/st-john-passion-2027/",
+   "performances": [
+    {
+     "start": "2027-03-10T19:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-10",
+   "runEnd": "2027-03-10",
+   "priceMin": 18,
+   "priceMax": 84,
+   "tags": []
+  },
+  {
    "id": "lso-st-lukes--kaleidoscope-chamber-collective-11-mar-27",
    "venueId": "lso-st-lukes",
    "title": "Kaleidoscope Chamber Collective",
@@ -5553,6 +6123,34 @@
    "runStart": "2027-03-11",
    "runEnd": "2027-03-13",
    "priceMin": 24,
+   "tags": []
+  },
+  {
+   "id": "southbank--phil-beethoven-4-and-schnittkes-piano-concerto",
+   "venueId": "southbank",
+   "title": "Beethoven 4 and Schnittke’s Piano Concerto",
+   "subtitle": "Prokofiev, Schnittke, Beethoven",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Pablo Heras-Casado",
+    "Steven Osborne",
+    "Prokofiev",
+    "Schnittke",
+    "Beethoven"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. Sparkling invention, sharp contrasts and Beethovenian mischief drive this compelling programme.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/05/02161639/Steven-Osborne-c.-Andrew-Fox-and-CBSO-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/beethoven-4-and-schnittkes-piano-concerto/",
+   "performances": [
+    {
+     "start": "2027-03-11T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-11",
+   "runEnd": "2027-03-11",
+   "priceMin": 15,
    "tags": []
   },
   {
@@ -5654,6 +6252,33 @@
    "runStart": "2027-03-14",
    "runEnd": "2027-03-14",
    "priceMin": 22,
+   "tags": []
+  },
+  {
+   "id": "southbank--phil-beethoven-5-and-gubaidulinas-offertorium",
+   "venueId": "southbank",
+   "title": "Beethoven 5 & Gubaidulina’s Offertorium",
+   "subtitle": "Beethoven, Gubaidulina",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Thomas Hengelbrock",
+    "Daniel Hope",
+    "Beethoven",
+    "Gubaidulina"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. Drama, transcendence and Beethoven at his most electrifying shape this extraordinary programme.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/05/02161508/Daniel-Hope-Headshot-c-Daniel-Waldhecker_9-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/beethoven-5-and-gubaidulinas-offertorium/",
+   "performances": [
+    {
+     "start": "2027-03-14T15:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-14",
+   "runEnd": "2027-03-14",
+   "priceMin": 15,
    "tags": []
   },
   {
@@ -5945,6 +6570,37 @@
    ]
   },
   {
+   "id": "southbank--lpo-concierto-de-aranjuez",
+   "venueId": "southbank",
+   "title": "Concierto de Aranjuez",
+   "subtitle": "Gabriela Ortiz, Rodrigo, Falla",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Jaime Martín",
+    "Rafael Aguirre",
+    "Amparo Lagares",
+    "Ballet Flamenco de Andalucía",
+    "Patricia Guerrero",
+    "Gabriela Ortiz",
+    "Rodrigo",
+    "Falla"
+   ],
+   "description": "Experience ravishing evocations of Spain alongside the myths and magic of Mexico. Guitarist Rafael Aguirre has been called ‘a complete performer’ – an artist acclaimed for his virtuosity, tenderness and flair. Tonight he shares the bill with conductor Jaime Martín and the fabulous Ballet Flamenco de Andalucía in a concert that sets Rodrigo’s and Falla’s ravishing evocations of Spain alongside the myths and magic of Mexico: the legend of a mysterious blue deer, retold in full orchestral colour…",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270317_Rafael-Aguirre_c-Liz-Isles.jpg",
+   "url": "https://lpo.org.uk/event/concierto-de-aranjuez/",
+   "performances": [
+    {
+     "start": "2027-03-17T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-17",
+   "runEnd": "2027-03-17",
+   "priceMin": 19.5,
+   "tags": []
+  },
+  {
    "id": "cadogan-hall--song-of-the-golden-flower-a-secular-spiritual-oratorio",
    "venueId": "cadogan-hall",
    "title": "Song of the Golden Flower",
@@ -6139,6 +6795,34 @@
    "tags": []
   },
   {
+   "id": "southbank--phil-beethoven-6-and-tippetts-rose-lake",
+   "venueId": "southbank",
+   "title": "Beethoven 6 & Tippett’s Rose Lake",
+   "subtitle": "Tippett, Vaughan Williams, Beethoven",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Ryan Bancroft",
+    "Clara-Jumi Kang",
+    "Tippett",
+    "Vaughan Williams",
+    "Beethoven"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. Escape the busyness of modern life for an evening and find solace in music imbued with themes of nature.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/05/02161318/CJK034-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/beethoven-6-and-tippetts-rose-lake/",
+   "performances": [
+    {
+     "start": "2027-03-18T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-18",
+   "runEnd": "2027-03-18",
+   "priceMin": 20,
+   "tags": []
+  },
+  {
    "id": "lso-st-lukes--free-friday-lunchtime-concert-relaxed-concert-19-mar-27",
    "venueId": "lso-st-lukes",
    "title": "Relaxed Friday Lunchtime Concert",
@@ -6285,6 +6969,34 @@
    "runStart": "2027-03-20",
    "runEnd": "2027-03-20",
    "priceMin": 12,
+   "tags": []
+  },
+  {
+   "id": "southbank--lpo-roots-and-revolutions",
+   "venueId": "southbank",
+   "title": "Shostakovich and Bartók: Roots and Revolutions",
+   "subtitle": "Ligeti, Shostakovich, Bartók",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Cristian Măcelaru",
+    "Zlatomir Fung",
+    "Ligeti",
+    "Shostakovich",
+    "Bartók"
+   ],
+   "description": "From stamping rhythms to knockout solos, experience the LPO at full throttle. For Béla Bartók, folk music was something real and raw – art as untamed energy, with the power to unlock astonishing new realms of sound. Guest conductor Cristian Măcelaru is a force of nature, so expect flashing fiddles, stamping rhythms and harmonies as he conducts the LPO in two supercharged showpieces for an orchestra at the top of its game: Ligeti’s irrespressible Concert Românesc and Bartók’s Concerto for…",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270320_-Zlatomir-Fung_c-Marco-Borggreve.jpg",
+   "url": "https://lpo.org.uk/event/roots-and-revolutions/",
+   "performances": [
+    {
+     "start": "2027-03-20T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-20",
+   "runEnd": "2027-03-20",
+   "priceMin": 19.5,
    "tags": []
   },
   {
@@ -6790,6 +7502,34 @@
    "tags": []
   },
   {
+   "id": "southbank--lpo-mitsuko-uchida-plays-beethoven",
+   "venueId": "southbank",
+   "title": "Mitsuko Uchida plays Beethoven",
+   "subtitle": "Wagner, Beethoven, Bruckner",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Vladimir Jurowski",
+    "Mitsuko Uchida",
+    "Wagner",
+    "Beethoven",
+    "Bruckner"
+   ],
+   "description": "Witness the star power of Mitsuko Uchida. ‘Here, time becomes space’ … music can offer purpose; and for Wagner, Beethoven and Bruckner, it held the key to existence itself. Tonight, Beethoven’s third (and darkest) piano concerto is played by the great Mitsuko Uchida; an artist who has devoted a whole lifetime to her art, yet always has something fresh and beautiful to say.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/03/270324_Mitsuko-Uchida_c-Justin-Pumfrey.jpg",
+   "url": "https://lpo.org.uk/event/mitsuko-uchida-plays-beethoven/",
+   "performances": [
+    {
+     "start": "2027-03-24T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-24",
+   "runEnd": "2027-03-24",
+   "priceMin": 19.5,
+   "tags": []
+  },
+  {
    "id": "barbican--love-icebox",
    "venueId": "barbican",
    "title": "Love, Icebox: Alice Sara Ott, Isabelle Huppert & Bryce Dessner",
@@ -6813,6 +7553,68 @@
    "runStart": "2027-03-25",
    "runEnd": "2027-03-25",
    "priceMin": 24,
+   "tags": []
+  },
+  {
+   "id": "southbank--phil-two-octets",
+   "venueId": "southbank",
+   "title": "Philharmonia Chamber Players: Two Octets",
+   "subtitle": "Shostakovich, Mendelssohn",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Fabrizio Falasca",
+    "Eunsley Park",
+    "Joonas Pekonen",
+    "Rebecca Chan",
+    "Scott Dickinson",
+    "Sylvain Séailles",
+    "Shostakovich",
+    "Mendelssohn"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. The sweep and grandeur of Mendelssohn’s Octet forms the heart of this 45-minute chamber concert celebrating the form of the string octet.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/09/06113417/20260225_Image_Concert_PCP_RFH_17_Marc-Gascoigne-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/two-octets/",
+   "performances": [
+    {
+     "start": "2027-03-25T18:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-25",
+   "runEnd": "2027-03-25",
+   "priceMin": 0,
+   "priceMax": 0,
+   "tags": [
+    "free"
+   ]
+  },
+  {
+   "id": "southbank--phil-dvorak-cello-concerto-with-sol-gabetta",
+   "venueId": "southbank",
+   "title": "Dvořák Cello Concerto with Sol Gabetta",
+   "subtitle": "Mendelssohn, Dvořák, Brahms",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Tugan Sokhiev",
+    "Sol Gabetta",
+    "Mendelssohn",
+    "Dvořák",
+    "Brahms"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. A star soloist, a cherished concerto and Brahms at his most warmly expansive make this an irresistible symphonic evening.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/05/12113226/MG-Philharmonia-0624-0377-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/dvorak-cello-concerto-with-sol-gabetta/",
+   "performances": [
+    {
+     "start": "2027-03-25T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-25",
+   "runEnd": "2027-03-25",
+   "priceMin": 20,
    "tags": []
   },
   {
@@ -7191,6 +7993,34 @@
    ]
   },
   {
+   "id": "southbank--phil-sibelius-lemminkainen-with-santtu-matias-rouvali",
+   "venueId": "southbank",
+   "title": "Sibelius Lemminkäinen with Santtu-Matias Rouvali",
+   "subtitle": "Stravinsky, Prokofiev, Sibelius",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Santtu-Matias Rouvali",
+    "Beatrice Rana",
+    "Stravinsky",
+    "Prokofiev",
+    "Sibelius"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. Colour, theatrical flair and Finnish myth combine in a programme full of energy and atmosphere.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/05/02161035/20250330_Image_Concert_Rouvali_van-de-Wiel_Perianes_RFH_30_Marc-Gascoigne-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/sibelius-lemminkainen-with-santtu-matias-rouvali/",
+   "performances": [
+    {
+     "start": "2027-04-01T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-01",
+   "runEnd": "2027-04-01",
+   "priceMin": 20,
+   "tags": []
+  },
+  {
    "id": "roh--duke-bluebeards-castle-the-rite-of-spring-in-concert",
    "venueId": "roh",
    "title": "The Rite of Spring + Duke Bluebeard’s Castle in Concert",
@@ -7210,6 +8040,33 @@
    "priceMin": 24,
    "priceMax": 139,
    "durationMins": 120,
+   "tags": []
+  },
+  {
+   "id": "southbank--lpo-beethoven-strauss",
+   "venueId": "southbank",
+   "title": "Beethoven & Strauss",
+   "subtitle": "R Strauss, Beethoven",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Dima Slobodeniouk",
+    "Kirill Gerstein",
+    "R Strauss",
+    "Beethoven"
+   ],
+   "description": "Music’s supreme storyteller meets the greatest composer of all time. Richard Strauss meets Ludwig van Beethoven: music’s supreme storyteller meets … well, some would call Beethoven the greatest composer of all time, and in this anniversary year, we’re not about to disagree. Pianist Kirill Gerstein brings a personal touch to every note he plays, so imagine how he’ll sparkle in this rare performance of the young Beethoven’s very first piano concerto.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/03/270402_Kirill-Gerstein_c-Marco-Borggreve.jpg",
+   "url": "https://lpo.org.uk/event/beethoven-strauss/",
+   "performances": [
+    {
+     "start": "2027-04-02T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-02",
+   "runEnd": "2027-04-02",
+   "priceMin": 19.5,
    "tags": []
   },
   {
@@ -7550,6 +8407,34 @@
    "tags": []
   },
   {
+   "id": "southbank--lpo-the-mermaid",
+   "venueId": "southbank",
+   "title": "Bomsori plays Korngold’s Violin Concerto",
+   "subtitle": "Schreker, Korngold, Zemlinsky",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Edward Gardner",
+    "Bomsori",
+    "Schreker",
+    "Korngold",
+    "Zemlinsky"
+   ],
+   "description": "Once upon a time in Vienna, music and desire became inseparable. In the city of Freud and Klimt, no emotion was off-limits, and composers transformed fantasy into music that glittered with colour and surged with emotion. Zemlinsky’s The Mermaid – inspired by his unrequited love for Alma Schindler – tells of a mermaid who sacrifices everything for love.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/03/270407_Bomsori_c-Kyutai-Shim-2.jpg",
+   "url": "https://lpo.org.uk/event/the-mermaid/",
+   "performances": [
+    {
+     "start": "2027-04-07T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-07",
+   "runEnd": "2027-04-07",
+   "priceMin": 19.5,
+   "tags": []
+  },
+  {
    "id": "lso-st-lukes--aris-string-quartet-beethoven-quartets-8-apr-27",
    "venueId": "lso-st-lukes",
    "title": "Aris String Quartet: Beethoven Quartets",
@@ -7642,6 +8527,65 @@
    "runStart": "2027-04-08",
    "runEnd": "2027-04-08",
    "priceMin": 22,
+   "tags": []
+  },
+  {
+   "id": "southbank--phil-beethoven-shaw",
+   "venueId": "southbank",
+   "title": "Philharmonia Chamber Players: Beethoven & Shaw",
+   "subtitle": "Beethoven, Shaw",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Rebecca Chan",
+    "Cameron Campbell",
+    "Silvestrs Kalniņš",
+    "Beethoven",
+    "Shaw"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. Beethoven’s passion-fuelled String Quartet No. 15 brings this season’s Philharmonia’s Chamber series to a fulfilling and serene close.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/09/06114107/20260225_Image_Concert_PCP_RFH_10_Marc-Gascoigne-1-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/beethoven-shaw/",
+   "performances": [
+    {
+     "start": "2027-04-08T18:00:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-08",
+   "runEnd": "2027-04-08",
+   "priceMin": 0,
+   "priceMax": 0,
+   "tags": [
+    "free"
+   ]
+  },
+  {
+   "id": "southbank--phil-beethoven-7-and-macmillans-veni-veni-emmanuel",
+   "venueId": "southbank",
+   "title": "Beethoven 7 & MacMillan’s Veni, Veni, Emmanuel",
+   "subtitle": "Pärt, MacMillan, Beethoven",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Manfred Honeck",
+    "Vivi Vassileva",
+    "Pärt",
+    "MacMillan",
+    "Beethoven"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. Vivi Vassileva brings her exuberant virtuosity to James MacMillan’s percussion concerto, the centrepiece of a programme that balances grief and joy, reflection and action, the spiritual and the physical.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/05/02160846/manfred-honeck_2_credit-todd-rosenberg-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/beethoven-7-and-macmillans-veni-veni-emmanuel/",
+   "performances": [
+    {
+     "start": "2027-04-08T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-08",
+   "runEnd": "2027-04-08",
+   "priceMin": 20,
    "tags": []
   },
   {
@@ -7752,6 +8696,37 @@
    "tags": []
   },
   {
+   "id": "southbank--lpo-das-paradies-und-die-peri",
+   "venueId": "southbank",
+   "title": "Das Paradies und die Peri",
+   "subtitle": "R Schumann",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Edward Gardner",
+    "Christiane Karg",
+    "Samantha Clarke",
+    "Beth Taylor",
+    "Siyabonga Maqungo",
+    "Lunga Eric Hallam",
+    "Thomas Mole",
+    "R Schumann"
+   ],
+   "description": "A wounded spirit seeks redemption in Schumann’s heartfelt and wildly Romantic music. What price heaven? The Peri has been cast out of Paradise. Now she walks the Earth, a wounded but gentle spirit, seeking the good deed or the loving heart that will guide her back to happiness. Robert Schumann was a musical dreamer with the soul of a poet, and in 1843 he retold her adventures in some of the most heartfelt music of the Romantic age.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/03/270410_Christiane-Karg_c-Gisela-Schenker.jpg",
+   "url": "https://lpo.org.uk/event/das-paradies-und-die-peri/",
+   "performances": [
+    {
+     "start": "2027-04-10T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-10",
+   "runEnd": "2027-04-10",
+   "priceMin": 19.5,
+   "tags": []
+  },
+  {
    "id": "barbican--london-symphony-orchestraklaus-makela",
    "venueId": "barbican",
    "title": "London Symphony Orchestra/Klaus Mäkelä",
@@ -7775,6 +8750,34 @@
    "runStart": "2027-04-11",
    "runEnd": "2027-04-11",
    "priceMin": 22,
+   "tags": []
+  },
+  {
+   "id": "southbank--phil-beethoven-8-shostakovich-15",
+   "venueId": "southbank",
+   "title": "Beethoven 8 & Shostakovich 15",
+   "subtitle": "Beethoven, Shostakovich",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Leonidas Kavakos",
+    "Nobuyuki Tsujii",
+    "Jason Evans",
+    "Beethoven",
+    "Shostakovich"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. Brilliance, wit and startling contrasts define this rich afternoon of Beethoven and Shostakovich.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/01/13171107/Philharmonia-Nobo-Tsujii-RFH-300125-1784-1-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/beethoven-8-shostakovich-15/",
+   "performances": [
+    {
+     "start": "2027-04-11T15:00:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-11",
+   "runEnd": "2027-04-11",
+   "priceMin": 25,
    "tags": []
   },
   {
@@ -7942,6 +8945,32 @@
    "runEnd": "2027-04-16",
    "priceMin": 22.5,
    "priceMax": 22.5,
+   "tags": []
+  },
+  {
+   "id": "southbank--oae-vivaldi-for-many",
+   "venueId": "southbank",
+   "title": "Vivaldi For Many",
+   "subtitle": "Vivaldi",
+   "genre": "classical",
+   "space": "Queen Elizabeth Hall",
+   "company": "Orchestra of the Age of Enlightenment",
+   "people": [
+    "Steven Devine",
+    "Vivaldi"
+   ],
+   "description": "Sparkling solo concertos and vibrant ‘concerti con molti strumenti’ give wings to the collective virtuosity of the OAE.",
+   "image": "https://oae.co.uk/wp-content/uploads/2026/04/27.04-Vivaldi-For-Many-1920x1080-Title-with-Maggie.jpg",
+   "url": "https://oae.co.uk/event/vivaldi-for-many/",
+   "performances": [
+    {
+     "start": "2027-04-16T19:00:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-16",
+   "runEnd": "2027-04-16",
+   "priceMin": 18,
+   "priceMax": 90,
    "tags": []
   },
   {
@@ -8193,6 +9222,31 @@
    ]
   },
   {
+   "id": "southbank--lpo-the-sleeping-beauty",
+   "venueId": "southbank",
+   "title": "The Sleeping Beauty",
+   "subtitle": "Tchaikovsky",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Vladimir Jurowski",
+    "Tchaikovsky"
+   ],
+   "description": "No living conductor is better equipped to tell the story of Sleeping Beauty than Vladimir Jurowski. A young princess, a wicked witch, and a long, long sleep: everyone knows the story of Sleeping Beauty. Tchaikovsky’s brief was to turn it into a ballet; a sumptuous entertainment on a truly imperial scale. But you can’t keep a genius down, and this simple fairytale grew into a ballet score without equal, a feast of melody and an intensely human drama of destiny, redemption and (above all) love.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/03/270421_Vladimir-Jurowski_c-Simon-Pauly.jpg",
+   "url": "https://lpo.org.uk/event/the-sleeping-beauty/",
+   "performances": [
+    {
+     "start": "2027-04-21T18:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-21",
+   "runEnd": "2027-04-21",
+   "priceMin": 19.5,
+   "tags": []
+  },
+  {
    "id": "lso-st-lukes--aris-string-quartet-beethoven-quartets-22-apr-27",
    "venueId": "lso-st-lukes",
    "title": "Aris String Quartet: Beethoven Quartets",
@@ -8329,6 +9383,37 @@
    "tags": []
   },
   {
+   "id": "southbank--phil-beethoven-9-global-ode-to-joy-with-marin-alsop",
+   "venueId": "southbank",
+   "title": "Beethoven 9: Global Ode to Joy with Marin Alsop",
+   "subtitle": "Higdon, Reena Esmail, Beethoven",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Marin Alsop",
+    "Golda Schultz",
+    "Adriana Bignagni-Lesca",
+    "Zwakele Tshabalala",
+    "Tareq Nazmi",
+    "Higdon",
+    "Reena Esmail",
+    "Beethoven"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. A major choral celebration and one of music’s most exhilarating finales bring the Beethoven journey to a resounding climax.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/05/02160552/MG-POAlsopShibe-2476-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/beethoven-9-global-ode-to-joy-with-marin-alsop/",
+   "performances": [
+    {
+     "start": "2027-04-22T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-22",
+   "runEnd": "2027-04-22",
+   "priceMin": 20,
+   "tags": []
+  },
+  {
    "id": "lso-st-lukes--aris-string-quartet-beethoven-quartets-23-apr-27",
    "venueId": "lso-st-lukes",
    "title": "Aris String Quartet: Beethoven Quartets",
@@ -8428,6 +9513,34 @@
    "tags": [
     "premiere"
    ]
+  },
+  {
+   "id": "southbank--lpo-the-dream-of-gerontius",
+   "venueId": "southbank",
+   "title": "The Dream of Gerontius",
+   "subtitle": "Elgar",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Edward Gardner",
+    "Natalie Lewis",
+    "Michael Spyres",
+    "Yngve Søberg",
+    "Elgar"
+   ],
+   "description": "An unforgettable human drama, told in music of startling sincerity and breathtaking beauty. ‘This is the best of me’, wrote Edward Elgar on the score of The Dream of Gerontius. So put aside any preconception about religious music – and about Elgar, too. This story of a lonely soul’s journey towards eternity is an unforgettable human drama, told in music of startling sincerity and breathtaking beauty.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/03/270424_Ed-Gardner_c-Jason-Bell.jpg",
+   "url": "https://lpo.org.uk/event/the-dream-of-gerontius/",
+   "performances": [
+    {
+     "start": "2027-04-24T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-24",
+   "runEnd": "2027-04-24",
+   "priceMin": 23.5,
+   "tags": []
   },
   {
    "id": "barbican--bbc-singers-voices-of-lament",
@@ -8907,6 +10020,35 @@
    "tags": []
   },
   {
+   "id": "southbank--lpo-opera-rara-il-campo-de-crociati",
+   "venueId": "southbank",
+   "title": "Opera Rara: Il campo de’ crociati",
+   "subtitle": "Mercadante",
+   "genre": "opera",
+   "space": "Queen Elizabeth Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [
+    "Carlo Rizzi",
+    "Rosa Feola",
+    "Iván Ayón-Rivas",
+    "Germán Enrique Alcántara",
+    "Giorgi Manoshvili",
+    "Mercadante"
+   ],
+   "description": "Passion, power, and peril collide in Mercadante’s long-lost opera. Set against the turmoil of the First Crusade, Lea is caught between two worlds. Driven by passionate love yet bound by forces beyond her control, she must navigate danger and devotion in a war-torn land where violence, the ruthless pursuit of power, and unshakeable righteousness collide on all sides.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/270505_Rosa-Feola_cTodd-Rosenberg.jpg",
+   "url": "https://lpo.org.uk/event/opera-rara-il-campo-de-crociati/",
+   "performances": [
+    {
+     "start": "2027-05-05T19:00:00+01:00"
+    }
+   ],
+   "runStart": "2027-05-05",
+   "runEnd": "2027-05-05",
+   "priceMin": 25.5,
+   "tags": []
+  },
+  {
    "id": "roh--female-power",
    "venueId": "roh",
    "title": "Female Power",
@@ -9009,6 +10151,34 @@
    "tags": [
     "premiere"
    ]
+  },
+  {
+   "id": "southbank--phil-beethoven-violin-concerto-with-maria-duenas",
+   "venueId": "southbank",
+   "title": "Beethoven Violin Concerto with María Dueñas",
+   "subtitle": "Chin, Beethoven, Tchaikovsky",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Santtu-Matias Rouvali",
+    "María Dueñas",
+    "Chin",
+    "Beethoven",
+    "Tchaikovsky"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. A remarkable young violinist, Beethoven at his most lyrical and Tchaikovsky in full dramatic flight make this a thrilling symphonic evening.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/05/02160343/Maria-Duenas-c-Felix-Broede-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/beethoven-violin-concerto-with-maria-duenas/",
+   "performances": [
+    {
+     "start": "2027-05-06T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-05-06",
+   "runEnd": "2027-05-06",
+   "priceMin": 15,
+   "tags": []
   },
   {
    "id": "barbican--yeol-eum-son-plays-rachmaninovs-third-piano-concerto",
@@ -9267,6 +10437,35 @@
    "tags": []
   },
   {
+   "id": "southbank--phil-mahler-symphony-no-1-with-marin-alsop",
+   "venueId": "southbank",
+   "title": "Mahler Symphony No. 1 with Marin Alsop",
+   "subtitle": "Brahms, Dvořák, Bartók, Mahler",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Marin Alsop",
+    "Alexandre Kantorow",
+    "Brahms",
+    "Dvořák",
+    "Bartók",
+    "Mahler"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. One incredible pianist, one glass-ceiling-defying conductor, and an orchestra of 100 outstanding musicians take to the stage for an electrifying evening.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/05/02160032/MG-POAlsopShibe-2623-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/mahler-symphony-no-1-with-marin-alsop/",
+   "performances": [
+    {
+     "start": "2027-05-12T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-05-12",
+   "runEnd": "2027-05-12",
+   "priceMin": 20,
+   "tags": []
+  },
+  {
    "id": "sadlers-wells--alesandra-seutin-kvs-ceci-nest-pas-noire-act-two",
    "venueId": "sadlers-wells",
    "title": "Ceci n'est pas Noire: Act II",
@@ -9416,6 +10615,31 @@
    "runStart": "2027-05-16",
    "runEnd": "2027-05-16",
    "priceMin": 22,
+   "tags": []
+  },
+  {
+   "id": "southbank--oae-deeper-and-deeper-still",
+   "venueId": "southbank",
+   "title": "Deeper and Deeper Still",
+   "genre": "classical",
+   "space": "Queen Elizabeth Hall",
+   "company": "Orchestra of the Age of Enlightenment",
+   "people": [
+    "Carolyn Sampson",
+    "Mark Padmore"
+   ],
+   "description": "Mark Padmore and Carolyn Sampson lead us on a searing journey through Handel.",
+   "image": "https://oae.co.uk/wp-content/uploads/2026/04/OAE-26_27-Static-Digi-Assets-1920x1080-JUST-PICS7.jpg",
+   "url": "https://oae.co.uk/event/deeper-and-deeper-still/",
+   "performances": [
+    {
+     "start": "2027-05-16T19:00:00+01:00"
+    }
+   ],
+   "runStart": "2027-05-16",
+   "runEnd": "2027-05-16",
+   "priceMin": 18,
+   "priceMax": 84,
    "tags": []
   },
   {
@@ -9861,6 +11085,57 @@
    "tags": []
   },
   {
+   "id": "southbank--phil-haydn-with-sol-gabetta",
+   "venueId": "southbank",
+   "title": "Haydn with Sol Gabetta",
+   "subtitle": "Haydn",
+   "genre": "classical",
+   "space": "Queen Elizabeth Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Sol Gabetta",
+    "Haydn"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. Join Sol Gabetta and the Philharmonia in the Queen Elizabeth Hall for a special performance featuring music by Haydn and more, including highlights from his Cello Concerto in C major and Symphony No. 13.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/05/02161140/Sol_Gabetta-c.-KaupoKikkas-PO-website-1200-x-800-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/haydn-with-sol-gabetta/",
+   "performances": [
+    {
+     "start": "2027-05-29T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-05-29",
+   "runEnd": "2027-05-29",
+   "priceMin": 20,
+   "tags": []
+  },
+  {
+   "id": "southbank--phil-sol-gabetta-after-dark",
+   "venueId": "southbank",
+   "title": "Sol Gabetta: After Dark",
+   "genre": "classical",
+   "space": "Queen Elizabeth Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Sol Gabetta"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. After our Haydn with Sol Gabetta concert, join our Featured Artist and cellists of the Philharmonia in the Queen Elizabeth Hall foyer for a special late-night performance of music arranged for cello octet.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/09/08172814/Sol_Gabetta_2017-4543-2018-%E2%94%AC%E2%8C%90-Julia-Wesely-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/sol-gabetta-after-dark/",
+   "performances": [
+    {
+     "start": "2027-05-29T21:00:00+01:00"
+    }
+   ],
+   "runStart": "2027-05-29",
+   "runEnd": "2027-05-29",
+   "priceMin": 0,
+   "priceMax": 0,
+   "tags": [
+    "free"
+   ]
+  },
+  {
    "id": "barbican--ruinous-gods-suites-for-sleeping-children",
    "venueId": "barbican",
    "title": "Ruinous Gods: Suites for Sleeping Children",
@@ -10134,6 +11409,37 @@
    "runStart": "2027-06-03",
    "runEnd": "2027-06-05",
    "priceMin": 21.5,
+   "tags": []
+  },
+  {
+   "id": "southbank--phil-carmina-burana-with-santtu-matias-rouvali",
+   "venueId": "southbank",
+   "title": "Carmina Burana with Santtu-Matias Rouvali",
+   "subtitle": "Wolfe, Gershwin, Orff",
+   "genre": "classical",
+   "space": "Royal Festival Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Santtu-Matias Rouvali",
+    "Hayato Sumino",
+    "Brett Sprague",
+    "Julie Roset",
+    "Germán Olvera",
+    "Wolfe",
+    "Gershwin",
+    "Orff"
+   ],
+   "description": "Our phonelines are closed for the festive period and will re-open on Monday 4 January at 10am. You can book online at any time during the festive period at philharmonia.co.uk. From all of us at the Philharmonia we wish you our very best wishes for the festive season. A dazzling new work, a jazz-inflected concerto and one of the great choral blockbusters promise a spectacular end to the season.",
+   "image": "https://philharmonia-assets.s3.eu-west-1.amazonaws.com/uploads/2026/05/05110508/johanna-berghorn-HAYATO-SUMINO-960x600.jpg",
+   "url": "https://philharmonia.co.uk/whats-on/carmina-burana-with-santtu-matias-rouvali/",
+   "performances": [
+    {
+     "start": "2027-06-03T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-06-03",
+   "runEnd": "2027-06-03",
+   "priceMin": 20,
    "tags": []
   },
   {
@@ -10779,6 +12085,28 @@
    "tags": []
   },
   {
+   "id": "southbank--lpo-debut-sounds-2027",
+   "venueId": "southbank",
+   "title": "Debut Sounds",
+   "subtitle": "Five new orchestral works by LPO Young Composers",
+   "genre": "classical",
+   "space": "Queen Elizabeth Hall",
+   "company": "London Philharmonic Orchestra",
+   "people": [],
+   "description": "Join us for our thrilling annual showcase concert that premieres brand new works by our LPO Young Composers. Mentored by Composer-in-Residence Sir George Benjamin, our five brilliant composers spend the season with the LPO, each writing a new work for an orchestra formed of LPO members and Future First musicians. This year, the composers are writing for solo voice and orchestra, and we are delighted to be working with talented singers who will breathe life into these bold, original works.",
+   "image": "https://lpo.org.uk/wp-content/uploads/2026/04/p.29-Debut-Sounds-event_c-Greg-Felton.jpg",
+   "url": "https://lpo.org.uk/event/debut-sounds-2027/",
+   "performances": [
+    {
+     "start": "2027-06-10T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-06-10",
+   "runEnd": "2027-06-10",
+   "priceMin": 10,
+   "tags": []
+  },
+  {
    "id": "roh--next-generation-festival-27",
    "venueId": "roh",
    "title": "Next Generation Festival 2027",
@@ -11360,6 +12688,32 @@
    "tags": [
     "free"
    ]
+  },
+  {
+   "id": "southbank--oae-concert-champetre-with-jean-rondeau",
+   "venueId": "southbank",
+   "title": "Concert Champêtre with Jean Rondeau",
+   "subtitle": "Poulenc",
+   "genre": "classical",
+   "space": "Queen Elizabeth Hall",
+   "company": "Orchestra of the Age of Enlightenment",
+   "people": [
+    "Corinna Niemeyer",
+    "Jean Rondeau",
+    "Poulenc"
+   ],
+   "description": "Jean Rondeau takes centre stage in Poulenc’s bracing Concert champêtre.",
+   "image": "https://oae.co.uk/wp-content/uploads/2026/10/Concert-Champetre-Banner.jpg",
+   "url": "https://oae.co.uk/event/concert-champetre-with-jean-rondeau/",
+   "performances": [
+    {
+     "start": "2027-06-27T19:00:00+01:00"
+    }
+   ],
+   "runStart": "2027-06-27",
+   "runEnd": "2027-06-27",
+   "priceMin": 24,
+   "tags": []
   },
   {
    "id": "barbican--evgeny-kissin-in-recital",
