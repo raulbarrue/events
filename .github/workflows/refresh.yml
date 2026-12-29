@@ -1,13 +1,16 @@
-name: Daily refresh
+name: Refresh listings
 
 on:
   schedule:
-    - cron: "17 5 * * *"   # 05:17 UTC daily (05:17 GMT / 06:17 BST)
+    # GitHub cron is UTC: 06:17, 13:17, 17:17 London in winter (one hour later in summer)
+    - cron: "17 6,13,17 * * *"
   workflow_dispatch: {}    # "Run workflow" button for a manual refresh
 
 permissions:
   contents: write
   issues: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: refresh
@@ -39,6 +42,8 @@ jobs:
 
       - name: Build site
         run: npm run build
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}
 
       - name: Save updated listings
         run: |
@@ -48,12 +53,10 @@ jobs:
           git diff --cached --quiet || git commit -m "Refresh listings $(date -u +%Y-%m-%d)"
           git push
 
-      - name: Upload built site
-        uses: actions/upload-artifact@v4
+      - name: Upload site for GitHub Pages
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: site
           path: web/out
-          retention-days: 7
 
       - name: Check every venue still works
         id: health
@@ -69,3 +72,13 @@ jobs:
           existing=$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')
           if [ -n "$existing" ]; then gh issue comment "$existing" --body-file data/health.md
           else gh issue create --title "$title" --body-file data/health.md; fi
+
+  deploy:
+    needs: refresh
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

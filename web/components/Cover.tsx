@@ -28,7 +28,7 @@ export function Cover({ event, className = "", eager = false, alt }: { event: Ev
         // eslint-disable-next-line @next/next/no-img-element
         <img
           ref={img}
-          src={event.image}
+          src={event.image!.startsWith("/") ? `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${event.image}` : event.image}
           alt={alt ?? ""}
           loading={eager ? "eager" : "lazy"}
           decoding="async"

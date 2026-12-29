@@ -21,7 +21,7 @@ export function useDataset(): { data: Dataset | null; error: boolean } {
   const [error, setError] = useState(false);
   useEffect(() => {
     if (dataset) { setData(dataset); return; }
-    request ??= fetch("/data/events.json").then((r) => {
+    request ??= fetch(`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/data/events.json`).then((r) => {
       if (!r.ok) throw new Error(String(r.status));
       return r.json() as Promise<Dataset>;
     });
