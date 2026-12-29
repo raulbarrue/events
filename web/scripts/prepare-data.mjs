@@ -21,6 +21,10 @@ if (sample) {
   data = JSON.parse(readFileSync(at("../fixtures/sample-events.json"), "utf8"));
 }
 
+// Locally stored, resized covers (made by scrapers/covers.ts) replace remote image URLs.
+let covers = {};
+try { if (!sample) covers = JSON.parse(readFileSync(at("../../data/covers.json"), "utf8")); } catch {}
+
 // Drop anything the UI cannot safely render.
 const seen = new Set();
 const events = data.events.filter((e) => {
@@ -28,7 +32,7 @@ const events = data.events.filter((e) => {
     e.genre && /^https?:\/\//.test(e.url) && e.runStart && e.runEnd;
   if (ok) seen.add(e.id);
   return ok;
-}).map((e) => ({ ...e, people: e.people ?? [], performances: e.performances ?? [], tags: e.tags ?? [], description: e.description ?? "" }));
+}).map((e) => ({ ...e, image: (e.image && covers[e.image]) || e.image, people: e.people ?? [], performances: e.performances ?? [], tags: e.tags ?? [], description: e.description ?? "" }));
 
 mkdirSync(at("../public/data"), { recursive: true });
 writeFileSync(at("../public/data/events.json"), JSON.stringify({ generatedAt: data.generatedAt, sample, events }));
