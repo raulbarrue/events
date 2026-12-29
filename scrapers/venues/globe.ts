@@ -33,26 +33,54 @@ function time24(text: string): string | undefined {
   return `${String(h).padStart(2, "0")}:${m[2]}`;
 }
 
+/**
+ * Start times this production normally uses on `date`'s weekday with `count` shows that day.
+ * Only returned when at least two fully timed days exist and they all agree.
+ */
+function usualTimes(days: Map<string, (Performance | null)[]>, date: string, count: number): string[] | undefined {
+  const weekday = (d: string) => new Date(`${d}T12:00:00Z`).getUTCDay();
+  const patterns: string[] = [];
+  for (const [d, slots] of days) {
+    if (d === date || weekday(d) !== weekday(date) || slots.length !== count || slots.includes(null)) continue;
+    patterns.push(slots.map((p) => p!.start.slice(11, 16)).join(","));
+  }
+  return patterns.length >= 2 && new Set(patterns).size === 1 ? patterns[0].split(",") : undefined;
+}
+
 async function production(url: string, title: string, space: string, image: string | undefined, blurb: string): Promise<Event | null> {
   const $ = cheerio.load(await get(url));
 
   const performances: Performance[] = [];
+  // Slots per date in page order; `null` = sold out, which the site publishes without a time.
+  const days = new Map<string, (Performance | null)[]>();
   $("#book .c-event-listing").each((_, el) => {
     const date = listingDate($(el).find(".c-event-listing__date").text());
     if (!date) return;
     $(el).find(".c-time-slot").each((_, slot) => {
       const $s = $(slot);
-      // Sold-out slots are published without a time, so they cannot be listed.
       const time = time24($s.find(".c-event-listing__btn-wrapper a").text());
-      if (!time) return;
+      const soldOut = /sold out/i.test($s.find(".c-event-listing__sold-out-label").text());
+      if (!time && !soldOut) return;
       const note = $s.find("[data-simpletooltip-text]").map((_, b) => $(b).attr("data-simpletooltip-text")).get().join(", ");
-      performances.push({
+      const day = days.get(date) ?? [];
+      days.set(date, day);
+      day.push(time ? {
         start: londonIso(date, time),
-        status: /limited/i.test($s.find(".c-event-listing__limited-label").text()) ? "limited" : "available",
+        status: soldOut ? "soldout" : /limited/i.test($s.find(".c-event-listing__limited-label").text()) ? "limited" : "available",
         ...(note ? { note } : {}),
-      });
+      } : null);
     });
   });
+  for (const [date, slots] of days) {
+    performances.push(...slots.filter((p): p is Performance => !!p));
+    if (!slots.includes(null)) continue;
+    const times = usualTimes(days, date, slots.length);
+    // Every timed slot must sit where the usual pattern puts it, else the pattern is not trusted.
+    if (!times || slots.some((p, i) => p && p.start.slice(11, 16) !== times[i])) continue;
+    slots.forEach((p, i) => {
+      if (!p) performances.push({ start: londonIso(date, times[i]), status: "soldout", note: "Time as usual" });
+    });
+  }
 
   const credits: { role: string; name: string }[] = $(".c-col-bio-single").map((_, el) => ({
     role: clean($(el).find(".c-col-bio__role").text()),

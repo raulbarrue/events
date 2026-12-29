@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-12-29T12:15:03.465Z",
+  "report": {
+    "old-vic": {
+      "ok": true,
+      "events": 5,
+      "withPerformances": 0,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 1301
+    },
+    "almeida": {
+      "ok": true,
+      "events": 8,
+      "withPerformances": 0,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 2003
+    },
+    "globe": {
+      "ok": true,
+      "events": 7,
+      "withPerformances": 7,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 2139
+    },
+    "lso-st-lukes": {
+      "ok": true,
+      "events": 29,
+      "withPerformances": 29,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 2818
+    },
+    "coliseum": {
+      "ok": false,
+      "error": "fetch failed",
+      "ms": 3044
+    },
+    "cadogan-hall": {
+      "ok": true,
+      "events": 56,
+      "withPerformances": 56,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 3541
+    },
+    "sadlers-wells": {
+      "ok": true,
+      "events": 50,
+      "withPerformances": 49,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 4155
+    },
+    "barbican": {
+      "ok": true,
+      "events": 120,
+      "withPerformances": 119,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 6921
+    }
+  }
+}
