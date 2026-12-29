@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:26:38.977Z",
+  "generatedAt": "2026-12-29T21:45:12.523Z",
   "report": {
     "bridge": {
       "ok": true,
@@ -7,7 +7,103 @@
       "withPerformances": 0,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 97
+      "ms": 1469
+    },
+    "old-vic": {
+      "ok": true,
+      "events": 5,
+      "withPerformances": 0,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 6207
+    },
+    "roh": {
+      "ok": true,
+      "events": 34,
+      "withPerformances": 33,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 7011
+    },
+    "lso-st-lukes": {
+      "ok": true,
+      "events": 29,
+      "withPerformances": 29,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 9803
+    },
+    "almeida": {
+      "ok": true,
+      "events": 8,
+      "withPerformances": 0,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 9894
+    },
+    "wiltons": {
+      "ok": true,
+      "events": 12,
+      "withPerformances": 12,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 11239
+    },
+    "coliseum": {
+      "ok": true,
+      "events": 7,
+      "withPerformances": 7,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 14011
+    },
+    "cadogan-hall": {
+      "ok": true,
+      "events": 56,
+      "withPerformances": 56,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 26149
+    },
+    "sadlers-wells": {
+      "ok": true,
+      "events": 50,
+      "withPerformances": 49,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 26519
+    },
+    "southbank": {
+      "ok": true,
+      "events": 48,
+      "withPerformances": 48,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 27205
+    },
+    "barbican": {
+      "ok": true,
+      "events": 120,
+      "withPerformances": 119,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 30961
+    },
+    "globe": {
+      "ok": true,
+      "events": 7,
+      "withPerformances": 7,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 81001
+    },
+    "cockpit": {
+      "ok": true,
+      "events": 16,
+      "withPerformances": 15,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 234620
     },
     "manual": {
       "ok": true,
