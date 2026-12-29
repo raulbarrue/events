@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T12:21:38.536Z",
+ "generatedAt": "2026-12-29T12:31:20.787Z",
  "events": [
   {
    "id": "old-vic--a-christmas-carol-2026",
@@ -790,6 +790,52 @@
    "tags": []
   },
   {
+   "id": "wiltons--the-little-match-girl",
+   "venueId": "wiltons",
+   "title": "The Little Match Girl",
+   "genre": "dance",
+   "people": [
+    "Arthur Pita"
+   ],
+   "description": "Enter the enchanting world of The Little Match Girl this Christmas in the uniquely stunning setting of Wilton’s Music Hall. On a snow-covere Christmas Eve in an imaginary Italian town, a young girl journeys through the streets with just one final match to keep her warm. Along the way she encounters moments of humanity and hardship in a moving winter tale of hope, compassion and imagination.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/05/TLMG-Social-1920x1080-1.jpg",
+   "url": "https://wiltons.org.uk/whats-on/the-little-match-girl/",
+   "performances": [
+    {
+     "start": "2026-12-29T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2026-12-30T14:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2026-12-30T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2026-12-31T13:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-02T14:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-02T19:00:00+00:00",
+     "status": "limited"
+    }
+   ],
+   "runStart": "2026-12-29",
+   "runEnd": "2027-01-02",
+   "priceMin": 16,
+   "priceMax": 35,
+   "durationMins": 80,
+   "tags": [
+    "family"
+   ]
+  },
+  {
    "id": "roh--the-magic-flute-david-mcvicar",
    "venueId": "roh",
    "title": "The Magic Flute",
@@ -1353,6 +1399,65 @@
    "tags": []
   },
   {
+   "id": "wiltons--will-adamsdale-ai-ai-oh",
+   "venueId": "wiltons",
+   "title": "Will Adamsdale: AI AI Oh…",
+   "genre": "theatre",
+   "people": [
+    "Tom Parry"
+   ],
+   "description": "Once upon a time, a washed up writer-comedian-technophobe went off-grid in a confused relocation/mid life crisis. But the grass ain’t always greener. His only hope? His greatest fear. Perrier and Fringe First winner Will Adamsdale makes his Wilton’s debut with this hilarious true(ish) robo-bromance about finally embracing his old enemy technology. A story of bots, block and hitting escape. Directed by Tom Parry.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/10/AI-AI-Oh-Lead-Image-photo-credit-Karen-Allain-2.png",
+   "url": "https://wiltons.org.uk/whats-on/will-adamsdale-ai-ai-oh/",
+   "performances": [
+    {
+     "start": "2027-01-13T19:00:00+00:00",
+     "status": "limited"
+    }
+   ],
+   "runStart": "2027-01-13",
+   "runEnd": "2027-01-13",
+   "priceMin": 10.5,
+   "priceMax": 25,
+   "durationMins": 60,
+   "tags": []
+  },
+  {
+   "id": "cockpit--pergolesi-double-bill-las-serva-padrona-livietta-e-tracollo",
+   "venueId": "cockpit",
+   "title": "Pergolesi Double Bill: Las Serva Padrona & Livietta e Tracollo",
+   "subtitle": "Two comic operas, one lively night!",
+   "genre": "opera",
+   "company": "Ensemble OrQuesta",
+   "people": [],
+   "description": "Two mischievous comic operas, four larger-than-life characters and a great deal of scheming. In Livietta e Tracollo, Livietta (Rachel Allen) is determined to outwit Tracollo (Marcio da Silva), a thief with a talent for disguise. In La serva padrona, the clever Serpina (Helen May) has plans for her employer, Uberto (Flavio Lauria) — whether he realises it or not.",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/3c289e8e-3cb3-4ad3-a61d-e2c2d9360091.png?c=5844c42de6ce0f6a838ad50f3e5994ae",
+   "url": "https://www.thecockpit.org.uk/show/pergolesi_double_bill_las_serva_padrona_livietta_e_tracollo",
+   "performances": [
+    {
+     "start": "2027-01-13T19:00:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-01-14T19:00:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-01-15T19:00:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-01-16T19:00:00+00:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-01-13",
+   "runEnd": "2027-01-16",
+   "priceMin": 21.6,
+   "priceMax": 31.9,
+   "tags": []
+  },
+  {
    "id": "almeida--three-and-a-bit",
    "venueId": "almeida",
    "title": "Three and a Bit",
@@ -1451,6 +1556,34 @@
    "tags": [
     "audio-described"
    ]
+  },
+  {
+   "id": "wiltons--the-arcadians-jan-26",
+   "venueId": "wiltons",
+   "title": "The Arcadians",
+   "subtitle": "An Edwardian Fantasy",
+   "genre": "opera",
+   "company": "Opera della Luna",
+   "people": [],
+   "description": "Opera della Luna return to Wilton’s with their specially prepared semi-staged, rehearsed reading of the most successful of all Edwardian musical comedies. Performed with an 11-piece orchestra, the singers will be in costume but sing from music which they carry with them. The company presented this version in 2018 at Wilton’s and it received a huge ovation from a packed house.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/Arcadians-960x580px.jpg",
+   "url": "https://wiltons.org.uk/whats-on/the-arcadians-jan-26/",
+   "performances": [
+    {
+     "start": "2027-01-14T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-15T19:00:00+00:00",
+     "status": "limited"
+    }
+   ],
+   "runStart": "2027-01-14",
+   "runEnd": "2027-01-15",
+   "priceMin": 17,
+   "priceMax": 32,
+   "durationMins": 145,
+   "tags": []
   },
   {
    "id": "lso-st-lukes--dutch-masters-lucie-horsch-15-jan-27",
@@ -1972,6 +2105,29 @@
    "tags": []
   },
   {
+   "id": "wiltons--paradise-lost",
+   "venueId": "wiltons",
+   "title": "Paradise Lost",
+   "subtitle": "John Milton’s Paradise Lost: A story of sin, sex and sedition.",
+   "genre": "theatre",
+   "people": [],
+   "description": "Milton stripped of the academic dust and brought roaring into the present. In this electrifying one-man performance, Royal Opera Chorus Director William Spaulding takes on the extraordinary density, rhythm and power of John Milton’s epic poem, transforming its famously complex language into something immediate, visceral and alive. Through musicality, physicality and theatrical intensity, the words become an experience rather than a text to decode.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/PARADISE-LOST-718-x-408-mm.jpg",
+   "url": "https://wiltons.org.uk/whats-on/paradise-lost/",
+   "performances": [
+    {
+     "start": "2027-01-19T19:00:00+00:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-01-19",
+   "runEnd": "2027-01-19",
+   "priceMin": 11.5,
+   "priceMax": 26,
+   "durationMins": 150,
+   "tags": []
+  },
+  {
    "id": "cadogan-hall--royal-philharmonic-orchestra-2026-27-vasily-petrenko-conducts-beethoven-5",
    "venueId": "cadogan-hall",
    "title": "Royal Philharmonic Orchestra",
@@ -2076,6 +2232,34 @@
    "runStart": "2027-01-20",
    "runEnd": "2027-01-23",
    "priceMin": 15,
+   "tags": []
+  },
+  {
+   "id": "cockpit--happily-ever-after",
+   "venueId": "cockpit",
+   "title": "Happily, Ever After",
+   "subtitle": "The story no one noticed.......",
+   "genre": "theatre",
+   "company": "Scene-opsis Productions",
+   "people": [],
+   "description": "Happily, Ever After is an intimate one-woman play following Balvinder, a British-Indian woman who invites us into the story she never thought she would tell. Through memory, humour, heartbreak and extraordinary resilience, one performer inhabits multiple voices to reveal how identity can be slowly reshaped by expectation, silence and control.",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/9ae8874c-77bb-41d2-9a2f-9e5d6285e806.jpeg?c=53cb00dfc0793149b055455832397435",
+   "url": "https://www.thecockpit.org.uk/show/happily_ever_after",
+   "performances": [
+    {
+     "start": "2027-01-20T19:30:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-01-21T19:30:00+00:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-01-20",
+   "runEnd": "2027-01-21",
+   "priceMin": 21.6,
+   "priceMax": 39.63,
+   "durationMins": 120,
    "tags": []
   },
   {
@@ -2268,6 +2452,39 @@
    "tags": []
   },
   {
+   "id": "cockpit--sad-saalegi-centennial-0",
+   "venueId": "cockpit",
+   "title": "Sad Saalegi (Centennial)",
+   "subtitle": "A Play by Mohammad Rahmanian",
+   "genre": "theatre",
+   "company": "Mehromah Art Production",
+   "people": [
+    "Mohammad Rahmanian"
+   ],
+   "description": "Sad Saalegi (Centennial) is a contemporary theatre production that follows the extraordinary life of a woman from childhood to her hundredth year. Through her personal journey, the play explores memory, resilience, identity, and the experiences that shape a lifetime, while offering a glimpse into the cultural traditions and heritage that accompany her across generations. Combining poetic language with evocative storytelling, the production creates a deeply moving theatrical experience.",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/sad_0.jpeg?c=c6b76d42c787a5dc061403e87ab17a9b",
+   "url": "https://www.thecockpit.org.uk/show/sad_saalegi_centennial_0",
+   "performances": [
+    {
+     "start": "2027-01-22T20:00:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-01-23T20:00:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-01-24T19:00:00+00:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-01-22",
+   "runEnd": "2027-01-24",
+   "priceMin": 26.75,
+   "priceMax": 26.75,
+   "tags": []
+  },
+  {
    "id": "roh--good-sometimes-queen-ola-ince",
    "venueId": "roh",
    "title": "Good Sometimes Queen",
@@ -2410,6 +2627,42 @@
    "tags": []
   },
   {
+   "id": "wiltons--wolf-country",
+   "venueId": "wiltons",
+   "title": "Wolf Country",
+   "genre": "theatre",
+   "people": [
+    "Jane Thornton"
+   ],
+   "description": "A brand new comedy about friendship, Yorkshire and what drives our fears Country-music mega fan Alice and no-nonsense nurse Eddy are best friends who are happy with things staying exactly as they are. But with a potential werewolf running rampant around their small Yorkshire town, it doesn’t look like anything will stay the same for long… Eddy doesn’t care for all the rumours and conspiracies, but Alice is straight down the rabbit hole, especially after meeting self-proclaimed Werewolf expert…",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/Wolf-Country-Brochure-Image-Landscape.png",
+   "url": "https://wiltons.org.uk/whats-on/wolf-country/",
+   "performances": [
+    {
+     "start": "2027-01-25T19:00:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-26T19:00:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-27T14:00:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-01-27T19:00:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-01-25",
+   "runEnd": "2027-01-27",
+   "priceMin": 8.5,
+   "priceMax": 25,
+   "durationMins": 105,
+   "tags": []
+  },
+  {
    "id": "sadlers-wells--tao-dance-theater-tao-ye-13-14",
    "venueId": "sadlers-wells",
    "title": "TAO Dance Theater / Tao Ye 13 & 14",
@@ -2517,6 +2770,76 @@
    "runStart": "2027-01-27",
    "runEnd": "2027-01-27",
    "priceMin": 20,
+   "tags": []
+  },
+  {
+   "id": "cockpit--except-all-others",
+   "venueId": "cockpit",
+   "title": "Except All Others",
+   "subtitle": "First, get elected. Then what?",
+   "genre": "theatre",
+   "company": "A.G. Highland & Aidan Scott",
+   "people": [
+    "Aidan Scott"
+   ],
+   "description": "This sharp and witty political drama follows a new MP’s journey from election triumph to… well, then what? Until she meets Oliver, a young but jaded political adviser looking for a fresh start. An unlikely friendship teaches them a few things about politics and themselves – how the system works, how it doesn’t work, and how it needs people like them. Otherwise we’re all f***ed.",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/c9557b7f-df16-4836-bff6-5d25d82434f7.jpeg",
+   "url": "https://www.thecockpit.org.uk/show/except_all_others",
+   "performances": [
+    {
+     "start": "2027-01-27T14:30:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-01-27T19:30:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-01-28T19:30:00+00:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-01-27",
+   "runEnd": "2027-01-28",
+   "priceMin": 17.5,
+   "priceMax": 23.5,
+   "durationMins": 70,
+   "tags": []
+  },
+  {
+   "id": "wiltons--the-dead-2",
+   "venueId": "wiltons",
+   "title": "James Joyce’s The Dead",
+   "subtitle": "The Fourth Choir",
+   "genre": "classical",
+   "company": "The Fourth Choir",
+   "people": [],
+   "description": "Returning for the third year in a row, this atmospheric presentation of James Joyce’s masterpiece by The Fourth Choir fits Wilton’s like a glove. Maybe that’s why all previous performances have sold out a month in advance – so don’t wait to book. Set at a New Year’s party in Dublin in 1907, The Dead was hailed by T.S. Eliot as one of the greatest short stories ever written.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/James-Joyces-The-Dead-Night-Trinity-Churchyard-Victoria-Garland.jpg",
+   "url": "https://wiltons.org.uk/whats-on/the-dead-2/",
+   "performances": [
+    {
+     "start": "2027-01-28T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-29T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-30T14:30:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-01-30T19:00:00+00:00",
+     "status": "limited"
+    }
+   ],
+   "runStart": "2027-01-28",
+   "runEnd": "2027-01-30",
+   "priceMin": 14.5,
+   "priceMax": 29,
+   "durationMins": 125,
    "tags": []
   },
   {
@@ -3395,6 +3718,36 @@
    "tags": []
   },
   {
+   "id": "wiltons--sense-and-sensibility",
+   "venueId": "wiltons",
+   "title": "Sense and Sensibility",
+   "genre": "theatre",
+   "people": [],
+   "description": "Are you ready for a whirlwind of feathered bonnets, dramatic letter-writing, and deeply repressed feelings? Then look no further than Jane Austen’s classic tale, Sense and Sensibility. When the kind-hearted and newly impoverished Dashwood sisters—pragmatic Elinor and passionately romantic Marianne—are forced to relocate to a tiny cottage, they find themselves navigating the treacherous social waters of Georgian England.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/Sense-and-Sensibility.jpg",
+   "url": "https://wiltons.org.uk/whats-on/sense-and-sensibility/",
+   "performances": [
+    {
+     "start": "2027-02-08T19:00:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-02-09T14:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-02-09T19:00:00+00:00",
+     "status": "limited"
+    }
+   ],
+   "runStart": "2027-02-08",
+   "runEnd": "2027-02-09",
+   "priceMin": 13.5,
+   "priceMax": 28,
+   "durationMins": 140,
+   "tags": []
+  },
+  {
    "id": "cadogan-hall--beethoven-200-i-with-the-royal-philharmonic-orchestra",
    "venueId": "cadogan-hall",
    "title": "Beethoven 200: I",
@@ -3646,6 +3999,38 @@
    "runStart": "2027-02-11",
    "runEnd": "2027-02-11",
    "priceMin": 19,
+   "tags": []
+  },
+  {
+   "id": "cockpit--othello-0",
+   "venueId": "cockpit",
+   "title": "Othello",
+   "subtitle": "If Othello was a woman",
+   "genre": "theatre",
+   "company": "In Her Element",
+   "people": [],
+   "description": "Shakespeare’s epic tragedy, performed by three women explores disinformation, weaponising language and manipulation in the 21st Century. This unflinching story will tangle you in Iago’s cyclical web of poisonous lies, embroiling you to confront: What’s the worst thing you’ve said about someone? What were the consequences? Did you regret it?",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/Othello%20show%20image%28square%29.jpg",
+   "url": "https://www.thecockpit.org.uk/show/othello_0",
+   "performances": [
+    {
+     "start": "2027-02-11T19:30:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-02-12T19:30:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-02-13T19:30:00+00:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-02-11",
+   "runEnd": "2027-02-13",
+   "priceMin": 15,
+   "priceMax": 19,
+   "durationMins": 120,
    "tags": []
   },
   {
@@ -4007,6 +4392,42 @@
    "runStart": "2027-02-18",
    "runEnd": "2027-02-18",
    "priceMin": 22,
+   "tags": []
+  },
+  {
+   "id": "cockpit--kodachrome-a-new-musical",
+   "venueId": "cockpit",
+   "title": "KODACHROME: A new musical",
+   "subtitle": "A family tries to change the world.",
+   "genre": "theatre",
+   "company": "Leo Doulton & Michael Berkowitz",
+   "people": [],
+   "description": "KODACHROME! The first colour film for everyone to record their lives - and the inventors' lives were removed from the record. In this new musical, Leopold Godowsky Junior tries to set the record straight. How did he and his best friend Mannes, two New York musicians, push through antisemitism, funding cuts, and family crisis to achieve a scientific miracle? Why were they removed from the official history books? And was it ever enough for his father?",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/Kodachrome-a-New-Musical-Colour.png",
+   "url": "https://www.thecockpit.org.uk/show/kodachrome_a_new_musical",
+   "performances": [
+    {
+     "start": "2027-02-18T19:30:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-02-19T19:30:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-02-20T19:30:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-02-21T12:00:00+00:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-02-18",
+   "runEnd": "2027-02-21",
+   "priceMin": 6.5,
+   "priceMax": 29.5,
+   "durationMins": 90,
    "tags": []
   },
   {
@@ -4758,6 +5179,38 @@
    ]
   },
   {
+   "id": "cockpit--1984",
+   "venueId": "cockpit",
+   "title": "1984",
+   "subtitle": "Big Brother is always watching...",
+   "genre": "theatre",
+   "company": "The PeaHead",
+   "people": [],
+   "description": "It was a bright cold day in April and the clocks were striking thirteen. From working class people, for working class people, the world of ‘1984’ reimagined. An experience that incorporates both video and live performance, bringing to life the familiar story of a dystopian London where everyone is being watched at all times. On a stage that offers seating on all sides, the claustrophobic feeling of never having privacy is enhanced, as we invite the audience to play the role of Big Brother.",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/1984.png?c=73e912e00b4d6c795acb8ced3eedf47c",
+   "url": "https://www.thecockpit.org.uk/show/1984",
+   "performances": [
+    {
+     "start": "2027-02-25T19:30:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-02-26T15:00:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-02-26T19:30:00+00:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-02-25",
+   "runEnd": "2027-02-26",
+   "priceMin": 13.36,
+   "priceMax": 16.45,
+   "durationMins": 60,
+   "tags": []
+  },
+  {
    "id": "barbican--jukka-pekka-saraste-conducts-shostakovichs-fourth-symphony",
    "venueId": "barbican",
    "title": "Jukka-Pekka Saraste conducts Shostakovich’s Fourth Symphony",
@@ -4997,6 +5450,28 @@
    "runStart": "2027-03-03",
    "runEnd": "2027-03-03",
    "priceMin": 24,
+   "tags": []
+  },
+  {
+   "id": "cockpit--the-cherry-orchard-0",
+   "venueId": "cockpit",
+   "title": "The Cherry Orchard",
+   "subtitle": "A lost world and a new beginning.",
+   "genre": "theatre",
+   "company": "The Bridge",
+   "people": [
+    "Anton Chekhov",
+    "Mark Akrill"
+   ],
+   "description": "Russia, 1904. A family and a nation in crisis. The world is changing. Ranyevskaya's estate is to be sold at auction, but Lopakhin offers her a way out.",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/1_10.png",
+   "url": "https://www.thecockpit.org.uk/show/the_cherry_orchard_0",
+   "performances": [],
+   "runStart": "2027-03-03",
+   "runEnd": "2027-03-13",
+   "priceMin": 12,
+   "priceMax": 16,
+   "durationMins": 90,
    "tags": []
   },
   {
@@ -5895,6 +6370,56 @@
    "tags": []
   },
   {
+   "id": "wiltons--the-mikado-2",
+   "venueId": "wiltons",
+   "title": "The Mikado",
+   "subtitle": "Charles Court Opera",
+   "genre": "opera",
+   "company": "Charles Court Opera",
+   "people": [
+    "John Savournin"
+   ],
+   "description": "Charles Court Opera‘s highly successful production of The Mikado returns to bring ‘five-star heaven’ (WhatsOnStage) to Wilton’s Music Hall. Following their critically acclaimed productions of Iolanthe and Patience, the “masters of G&S” present their stylish production of one of the most loved of Gilbert and Sullivan’s comic masterpieces.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/The-Mikado-Wiltons-960-x-580-px-1-1.png",
+   "url": "https://wiltons.org.uk/whats-on/the-mikado-2/",
+   "performances": [
+    {
+     "start": "2027-03-16T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-03-17T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-03-18T14:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-03-18T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-03-19T19:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-03-20T14:00:00+00:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-03-20T19:00:00+00:00",
+     "status": "limited"
+    }
+   ],
+   "runStart": "2027-03-16",
+   "runEnd": "2027-03-20",
+   "priceMin": 16.5,
+   "priceMax": 34,
+   "durationMins": 140,
+   "tags": []
+  },
+  {
    "id": "cadogan-hall--young-musicians-symphony-orchestra-with-zvjezdan-vojvodic",
    "venueId": "cadogan-hall",
    "title": "Young Musicians Symphony Orchestra",
@@ -6196,6 +6721,38 @@
    "runStart": "2027-03-18",
    "runEnd": "2027-03-18",
    "priceMin": 22,
+   "tags": []
+  },
+  {
+   "id": "cockpit--the-rise-of-kahina",
+   "venueId": "cockpit",
+   "title": "The Rise of Kahina",
+   "subtitle": "Shakespeare meets North Africa",
+   "genre": "theatre",
+   "company": "Shahibins Theatre and Culturama",
+   "people": [],
+   "description": "What if the person you were born to fight became the only one who could truly see you? The Rise of Kahina is inspired by the legendary Amazigh Queen Dihya who defied an Empire. After years in exile, DIHYA is summoned home by her father to defend a kingdom on the brink of collapse. When he falls in battle, she inherits more than a crown - she inherits centuries of resistance.",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/Image%20with%20logo%20-%20TROK%20-%20710x710.png?c=5844c42de6ce0f6a838ad50f3e5994ae",
+   "url": "https://www.thecockpit.org.uk/show/the_rise_of_kahina",
+   "performances": [
+    {
+     "start": "2027-03-18T19:30:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-03-19T19:30:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-03-20T19:30:00+00:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-03-18",
+   "runEnd": "2027-03-20",
+   "priceMin": 21.6,
+   "priceMax": 26.75,
+   "durationMins": 90,
    "tags": []
   },
   {
@@ -6525,6 +7082,72 @@
     "audio-described",
     "captioned"
    ]
+  },
+  {
+   "id": "wiltons--the-actress",
+   "venueId": "wiltons",
+   "title": "The Actress",
+   "genre": "theatre",
+   "people": [],
+   "description": "London, 1660. Charles II has reopened the theatres, and for the first time in history, women are allowed to perform on the English stage. Determined to outmanoeuvre his rival, Thomas Killigrew resolves to cast a real woman in a leading role. But finding the right actress proves no easy task. Respectable women refuse to risk the scandal, while the local prostitutes are dismissed as unsuitable.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/ACTRESS-1920X1160-1024x619.png",
+   "url": "https://wiltons.org.uk/whats-on/the-actress/",
+   "performances": [
+    {
+     "start": "2027-03-22T19:00:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-03-23T14:00:00+00:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-03-23T19:00:00+00:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-03-22",
+   "runEnd": "2027-03-23",
+   "priceMin": 13.5,
+   "priceMax": 28,
+   "durationMins": 110,
+   "tags": []
+  },
+  {
+   "id": "cockpit--peter-pan-reimagined",
+   "venueId": "cockpit",
+   "title": "Peter Pan - Reimagined",
+   "subtitle": "An explosive & bold dance musical!",
+   "genre": "theatre",
+   "company": "The Z Bo Jackson Company",
+   "people": [],
+   "description": "Meet all your favourite characters from J.M.Barrie's magical story in this new dance musical and follow Peter and Wendy as they learn to live in harmony with nature while battling Hook and the pirates. The story unfolds in a steam punk alternative universe, highlighting the contrast between the utopia of Neverland and our industrial impact on Planet Earth. Dance seamlessly integrates with the story, lyrics and rap and BSL is the fairy language in this mythical world.",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/Peter%20Pan%20Reimagined%20-%20Key%20Art%20SMALL%20.jpg",
+   "url": "https://www.thecockpit.org.uk/show/peter_pan_-_reimagined",
+   "performances": [
+    {
+     "start": "2027-03-22T19:00:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-03-23T19:00:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-03-24T19:00:00+00:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-03-25T19:00:00+00:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-03-22",
+   "runEnd": "2027-03-25",
+   "priceMin": 12.5,
+   "priceMax": 17.5,
+   "durationMins": 70,
+   "tags": []
   },
   {
    "id": "cadogan-hall--handels-messiah-with-city-of-london-choir",
@@ -7536,6 +8159,87 @@
    "tags": []
   },
   {
+   "id": "wiltons--not-the-benny-hill-show",
+   "venueId": "wiltons",
+   "title": "Not The Benny Hill Show",
+   "genre": "theatre",
+   "people": [
+    "Jonathan Maitland",
+    "Dugald Bruce Lockhart"
+   ],
+   "description": "Canvey Rock Productions and Cahoots presents NOT THE BENNY HILL SHOW By Jonathan Maitland Based on a true story 1989: Benny Hill, Britain’s most successful comedian ever, is called to a meeting by ITV’s Controller of Comedy. He’s expecting a warm welcome: his show has, after all, made the channel hundreds of millions of pounds. But he’s in for a shock. Complicating matters further, he then gets trapped in the Controller’s office with a feminist secretary and an angry young comedian.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/NTBHS-Brochure-Landscape.jpg",
+   "url": "https://wiltons.org.uk/whats-on/not-the-benny-hill-show/",
+   "performances": [
+    {
+     "start": "2027-04-06T19:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-07T19:00:00+01:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-04-08T14:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-08T19:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-09T19:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-10T14:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-10T19:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-12T19:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-13T19:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-14T19:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-15T14:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-15T19:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-16T19:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-17T14:30:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-17T19:00:00+01:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-04-06",
+   "runEnd": "2027-04-17",
+   "priceMin": 15.5,
+   "priceMax": 30,
+   "durationMins": 115,
+   "tags": []
+  },
+  {
    "id": "sadlers-wells--balletlorent-hansel-and-gretel",
    "venueId": "sadlers-wells",
    "title": "Hansel & Gretel and the Witch",
@@ -8244,6 +8948,56 @@
    "tags": []
   },
   {
+   "id": "wiltons--the-law-of-mayhem",
+   "venueId": "wiltons",
+   "title": "The Law of Mayhem",
+   "subtitle": "Proteus",
+   "genre": "theatre",
+   "company": "Proteus",
+   "people": [
+    "Tabby Lamb"
+   ],
+   "description": "The year is 1949, and Roberta Cowell; racing driver, RAF pilot and ‘It’ girl, meets Michael Dillon; a ship’s doctor who pursued Buddhism into the high Himalayas. Together they will change the course of British transgender history. Yet after just three short years, they never speak again. Separated by time and space, Michael and Roberta meet for one last impossible encounter, to find out if the thing that brought them together was the same thing that broke them apart – The Law of Mayhem.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/Law-of-Mayhem_728-x-450.jpg",
+   "url": "https://wiltons.org.uk/whats-on/the-law-of-mayhem/",
+   "performances": [
+    {
+     "start": "2027-04-20T19:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-21T19:00:00+01:00",
+     "status": "limited"
+    },
+    {
+     "start": "2027-04-22T14:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-22T19:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-23T19:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-24T14:00:00+01:00",
+     "status": "available"
+    },
+    {
+     "start": "2027-04-24T19:00:00+01:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-04-20",
+   "runEnd": "2027-04-24",
+   "priceMin": 15.5,
+   "priceMax": 30,
+   "durationMins": 110,
+   "tags": []
+  },
+  {
    "id": "cadogan-hall--english-chamber-orchestra-mozart-arnold-and-gipps",
    "venueId": "cadogan-hall",
    "title": "English Chamber Orchestra",
@@ -8482,6 +9236,38 @@
    "tags": []
   },
   {
+   "id": "cockpit--we-lived-only-for-the-music-max-lorenz-hero-or-hostage",
+   "venueId": "cockpit",
+   "title": "We Lived Only for the Music! Max Lorenz: Hero or Hostage?",
+   "subtitle": "Art, Music, Survival!",
+   "genre": "theatre",
+   "company": "Madison Lyric Stage",
+   "people": [],
+   "description": "We Lived Only for the Music! Max Lorenz: Hero or Hostage!, created and performed by Wagnerian tenor Marc Deaton, is a gripping spoken play with music that chronicles the perilous double life of legendary German tenor Max Lorenz. Celebrated as the star of the Bayreuth Festival and Adolf Hitler’s favorite singer for his heroic portrayals of Siegfried, Tristan, and Parsifal, Lorenz walked a deadly razor’s edge during the Third Reich due to his Jewish wife and hidden homosexuality.",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/MAX%20LORENZ%20POSTER1.jpg?c=5ede380c397936bd0bb8296b5d0b1f2c",
+   "url": "https://www.thecockpit.org.uk/show/we_lived_only_for_the_music_max_lorenz_hero_or_hostage",
+   "performances": [
+    {
+     "start": "2027-04-23T19:30:00+01:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-04-24T19:30:00+01:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-04-25T16:00:00+01:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-04-23",
+   "runEnd": "2027-04-25",
+   "priceMin": 20,
+   "priceMax": 25,
+   "durationMins": 100,
+   "tags": []
+  },
+  {
    "id": "barbican--total-immersion-the-music-of-rebecca-saunders-chamber-mus",
    "venueId": "barbican",
    "title": "Total Immersion: The Music of Rebecca Saunders - Chamber Music",
@@ -8556,6 +9342,28 @@
    "runStart": "2027-04-25",
    "runEnd": "2027-04-25",
    "priceMin": 22,
+   "tags": []
+  },
+  {
+   "id": "wiltons--dont-you-forget-about-me",
+   "venueId": "wiltons",
+   "title": "Don’t You Forget About Me",
+   "genre": "theatre",
+   "people": [],
+   "description": "1985. Suburban Illinois. Saturday Morning. Five teenagers walk into detention. Some time later, in a pub function room in the UK, the forgotten sixth student from that day is throwing a reunion. The buffet’s out, the boombox is ready, and any minute now – the others will walk through the door.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/Dont-You-Forget-About-Me-Portrait.jpg",
+   "url": "https://wiltons.org.uk/whats-on/dont-you-forget-about-me/",
+   "performances": [
+    {
+     "start": "2027-04-26T19:00:00+01:00",
+     "status": "available"
+    }
+   ],
+   "runStart": "2027-04-26",
+   "runEnd": "2027-04-26",
+   "priceMin": 11.5,
+   "priceMax": 26,
+   "durationMins": 60,
    "tags": []
   },
   {
@@ -8908,6 +9716,30 @@
    ]
   },
   {
+   "id": "cockpit--when-love-hits",
+   "venueId": "cockpit",
+   "title": "When Love Hits",
+   "subtitle": "A true story of abuse rarely heard.",
+   "genre": "theatre",
+   "company": "Leo Shepherd",
+   "people": [],
+   "description": "Sometimes the people you love the most are the ones who hurt you the most. When Leo’s long-term relationship ends, he unexpectedly finds love again. It feels like hope. A fresh start. The beginning of something good. But slowly, almost imperceptibly, love begins to look more like control.",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/LEO%20-%20WHEN%20LOVE%20HITS.png",
+   "url": "https://www.thecockpit.org.uk/show/when_love_hits",
+   "performances": [
+    {
+     "start": "2027-05-04T19:30:00+01:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-05-04",
+   "runEnd": "2027-05-04",
+   "priceMin": 16.45,
+   "priceMax": 16.45,
+   "durationMins": 60,
+   "tags": []
+  },
+  {
    "id": "barbican--london-symphony-orchestra-half-six-fix-scriabin",
    "venueId": "barbican",
    "title": "London Symphony Orchestra: Half Six Fix – Scriabin",
@@ -8962,6 +9794,42 @@
    "runStart": "2027-05-05",
    "runEnd": "2027-05-05",
    "priceMin": 24,
+   "tags": []
+  },
+  {
+   "id": "cockpit--brothers",
+   "venueId": "cockpit",
+   "title": "Brothers",
+   "subtitle": "Eight Brothers. One bond. Forever.",
+   "genre": "theatre",
+   "company": "Tip Cullen in association with The Wheel",
+   "people": [],
+   "description": "A powerful new solo play from Royal Marines veteran-turned-actor Tip Cullen, Brothers is a raw and unflinching reckoning with war, loss, memory and the bonds that can outlast death. Haunted by voices and dying eyes, Cullen holds the line. He carries eight men with him every day - men whose lives ended, but whose presence never left him. Their absence shapes his present as profoundly as their presence shaped his past.",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/square.png",
+   "url": "https://www.thecockpit.org.uk/show/brothers",
+   "performances": [
+    {
+     "start": "2027-05-05T19:30:00+01:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-05-06T19:30:00+01:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-05-07T19:30:00+01:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-05-08T19:30:00+01:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-05-05",
+   "runEnd": "2027-05-08",
+   "priceMin": 18,
+   "priceMax": 20,
+   "durationMins": 65,
    "tags": []
   },
   {
@@ -9687,6 +10555,44 @@
    "tags": []
   },
   {
+   "id": "cockpit--the-womb",
+   "venueId": "cockpit",
+   "title": "The Womb",
+   "subtitle": "Absurd. Naked. Bloody.",
+   "genre": "theatre",
+   "company": "Co Theatre",
+   "people": [
+    "Elise Xiaqi Eriksen"
+   ],
+   "description": "It’s absurd. It’s naked (not literally). It’s bloody (literally). It’s about women. The Womb. This is a place where no one knows the address, but everyone knows how to get there. This is a place where no one knows what it is, but everyone is familiar with it. Maybe not everyone, but every woman. Women come here to forget. But can they forget the things that made them end up in this place?",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/1080x1080_Edited_Final.jpg",
+   "url": "https://www.thecockpit.org.uk/show/the_womb",
+   "performances": [
+    {
+     "start": "2027-05-20T19:00:00+01:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-05-21T19:00:00+01:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-05-22T15:00:00+01:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-05-22T19:00:00+01:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-05-20",
+   "runEnd": "2027-05-22",
+   "priceMin": 16.45,
+   "priceMax": 19.54,
+   "durationMins": 60,
+   "tags": []
+  },
+  {
    "id": "barbican--sakari-oramo-conducts-bystrom-janacek-and-mozart",
    "venueId": "barbican",
    "title": "Sakari Oramo conducts Byström, Janáček and Mozart",
@@ -9773,6 +10679,33 @@
    "runStart": "2027-05-24",
    "runEnd": "2027-05-24",
    "priceMin": 44,
+   "tags": []
+  },
+  {
+   "id": "cockpit--ensemble-orquesta-opera-academy-lorontea",
+   "venueId": "cockpit",
+   "title": "Ensemble OrQuesta Opera Academy: L'Orontea",
+   "subtitle": "How Queens fall..",
+   "genre": "opera",
+   "company": "Ensemble OrQuesta Opera Academy",
+   "people": [],
+   "description": "A queen who refuses to love. A painter who turns every head. A court in complete confusion. Orontea has no intention of marrying. Proud of her independence, she is determined that neither love nor a husband will interfere with her rule. Then a handsome young painter arrives at court, and her resolve begins to unravel. Unfortunately, she is far from the only person to notice him.",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/Colorful%20crown%20pierced%20by%20Cupid%E2%80%99s%20arrow.png?c=5844c42de6ce0f6a838ad50f3e5994ae",
+   "url": "https://www.thecockpit.org.uk/show/ensemble_orquesta_opera_academy_lorontea",
+   "performances": [
+    {
+     "start": "2027-05-25T19:00:00+01:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-05-26T19:00:00+01:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-05-25",
+   "runEnd": "2027-05-26",
+   "priceMin": 16.45,
+   "priceMax": 21.6,
    "tags": []
   },
   {
@@ -11129,6 +12062,51 @@
    "runStart": "2027-06-16",
    "runEnd": "2027-06-16",
    "priceMin": 19,
+   "tags": []
+  },
+  {
+   "id": "cockpit--urinetown-the-musical",
+   "venueId": "cockpit",
+   "title": "Urinetown - The Musical",
+   "subtitle": "A hilarious musical",
+   "genre": "theatre",
+   "company": "PRAXISPRO THEATRE COMPANY",
+   "people": [],
+   "description": "The company that brought 'Our House' and 'Everybodys talking about Jamie' to The Cockpit. Winner of three Tony Awards, three Outer Critics Circle Awards, two Lucille Lortel Awards and two Obie Awards, Urinetown is a hilarious musical satire of the legal system, capitalism, social irresponsibility, populism, environmental collapse, privatisation of natural resources, bureaucracy, municipal politics, and musical theatre itself!",
+   "image": "https://www.thecockpit.org.uk/sites/thecockpit.org.uk/files/styles/showfeature/public/event_images/g.png?c=ef766df325fcc08f90ff4fdf4bb33ff0",
+   "url": "https://www.thecockpit.org.uk/show/urinetown_-_the_musical",
+   "performances": [
+    {
+     "start": "2027-06-16T19:30:00+01:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-06-17T14:00:00+01:00",
+     "status": "unknown",
+     "note": "Matinee"
+    },
+    {
+     "start": "2027-06-17T19:30:00+01:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-06-18T19:30:00+01:00",
+     "status": "unknown"
+    },
+    {
+     "start": "2027-06-19T14:00:00+01:00",
+     "status": "unknown",
+     "note": "Matinee"
+    },
+    {
+     "start": "2027-06-19T19:30:00+01:00",
+     "status": "unknown"
+    }
+   ],
+   "runStart": "2027-06-16",
+   "runEnd": "2027-06-19",
+   "priceMin": 13.36,
+   "priceMax": 19.54,
    "tags": []
   },
   {

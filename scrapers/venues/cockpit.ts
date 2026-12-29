@@ -24,7 +24,8 @@ function parseTimes(lines: string[], runStart: string, runEnd: string): Performa
   const re = new RegExp(`^(Plus (?:a )?matinees?[^-–]*? on )?(${day} \\d{1,2}(?: (?:to|and) ${day} \\d{1,2})?) ([A-Z][a-z]+)(?:,? (\\d{4}))?\\s*[-–]\\s*(.+)$`);
   for (const line of lines) {
     const m = line.match(re);
-    if (!m) continue;
+    // School-only shows are not bookable by the public.
+    if (!m || /schools/i.test(line)) continue;
     const [, matinee, days, month, year, rest] = m;
     const parts = [...days.matchAll(new RegExp(`(${day}) (\\d{1,2})`, "g"))];
     const dates: string[] = [];

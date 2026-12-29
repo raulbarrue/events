@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-29T12:21:38.541Z",
+  "generatedAt": "2026-12-29T12:31:20.791Z",
   "report": {
-    "sadlers-wells": {
+    "wiltons": {
       "ok": true,
-      "events": 50,
-      "withPerformances": 49,
+      "events": 12,
+      "withPerformances": 12,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 1677
+      "ms": 588
     },
-    "barbican": {
+    "cockpit": {
       "ok": true,
-      "events": 120,
-      "withPerformances": 119,
+      "events": 16,
+      "withPerformances": 15,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 4238
+      "ms": 625
     }
   }
 }
