@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@import "@fontsource-variable/fraunces/opsz.css";
+
+:root {
+  --paper: #faf8f5;
+  --card: #ffffff;
+  --soft: #f0ece6;
+  --line: #e8e3dc;
+  --ink: #171717;
+  --muted: #67625c;
+  --warn: #fbefd4;
+  --warn-ink: #7a5200;
+  color-scheme: light dark;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-warn: var(--warn);
+  --color-warn-ink: var(--warn-ink);
+  --font-display: "Fraunces Variable", Georgia, "Times New Roman", serif;
+}
+
+/* One accent per art form: --g for fills and edges, --g-ink for readable text. */
+.g-theatre { --g: #b4233c; --g-ink: #a31f36; }
+.g-opera { --g: #5b2a86; --g-ink: #5b2a86; }
+.g-ballet { --g: #c45a8a; --g-ink: #a03c6b; }
+.g-classical { --g: #a97813; --g-ink: #80590a; }
+.g-dance { --g: #0f7c7a; --g-ink: #0c6b69; }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #121212;
+    --card: #1c1c1c;
+    --soft: #272625;
+    --line: #2f2d2b;
+    --ink: #f2efea;
+    --muted: #a8a29a;
+    --warn: #3a2e12;
+    --warn-ink: #f1cd7c;
+  }
+  .g-theatre { --g-ink: #f58a9c; }
+  .g-opera { --g: #8450b8; --g-ink: #c6a0ee; }
+  .g-ballet { --g-ink: #efa0c2; }
+  .g-classical { --g-ink: #e2b654; }
+  .g-dance { --g-ink: #5cc9c6; }
+}
+
+@layer base {
+  body { background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; }
+  button { cursor: pointer; }
+  button:disabled { cursor: default; opacity: 0.45; }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  h1, h2, h3 { text-wrap: balance; }
+}
+
+@layer components {
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 1rem; overflow: hidden; }
+  article.card { box-shadow: inset 3px 0 0 var(--g); transition: box-shadow 0.15s, transform 0.15s; }
+  @media (min-width: 40rem) { article.card { box-shadow: none; border-top: 3px solid var(--g); } }
+  @media (hover: hover) and (min-width: 40rem) { article.card:hover { transform: translateY(-2px); box-shadow: 0 10px 30px -14px rgb(0 0 0 / 0.3); } }
+
+  .pill {
+    display: inline-flex; border-radius: 999px; padding: 0.1rem 0.6rem;
+    font-size: 0.72rem; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase;
+    color: var(--g-ink); background: color-mix(in srgb, var(--g) 12%, transparent);
+  }
+
+  .chip {
+    display: inline-flex; flex: none; align-items: center; justify-content: center; gap: 0.45rem;
+    min-height: 2.75rem; padding: 0 1rem; border-radius: 999px; border: 1px solid var(--line);
+    background: var(--card); font-size: 0.94rem; font-weight: 500; white-space: nowrap;
+  }
+  .chip[aria-pressed="true"], .chip-on { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  /* Genre chips are tinted rather than solid, so they stay quieter than the day strip. */
+  .chip-soft[aria-pressed="true"] {
+    background: color-mix(in srgb, var(--g, var(--ink)) 13%, var(--card)); border-color: var(--g, var(--ink)); color: var(--ink);
+    box-shadow: inset 0 0 0 1px var(--g, var(--ink));
+  }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 2.875rem;
+    padding: 0 1.1rem; border-radius: 999px; border: 1px solid var(--line); background: var(--card); font-weight: 600;
+  }
+  .btn-primary { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+
+  .field { min-height: 2.75rem; border: 1px solid var(--line); border-radius: 0.75rem; background: var(--card); padding: 0 0.75rem; font-size: 1rem; color: var(--ink); }
+
+  .page-title { font-family: var(--font-display); font-size: clamp(1.7rem, 6vw, 2.25rem); line-height: 1.2; font-weight: 600; margin-bottom: 1rem; }
+  .section { font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; margin-bottom: 0.75rem; }
+
+  .cover {
+    background:
+      radial-gradient(circle at var(--x) var(--y), rgb(255 255 255 / 0.32), transparent 55%),
+      repeating-radial-gradient(circle at var(--x) var(--y), transparent 0 17px, rgb(255 255 255 / 0.07) 17px 18px),
+      linear-gradient(155deg, var(--g), color-mix(in srgb, var(--g) 45%, #140c14));
+  }
+
+  /* Filter panel: bottom sheet on phones, right-hand panel on larger screens. */
+  dialog.sheet, dialog.popup { background: var(--paper); color: var(--ink); border: 0; padding: 0; width: 100%; max-width: 100%; margin: auto 0 0; border-radius: 1.25rem 1.25rem 0 0; }
+  dialog.sheet { height: 88dvh; max-height: 88dvh; overflow: hidden; }
+  dialog.popup { max-height: 85dvh; }
+  dialog::backdrop { background: rgb(0 0 0 / 0.45); }
+  dialog[open] { animation: rise 0.2s ease-out; }
+  @media (min-width: 40rem) {
+    dialog.sheet { margin: 0 0 0 auto; width: 420px; height: 100dvh; max-height: 100dvh; border-radius: 1.25rem 0 0 1.25rem; }
+    dialog.popup { margin: auto; width: 400px; border-radius: 1.25rem; }
+  }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+@keyframes rise { from { transform: translateY(24px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

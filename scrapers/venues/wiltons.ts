@@ -98,7 +98,7 @@ async function detail(item: { url: string; slug: string; title: string }, cats: 
     subtitle,
     genre,
     company,
-    people: [...new Set(people)].slice(0, 8),
+    people: [...new Set(people)].filter((n) => !/Award|winning/i.test(n)).slice(0, 8),
     description: cleanText(blurb, 500),
     image: $('meta[property="og:image"]').attr("content") || $(".EvntD_img img").attr("src") || undefined,
     url: item.url,

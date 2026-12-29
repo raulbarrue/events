@@ -29,7 +29,7 @@ let previous: Event[] = [];
 try { previous = JSON.parse(await readFile(outFile, "utf8")).events ?? []; } catch {}
 
 /** Central quality filter: commercial film-music, tribute and candlelight-style shows are out of scope everywhere. */
-const LOWBROW = /\bmusic of (hans )?zimmer|zimmer vs|john williams|film music|movie (music|classics)|symphonic cinema|in concert:? (the )?film|\bcandlelight\b|\btribute\b|\bvs\.? williams|disney|video game|anime|\bABBA\b|queen symphonic|motown|musicals? (gala|in concert)|west end (stars|gala)/i;
+const LOWBROW = /\bmusic of (hans )?zimmer|zimmer vs|john williams|film music|movie (music|classics)|symphonic cinema|in concert:? (the )?film|\bcandlelight\b|\btribute\b|\bvs\.? williams|disney|video game|anime|\bABBA\b|queen symphonic|motown|musicals? (gala|in concert)|west end (stars|gala)|conservatory:|drama school|\bstudents?\b production|graduate showcase/i;
 const isLowbrow = (e: Event) => LOWBROW.test(`${e.title} ${e.subtitle ?? ""}`);
 
 const report: Record<string, any> = {};

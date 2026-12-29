@@ -1,0 +1,1309 @@
+{
+  "generatedAt": "2026-12-29T12:13:56.717Z",
+  "sample": true,
+  "events": [
+    {
+      "id": "roh--la-boheme",
+      "venueId": "roh",
+      "genre": "opera",
+      "title": "La bohème",
+      "url": "https://www.roh.org.uk",
+      "people": [
+        "Giacomo Puccini",
+        "Richard Jones",
+        "Sample Conductor"
+      ],
+      "tags": [],
+      "description": "Sample description: young artists fall in love in a freezing Paris garret, in a warmly staged revival of Puccini's most beloved score.",
+      "subtitle": "Puccini",
+      "company": "The Royal Opera",
+      "space": "Main Stage",
+      "priceMin": 15,
+      "priceMax": 240,
+      "durationMins": 140,
+      "performances": [
+        {
+          "start": "2026-12-29T19:30:00+00:00",
+          "status": "limited"
+        },
+        {
+          "start": "2027-01-01T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-04T14:00:00+00:00",
+          "status": "soldout"
+        },
+        {
+          "start": "2027-01-07T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-12T19:30:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2026-12-29",
+      "runEnd": "2027-01-12"
+    },
+    {
+      "id": "roh--the-nutcracker",
+      "venueId": "roh",
+      "genre": "ballet",
+      "title": "The Nutcracker",
+      "url": "https://www.roh.org.uk",
+      "people": [
+        "Pyotr Ilyich Tchaikovsky",
+        "Peter Wright"
+      ],
+      "tags": [
+        "family"
+      ],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "The Royal Ballet",
+      "company": "The Royal Ballet",
+      "space": "Main Stage",
+      "priceMin": 12,
+      "priceMax": 165,
+      "durationMins": 135,
+      "performances": [
+        {
+          "start": "2026-12-29T14:00:00+00:00",
+          "status": "soldout",
+          "note": "Matinee"
+        },
+        {
+          "start": "2026-12-30T19:00:00+00:00",
+          "status": "limited"
+        },
+        {
+          "start": "2026-12-31T14:00:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-31T19:00:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-02T19:00:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-03T14:00:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2026-12-29",
+      "runEnd": "2027-01-03"
+    },
+    {
+      "id": "roh--festen",
+      "venueId": "roh",
+      "genre": "opera",
+      "title": "Festen",
+      "url": "https://www.roh.org.uk",
+      "people": [],
+      "tags": [
+        "new-production"
+      ],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Mark-Anthony Turnage",
+      "company": "The Royal Opera",
+      "space": "Main Stage",
+      "priceMin": 18,
+      "priceMax": 180,
+      "bookingOpens": "2027-01-14T10:00:00+00:00",
+      "performances": [
+        {
+          "start": "2027-03-09T19:30:00+00:00",
+          "status": "unknown"
+        },
+        {
+          "start": "2027-03-12T19:30:00+00:00",
+          "status": "unknown"
+        },
+        {
+          "start": "2027-03-16T19:30:00+00:00",
+          "status": "unknown"
+        }
+      ],
+      "runStart": "2027-03-09",
+      "runEnd": "2027-03-16"
+    },
+    {
+      "id": "coliseum--the-magic-flute",
+      "venueId": "coliseum",
+      "genre": "opera",
+      "title": "The Magic Flute",
+      "url": "https://www.londoncoliseum.org",
+      "people": [
+        "Wolfgang Amadeus Mozart",
+        "Simon McBurney"
+      ],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Mozart, sung in English",
+      "company": "English National Opera",
+      "priceMin": 10,
+      "priceMax": 150,
+      "durationMins": 170,
+      "performances": [
+        {
+          "start": "2026-12-30T19:00:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-31T19:00:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-02T19:00:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-04T19:00:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-06T19:00:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-08T19:00:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-10T19:00:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2026-12-30",
+      "runEnd": "2027-01-10"
+    },
+    {
+      "id": "coliseum--swan-lake",
+      "venueId": "coliseum",
+      "genre": "ballet",
+      "title": "Swan Lake",
+      "url": "https://www.londoncoliseum.org",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "English National Ballet",
+      "company": "English National Ballet",
+      "priceMin": 25,
+      "priceMax": 135,
+      "durationMins": 165,
+      "performances": [
+        {
+          "start": "2027-01-06T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-07T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-08T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-10T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-11T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-12T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-13T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-14T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-16T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-17T19:30:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2027-01-06",
+      "runEnd": "2027-01-17"
+    },
+    {
+      "id": "sadlers-wells--matthew-bourne-the-red-shoes",
+      "venueId": "sadlers-wells",
+      "genre": "dance",
+      "title": "The Red Shoes",
+      "url": "https://www.sadlerswells.com",
+      "people": [
+        "Matthew Bourne",
+        "Bernard Herrmann"
+      ],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Matthew Bourne's New Adventures",
+      "company": "New Adventures",
+      "priceMin": 15,
+      "priceMax": 95,
+      "durationMins": 130,
+      "performances": [
+        {
+          "start": "2026-12-29T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-30T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-31T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-01T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-02T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-03T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-05T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-06T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-07T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-08T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-09T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-10T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-12T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-13T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-14T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-15T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-16T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-17T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-30T14:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-03T14:30:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2026-12-29",
+      "runEnd": "2027-01-17"
+    },
+    {
+      "id": "sadlers-wells--breakin-convention",
+      "venueId": "sadlers-wells",
+      "genre": "dance",
+      "title": "Breakin' Convention",
+      "url": "https://www.sadlerswells.com",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Hip hop dance theatre festival",
+      "space": "Lilian Baylis Studio",
+      "priceMin": 18,
+      "priceMax": 40,
+      "performances": [
+        {
+          "start": "2027-01-02T18:00:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-03T17:00:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2027-01-02",
+      "runEnd": "2027-01-03"
+    },
+    {
+      "id": "the-place--resolution",
+      "venueId": "the-place",
+      "genre": "dance",
+      "title": "Resolution",
+      "url": "https://www.theplace.org.uk",
+      "people": [],
+      "tags": [
+        "premiere"
+      ],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "New choreography, three works a night",
+      "space": "Robin Howard Dance Theatre",
+      "priceMin": 14,
+      "priceMax": 18,
+      "durationMins": 120,
+      "performances": [
+        {
+          "start": "2027-01-07T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-08T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-09T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-10T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-12T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-13T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-14T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-15T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-16T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-17T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-19T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-20T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-21T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-22T19:30:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2027-01-07",
+      "runEnd": "2027-01-22"
+    },
+    {
+      "id": "southbank--lpo-mahler-5",
+      "venueId": "southbank",
+      "genre": "classical",
+      "title": "Mahler's Fifth",
+      "url": "https://www.southbankcentre.co.uk",
+      "people": [
+        "Gustav Mahler",
+        "Edward Gardner"
+      ],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "London Philharmonic Orchestra",
+      "company": "London Philharmonic Orchestra",
+      "space": "Royal Festival Hall",
+      "priceMin": 16,
+      "priceMax": 68,
+      "durationMins": 110,
+      "performances": [
+        {
+          "start": "2026-12-30T19:30:00+00:00",
+          "status": "limited"
+        }
+      ],
+      "runStart": "2026-12-30",
+      "runEnd": "2026-12-30"
+    },
+    {
+      "id": "southbank--new-year-viennese-gala",
+      "venueId": "southbank",
+      "genre": "classical",
+      "title": "New Year Viennese Gala",
+      "url": "https://www.southbankcentre.co.uk",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Waltzes and polkas by the Strauss family",
+      "space": "Royal Festival Hall",
+      "priceMin": 20,
+      "priceMax": 75,
+      "performances": [
+        {
+          "start": "2026-12-29T19:30:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2026-12-29",
+      "runEnd": "2026-12-29"
+    },
+    {
+      "id": "southbank--winter-light",
+      "venueId": "southbank",
+      "genre": "dance",
+      "title": "Winter Light",
+      "url": "https://www.southbankcentre.co.uk",
+      "people": [],
+      "tags": [
+        "free",
+        "family"
+      ],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Contemporary dance on the riverside",
+      "space": "Queen Elizabeth Hall",
+      "priceMin": 0,
+      "priceMax": 0,
+      "runStart": "2026-12-23",
+      "runEnd": "2027-01-03",
+      "performances": []
+    },
+    {
+      "id": "barbican--lso-rattle-sibelius",
+      "venueId": "barbican",
+      "genre": "classical",
+      "title": "Sibelius & Janáček",
+      "url": "https://www.barbican.org.uk",
+      "people": [
+        "Simon Rattle",
+        "Jean Sibelius",
+        "Leoš Janáček"
+      ],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "London Symphony Orchestra",
+      "company": "London Symphony Orchestra",
+      "space": "Barbican Hall",
+      "priceMin": 18,
+      "priceMax": 85,
+      "durationMins": 120,
+      "performances": [
+        {
+          "start": "2026-12-31T19:00:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-06T19:00:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2026-12-31",
+      "runEnd": "2027-01-06"
+    },
+    {
+      "id": "barbican--the-tempest",
+      "venueId": "barbican",
+      "genre": "theatre",
+      "title": "The Tempest",
+      "url": "https://www.barbican.org.uk",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Royal Shakespeare Company",
+      "company": "Royal Shakespeare Company",
+      "space": "Barbican Theatre",
+      "priceMin": 20,
+      "priceMax": 90,
+      "durationMins": 165,
+      "runStart": "2026-12-09",
+      "runEnd": "2027-01-30",
+      "performances": []
+    },
+    {
+      "id": "wigmore-hall--schubert-lieder",
+      "venueId": "wigmore-hall",
+      "genre": "classical",
+      "title": "Schubert: Winterreise",
+      "url": "https://www.wigmore-hall.org.uk",
+      "people": [
+        "Franz Schubert",
+        "Sample Tenor",
+        "Sample Pianist"
+      ],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Tenor and piano recital",
+      "priceMin": 18,
+      "priceMax": 46,
+      "durationMins": 80,
+      "performances": [
+        {
+          "start": "2026-12-29T19:30:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2026-12-29",
+      "runEnd": "2026-12-29"
+    },
+    {
+      "id": "wigmore-hall--lunchtime-quartet",
+      "venueId": "wigmore-hall",
+      "genre": "classical",
+      "title": "Lunchtime String Quartet",
+      "url": "https://www.wigmore-hall.org.uk",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Haydn and Shostakovich",
+      "priceMin": 16,
+      "priceMax": 16,
+      "durationMins": 60,
+      "performances": [
+        {
+          "start": "2026-12-30T13:00:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-04T13:00:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2026-12-30",
+      "runEnd": "2027-01-04"
+    },
+    {
+      "id": "royal-albert-hall--carmina-burana",
+      "venueId": "royal-albert-hall",
+      "genre": "classical",
+      "title": "Carmina Burana",
+      "url": "https://www.royalalberthall.com",
+      "people": [
+        "Carl Orff"
+      ],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Royal Philharmonic Orchestra",
+      "company": "Royal Philharmonic Orchestra",
+      "priceMin": 25,
+      "priceMax": 90,
+      "durationMins": 110,
+      "performances": [
+        {
+          "start": "2027-01-02T15:00:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-02T19:30:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2027-01-02",
+      "runEnd": "2027-01-02"
+    },
+    {
+      "id": "kings-place--bach-by-candlelight",
+      "venueId": "kings-place",
+      "genre": "classical",
+      "title": "Bach by Candlelight",
+      "url": "https://www.kingsplace.co.uk",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Cello suites",
+      "space": "Hall One",
+      "priceMin": 22,
+      "priceMax": 39,
+      "performances": [
+        {
+          "start": "2026-12-29T18:30:00+00:00",
+          "status": "soldout"
+        },
+        {
+          "start": "2027-01-01T18:30:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2026-12-29",
+      "runEnd": "2027-01-01"
+    },
+    {
+      "id": "lso-st-lukes--strings-after-dark",
+      "venueId": "lso-st-lukes",
+      "genre": "classical",
+      "title": "Strings After Dark",
+      "url": "https://www.lso.co.uk",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "LSO chamber ensemble",
+      "priceMin": 12,
+      "priceMax": 20,
+      "performances": [
+        {
+          "start": "2027-01-08T19:00:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2027-01-08",
+      "runEnd": "2027-01-08"
+    },
+    {
+      "id": "cadogan-hall--vivaldi-four-seasons",
+      "venueId": "cadogan-hall",
+      "genre": "classical",
+      "title": "The Four Seasons",
+      "url": "https://cadoganhall.com",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Vivaldi by the English Chamber Orchestra",
+      "priceMin": 22,
+      "priceMax": 55,
+      "performances": [
+        {
+          "start": "2027-01-01T19:30:00+00:00",
+          "status": "limited"
+        }
+      ],
+      "runStart": "2027-01-01",
+      "runEnd": "2027-01-01"
+    },
+    {
+      "id": "national-theatre--the-importance-of-being-earnest",
+      "venueId": "national-theatre",
+      "genre": "theatre",
+      "title": "The Importance of Being Earnest",
+      "url": "https://www.nationaltheatre.org.uk",
+      "people": [
+        "Oscar Wilde",
+        "Max Webster"
+      ],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Oscar Wilde",
+      "company": "National Theatre",
+      "space": "Lyttelton",
+      "priceMin": 20,
+      "priceMax": 99,
+      "durationMins": 165,
+      "performances": [
+        {
+          "start": "2026-12-29T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-30T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-31T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-01T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-02T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-03T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-29T14:15:00+00:00",
+          "status": "limited"
+        },
+        {
+          "start": "2027-01-02T14:15:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2026-12-29",
+      "runEnd": "2027-01-03"
+    },
+    {
+      "id": "national-theatre--the-cherry-orchard",
+      "venueId": "national-theatre",
+      "genre": "theatre",
+      "title": "The Cherry Orchard",
+      "url": "https://www.nationaltheatre.org.uk",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Chekhov, in a new version",
+      "space": "Olivier",
+      "priceMin": 25,
+      "priceMax": 89,
+      "bookingOpens": "2027-01-07T12:00:00+00:00",
+      "performances": [
+        {
+          "start": "2027-02-22T19:30:00+00:00",
+          "status": "unknown"
+        },
+        {
+          "start": "2027-02-23T19:30:00+00:00",
+          "status": "unknown"
+        },
+        {
+          "start": "2027-02-24T14:00:00+00:00",
+          "status": "unknown"
+        }
+      ],
+      "runStart": "2027-02-22",
+      "runEnd": "2027-02-24"
+    },
+    {
+      "id": "old-vic--a-christmas-carol",
+      "venueId": "old-vic",
+      "genre": "theatre",
+      "title": "A Christmas Carol",
+      "url": "https://www.oldvictheatre.com",
+      "people": [
+        "Jack Thorne",
+        "Matthew Warchus"
+      ],
+      "tags": [
+        "family"
+      ],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Dickens, adapted by Jack Thorne",
+      "priceMin": 14,
+      "priceMax": 85,
+      "durationMins": 130,
+      "performances": [
+        {
+          "start": "2026-12-19T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-20T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-22T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-23T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-24T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-25T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-26T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-27T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-29T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-30T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-31T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-01T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-02T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-03T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-29T13:30:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2026-12-19",
+      "runEnd": "2027-01-03"
+    },
+    {
+      "id": "almeida--the-glass-house",
+      "venueId": "almeida",
+      "genre": "theatre",
+      "title": "The Glass House",
+      "url": "https://almeida.co.uk",
+      "people": [],
+      "tags": [
+        "premiere",
+        "new-production"
+      ],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "A new play (sample title)",
+      "priceMin": 12,
+      "priceMax": 52,
+      "durationMins": 100,
+      "performances": [
+        {
+          "start": "2027-01-03T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-05T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-06T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-07T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-08T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-09T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-10T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-12T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-13T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-14T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-15T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-16T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-17T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-19T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-20T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-21T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-22T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-23T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-24T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-26T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-27T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-28T19:30:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2027-01-03",
+      "runEnd": "2027-01-28"
+    },
+    {
+      "id": "donmar--uncle-vanya",
+      "venueId": "donmar",
+      "genre": "theatre",
+      "title": "Uncle Vanya",
+      "url": "https://www.donmarwarehouse.com",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Chekhov",
+      "priceMin": 15,
+      "priceMax": 65,
+      "durationMins": 150,
+      "performances": [
+        {
+          "start": "2026-12-15T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-16T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-17T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-18T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-19T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-20T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-22T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-23T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-24T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-25T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-26T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-27T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-29T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-30T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-31T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-01T19:30:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2026-12-15",
+      "runEnd": "2027-01-01"
+    },
+    {
+      "id": "royal-court--small-hours",
+      "venueId": "royal-court",
+      "genre": "theatre",
+      "title": "Small Hours",
+      "url": "https://royalcourttheatre.com",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Jerwood Theatre Upstairs",
+      "priceMin": 15,
+      "priceMax": 30,
+      "runStart": "2026-12-26",
+      "runEnd": "2027-01-18",
+      "performances": []
+    },
+    {
+      "id": "bridge--into-the-wild-wood",
+      "venueId": "bridge",
+      "genre": "theatre",
+      "title": "Into the Wild Wood",
+      "url": "https://bridgetheatre.co.uk",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "A promenade staging (sample title)",
+      "priceMin": 15,
+      "priceMax": 95,
+      "runStart": "2026-11-29",
+      "runEnd": "2027-01-04",
+      "performances": []
+    },
+    {
+      "id": "young-vic--night-shift",
+      "venueId": "young-vic",
+      "genre": "theatre",
+      "title": "Night Shift",
+      "url": "https://www.youngvic.org",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Main House",
+      "priceMin": 12,
+      "priceMax": 45,
+      "runStart": "2026-12-27",
+      "runEnd": "2027-02-07",
+      "performances": []
+    },
+    {
+      "id": "globe--twelfth-night",
+      "venueId": "globe",
+      "genre": "theatre",
+      "title": "Twelfth Night",
+      "url": "https://www.shakespearesglobe.com",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Candlelit in the Sam Wanamaker Playhouse",
+      "space": "Sam Wanamaker Playhouse",
+      "priceMin": 5,
+      "priceMax": 70,
+      "durationMins": 160,
+      "performances": [
+        {
+          "start": "2026-12-29T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-30T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-31T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-02T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-03T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-04T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-06T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-07T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-08T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-10T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-11T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-12T19:30:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2026-12-29",
+      "runEnd": "2027-01-12"
+    },
+    {
+      "id": "wiltons--the-box-of-delights",
+      "venueId": "wiltons",
+      "genre": "theatre",
+      "title": "The Box of Delights",
+      "url": "https://www.wiltons.org.uk",
+      "people": [],
+      "tags": [
+        "family"
+      ],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "A winter adventure",
+      "priceMin": 12,
+      "priceMax": 32,
+      "durationMins": 125,
+      "performances": [
+        {
+          "start": "2026-12-29T14:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-29T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-30T14:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-31T19:30:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-01T19:30:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2026-12-29",
+      "runEnd": "2027-01-01"
+    },
+    {
+      "id": "cockpit--pocket-opera-don-giovanni",
+      "venueId": "cockpit",
+      "genre": "opera",
+      "title": "Don Giovanni in the Round",
+      "url": "https://www.thecockpit.org.uk",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Pocket opera",
+      "priceMin": 16,
+      "priceMax": 24,
+      "durationMins": 120,
+      "performances": [
+        {
+          "start": "2026-12-30T19:00:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2026-12-31T19:00:00+00:00",
+          "status": "available"
+        },
+        {
+          "start": "2027-01-03T15:00:00+00:00",
+          "status": "available"
+        }
+      ],
+      "runStart": "2026-12-30",
+      "runEnd": "2027-01-03"
+    },
+    {
+      "id": "national-theatre--untitled-spring-play",
+      "venueId": "national-theatre",
+      "genre": "theatre",
+      "title": "The Long Table",
+      "url": "https://www.nationaltheatre.org.uk",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "A new play, coming in spring (sample title)",
+      "space": "Dorfman",
+      "datesApproximate": true,
+      "runStart": "2027-03-14",
+      "runEnd": "2027-05-28",
+      "performances": []
+    },
+    {
+      "id": "sadlers-wells--summer-commission",
+      "venueId": "sadlers-wells",
+      "genre": "dance",
+      "title": "New Commission",
+      "url": "https://www.sadlerswells.com",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Summer season (sample title)",
+      "datesApproximate": true,
+      "runStart": "2027-06-07",
+      "runEnd": "2027-08-06",
+      "performances": []
+    },
+    {
+      "id": "coliseum--autumn-rigoletto",
+      "venueId": "coliseum",
+      "genre": "opera",
+      "title": "Rigoletto",
+      "url": "https://www.londoncoliseum.org",
+      "people": [],
+      "tags": [],
+      "description": "Sample listing used for development. Not a real programme.",
+      "subtitle": "Verdi, next season",
+      "company": "English National Opera",
+      "datesApproximate": true,
+      "runStart": "2027-09-25",
+      "runEnd": "2027-11-14",
+      "performances": []
+    }
+  ]
+}

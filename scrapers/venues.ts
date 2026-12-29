@@ -14,7 +14,7 @@ export interface Venue {
 }
 
 export const VENUES: Venue[] = [
-  { id: "roh", name: "Royal Opera House", short: "Royal Opera House", area: "Covent Garden", address: "Bow St, London WC2E 9DD", lat: 51.5129, lng: -0.1222, url: "https://www.roh.org.uk", genres: ["opera", "ballet"], tier: "major" },
+  { id: "roh", name: "Royal Opera House (Royal Ballet and Opera)", short: "Royal Opera House", area: "Covent Garden", address: "Bow St, London WC2E 9DD", lat: 51.5129, lng: -0.1222, url: "https://www.rbo.org.uk", genres: ["opera", "ballet"], tier: "major" },
   { id: "coliseum", name: "London Coliseum (ENO & English National Ballet)", short: "London Coliseum", area: "Covent Garden", address: "St Martin's Ln, London WC2N 4ES", lat: 51.5099, lng: -0.1265, url: "https://www.londoncoliseum.org", genres: ["opera", "ballet"], tier: "major" },
   { id: "sadlers-wells", name: "Sadler's Wells", short: "Sadler's Wells", area: "Islington", address: "Rosebery Ave, London EC1R 4TN", lat: 51.5292, lng: -0.1061, url: "https://www.sadlerswells.com", genres: ["dance", "ballet"], tier: "major" },
   { id: "the-place", name: "The Place", short: "The Place", area: "Euston", address: "17 Duke's Rd, London WC1H 9PY", lat: 51.5272, lng: -0.1296, url: "https://www.theplace.org.uk", genres: ["dance"], tier: "independent" },
