@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Curtain Up London</title>
+<meta name="claude:search" content="A calm, visual what's-on guide to tonight's theatre, opera, ballet, classical music and dance at major London venues. Filter by day and genre, then follow links to book on the venue's own site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="sticky top-0 z-30 h-14 border-b border-line bg-paper/95 backdrop-blur">
+  <div class="mx-auto flex h-full max-w-[1200px] items-center justify-between px-4 sm:px-6">
+    <a href="#" class="flex min-h-11 items-center font-display text-[21px] font-semibold tracking-tight">Curtain Up<span class="ml-1.5 font-normal italic text-muted">London</span></a>
+    <nav class="flex items-center gap-1" aria-label="Main">
+      <a href="#venues" id="nav-venues" class="flex h-11 items-center gap-1.5 rounded-full px-3 text-[15px] font-medium hover:bg-soft aria-[current=page]:bg-soft max-sm:hidden">Venues</a>
+      <a href="#saved" id="nav-saved" class="flex h-11 items-center gap-1.5 rounded-full px-3 text-[15px] font-medium hover:bg-soft aria-[current=page]:bg-soft">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9-9.3C2 7.4 4.2 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.8 1.1-1.7 2.7-2.8 4.7-2.8 3.1 0 5.3 2.9 4.3 6.2-1.5 4.7-9 9.3-9 9.3z"/></svg>
+        Saved
+        <span id="saved-count" class="min-w-5 rounded-full bg-ink px-1.5 text-center text-xs font-semibold leading-5 text-paper" hidden></span>
+      </a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="min-h-[70vh]"></main>
+<footer class="mt-12 border-t border-line">
+  <div class="mx-auto max-w-[1200px] px-4 py-8 text-sm text-muted sm:px-6">
+    <p id="sample" class="mb-2 font-semibold text-ink" hidden>You are viewing sample data, not real listings.</p>
+    <p>Listings are collected from venue websites<span id="updated"></span>. Always check the venue before you travel.</p>
+    <a href="#venues" class="mt-1 inline-flex min-h-11 items-center font-medium text-ink underline underline-offset-4">All venues</a>
+  </div>
+</footer>
+<dialog id="sheet" class="sheet" aria-label="Filters"></dialog>
+<dialog id="popup" class="popup"></dialog>
+<script src="app.js"></script>
+</body>
+</html>
