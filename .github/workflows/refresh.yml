@@ -69,7 +69,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          title="Venue scraper needs attention"
+          title="Listings need attention"
           existing=$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')
           if [ -n "$existing" ]; then gh issue comment "$existing" --body-file data/health.md
           else gh issue create --title "$title" --body-file data/health.md; fi

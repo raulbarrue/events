@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T21:18:41.000Z",
+  "generatedAt": "2026-12-29T21:26:38.977Z",
   "report": {
-    "southbank": {
+    "bridge": {
       "ok": true,
-      "events": 48,
-      "withPerformances": 48,
+      "events": 1,
+      "withPerformances": 0,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 2191
+      "ms": 97
     },
     "manual": {
       "ok": true,
@@ -15,9 +15,58 @@
       "invalid": 0,
       "invalidSamples": []
     },
+    "saved:donmar": {
+      "ok": true,
+      "events": 2,
+      "invalid": 0,
+      "files": 1,
+      "newestFile": "2026-12-29"
+    },
+    "saved:kings-place": {
+      "ok": true,
+      "events": 6,
+      "invalid": 0,
+      "files": 1,
+      "newestFile": "2026-12-29"
+    },
     "saved:national-theatre": {
       "ok": true,
       "events": 8,
+      "invalid": 0,
+      "files": 1,
+      "newestFile": "2026-12-29"
+    },
+    "saved:royal-albert-hall": {
+      "ok": true,
+      "events": 0,
+      "invalid": 0,
+      "files": 1,
+      "newestFile": "2026-12-29"
+    },
+    "saved:royal-court": {
+      "ok": true,
+      "events": 8,
+      "invalid": 0,
+      "files": 1,
+      "newestFile": "2026-12-29"
+    },
+    "saved:the-place": {
+      "ok": true,
+      "events": 13,
+      "invalid": 0,
+      "files": 1,
+      "newestFile": "2026-12-29"
+    },
+    "saved:wigmore-hall": {
+      "ok": true,
+      "events": 375,
+      "invalid": 0,
+      "files": 1,
+      "newestFile": "2026-12-29"
+    },
+    "saved:young-vic": {
+      "ok": true,
+      "events": 7,
       "invalid": 0,
       "files": 1,
       "newestFile": "2026-12-29"
