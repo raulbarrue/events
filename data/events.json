@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T14:51:06.902Z",
+ "generatedAt": "2026-12-29T15:34:22.865Z",
  "events": [
   {
    "id": "old-vic--a-christmas-carol-2026",
@@ -32,6 +32,130 @@
    ]
   },
   {
+   "id": "bridge--pride",
+   "venueId": "bridge",
+   "title": "Pride The Musical",
+   "genre": "theatre",
+   "people": [
+    "Samuel Barnett",
+    "Joe Boyle",
+    "Billy Cullum",
+    "Matthew Durkan",
+    "Gillian Elisa",
+    "Daniel Forrester",
+    "Dan Hand",
+    "Robin Hayward"
+   ],
+   "description": "Pride - A new musical based on an incredible true story",
+   "image": "https://images.ctfassets.net/le9bkneeoxws/1BQ2pRn0Ji8mXLVZIHW2np/4a7ee4bfd28bd211849ef42a21b066bf/PRIDE26_Q4_040_Post_Opening_Ticket_Agent_Buttons_LTD_AND_STAGE_DOOR_1200x600.jpg",
+   "url": "https://www.bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
+   "performances": [],
+   "runStart": "2026-12-29",
+   "runEnd": "2027-05-08",
+   "tags": []
+  },
+  {
+   "id": "roh--the-nutcracker-peter-wright",
+   "venueId": "roh",
+   "title": "The Nutcracker",
+   "subtitle": "Peter Wright",
+   "genre": "ballet",
+   "space": "Main Stage",
+   "company": "The Royal Ballet",
+   "people": [
+    "Peter Wright",
+    "Pyotr Il’yich Tchaikovsky"
+   ],
+   "description": "Peter Wright’s classic production of this festive family favourite sparkles to the swell of Tchaikovsky’s orchestral score, alongside the glow and grandeur of Julia Trevelyan Oman’s period designs. This Season marks Peter Wright’s centenary.",
+   "image": "https://images.prismic.io/royal-opera-house/acv5qZGXnQHGZI_t_HERO_NUTS_V2_2627_DSC3599_V2.jpg?auto=format,compress&rect=0,1134,5430,4073&w=960&h=720",
+   "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright",
+   "performances": [
+    {
+     "start": "2026-12-29T13:30:00+00:00"
+    },
+    {
+     "start": "2026-12-29T19:00:00+00:00"
+    },
+    {
+     "start": "2026-12-30T19:30:00+00:00"
+    },
+    {
+     "start": "2026-12-31T14:30:00+00:00"
+    },
+    {
+     "start": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "start": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "start": "2027-01-05T19:30:00+00:00"
+    },
+    {
+     "start": "2027-01-07T19:30:00+00:00"
+    },
+    {
+     "start": "2027-01-08T19:30:00+00:00"
+    },
+    {
+     "start": "2027-01-12T19:30:00+00:00"
+    },
+    {
+     "start": "2027-01-13T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2026-12-29",
+   "runEnd": "2027-01-13",
+   "priceMin": 36,
+   "priceMax": 238,
+   "durationMins": 130,
+   "tags": [
+    "audio-described",
+    "captioned",
+    "family"
+   ]
+  },
+  {
+   "id": "wiltons--the-little-match-girl",
+   "venueId": "wiltons",
+   "title": "The Little Match Girl",
+   "genre": "dance",
+   "people": [
+    "Arthur Pita"
+   ],
+   "description": "Enter the enchanting world of The Little Match Girl this Christmas in the uniquely stunning setting of Wilton’s Music Hall. On a snow-covere Christmas Eve in an imaginary Italian town, a young girl journeys through the streets with just one final match to keep her warm. Along the way she encounters moments of humanity and hardship in a moving winter tale of hope, compassion and imagination.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/05/TLMG-Social-1920x1080-1.jpg",
+   "url": "https://wiltons.org.uk/whats-on/the-little-match-girl/",
+   "performances": [
+    {
+     "start": "2026-12-29T19:00:00+00:00"
+    },
+    {
+     "start": "2026-12-30T14:00:00+00:00"
+    },
+    {
+     "start": "2026-12-30T19:00:00+00:00"
+    },
+    {
+     "start": "2026-12-31T13:30:00+00:00"
+    },
+    {
+     "start": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "start": "2027-01-02T19:00:00+00:00"
+    }
+   ],
+   "runStart": "2026-12-29",
+   "runEnd": "2027-01-02",
+   "priceMin": 16,
+   "priceMax": 35,
+   "durationMins": 80,
+   "tags": [
+    "family"
+   ]
+  },
+  {
    "id": "coliseum--nutcracker-2026",
    "venueId": "coliseum",
    "title": "Nutcracker",
@@ -47,9 +171,6 @@
    "image": "https://londoncoliseum.org/wp-content/uploads/2025/05/NUTCRACKER_FINAL_SCENE_RGB_2100x1000.jpg",
    "url": "https://londoncoliseum.org/events/nutcracker-2026/",
    "performances": [
-    {
-     "start": "2026-12-29T14:30:00+00:00"
-    },
     {
      "start": "2026-12-29T19:30:00+00:00"
     },
@@ -109,244 +230,6 @@
    ]
   },
   {
-   "id": "globe--pinocchio",
-   "venueId": "globe",
-   "title": "Pinocchio",
-   "subtitle": "Charlie Josephine",
-   "genre": "theatre",
-   "space": "Globe Theatre",
-   "people": [
-    "Charlie Josephine",
-    "Sean Holmes"
-   ],
-   "description": "Our five-star 'truly enchanting' (WhatsOnStage) new musical for the whole family returns to London's iconic Globe Theatre for winter 2026.",
-   "image": "https://images.shakespearesglobe.com/uploads/2026/07/Website_1600x1000_2_Pinocchio_26.jpg?resize=960%2C600",
-   "url": "https://www.shakespearesglobe.com/whats-on/pinocchio/",
-   "performances": [
-    {
-     "start": "2026-12-29T14:30:00+00:00"
-    },
-    {
-     "start": "2026-12-30T14:30:00+00:00"
-    },
-    {
-     "start": "2026-12-30T18:30:00+00:00",
-     "note": "Captioned performance"
-    },
-    {
-     "start": "2026-12-31T14:30:00+00:00"
-    },
-    {
-     "start": "2027-01-01T17:30:00+00:00"
-    },
-    {
-     "start": "2027-01-02T14:30:00+00:00",
-     "note": "Audio described performance"
-    },
-    {
-     "start": "2027-01-02T18:30:00+00:00"
-    },
-    {
-     "start": "2027-01-03T13:30:00+00:00"
-    }
-   ],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-01-03",
-   "priceMin": 5,
-   "priceMax": 90,
-   "durationMins": 130,
-   "tags": [
-    "family"
-   ]
-  },
-  {
-   "id": "globe--the-animals-come-to-the-table",
-   "venueId": "globe",
-   "title": "The Animals Come to the Table",
-   "subtitle": "Timberlake Wertenbaker",
-   "genre": "theatre",
-   "space": "Sam Wanamaker Playhouse",
-   "people": [
-    "Timberlake Wertenbaker",
-    "Asaf Zohar",
-    "Anthony Lau"
-   ],
-   "description": "The world premiere of a daring new play from one of the UK's leading playwrights, Timberlake Wertenbaker, written for the candlelit Sam Wanamaker Playhouse.",
-   "image": "https://images.shakespearesglobe.com/uploads/2026/06/Website_1600x1000_1_TheAnimals.jpg?resize=960%2C600",
-   "url": "https://www.shakespearesglobe.com/whats-on/the-animals-come-to-the-table/",
-   "performances": [
-    {
-     "start": "2026-12-29T14:00:00+00:00"
-    },
-    {
-     "start": "2026-12-29T19:30:00+00:00"
-    },
-    {
-     "start": "2027-01-01T19:30:00+00:00"
-    },
-    {
-     "start": "2027-01-02T14:00:00+00:00"
-    },
-    {
-     "start": "2027-01-02T19:30:00+00:00"
-    },
-    {
-     "start": "2027-01-04T19:30:00+00:00",
-     "note": "Captioned performance"
-    },
-    {
-     "start": "2027-01-05T14:00:00+00:00"
-    },
-    {
-     "start": "2027-01-05T19:30:00+00:00"
-    },
-    {
-     "start": "2027-01-07T19:30:00+00:00"
-    },
-    {
-     "start": "2027-01-08T14:00:00+00:00"
-    },
-    {
-     "start": "2027-01-08T19:30:00+00:00",
-     "note": "Relaxed performance"
-    },
-    {
-     "start": "2027-01-17T13:00:00+00:00",
-     "note": "Relaxed performance"
-    },
-    {
-     "start": "2027-01-17T18:30:00+00:00",
-     "note": "Audio described performance"
-    },
-    {
-     "start": "2027-01-21T19:30:00+00:00"
-    },
-    {
-     "start": "2027-01-22T14:00:00+00:00",
-     "note": "British Sign Language performance"
-    },
-    {
-     "start": "2027-01-23T19:30:00+00:00",
-     "note": "Captioned performance, British Sign Language performance"
-    },
-    {
-     "start": "2027-01-24T13:00:00+00:00"
-    },
-    {
-     "start": "2027-01-24T18:30:00+00:00"
-    }
-   ],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-01-24",
-   "priceMin": 5,
-   "priceMax": 90,
-   "durationMins": 85,
-   "tags": [
-    "premiere"
-   ]
-  },
-  {
-   "id": "wiltons--the-little-match-girl",
-   "venueId": "wiltons",
-   "title": "The Little Match Girl",
-   "genre": "dance",
-   "people": [
-    "Arthur Pita"
-   ],
-   "description": "Enter the enchanting world of The Little Match Girl this Christmas in the uniquely stunning setting of Wilton’s Music Hall. On a snow-covere Christmas Eve in an imaginary Italian town, a young girl journeys through the streets with just one final match to keep her warm. Along the way she encounters moments of humanity and hardship in a moving winter tale of hope, compassion and imagination.",
-   "image": "https://wiltons.org.uk/wp-content/uploads/2026/05/TLMG-Social-1920x1080-1.jpg",
-   "url": "https://wiltons.org.uk/whats-on/the-little-match-girl/",
-   "performances": [
-    {
-     "start": "2026-12-29T19:00:00+00:00"
-    },
-    {
-     "start": "2026-12-30T14:00:00+00:00"
-    },
-    {
-     "start": "2026-12-30T19:00:00+00:00"
-    },
-    {
-     "start": "2026-12-31T13:30:00+00:00"
-    },
-    {
-     "start": "2027-01-02T14:00:00+00:00"
-    },
-    {
-     "start": "2027-01-02T19:00:00+00:00"
-    }
-   ],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-01-02",
-   "priceMin": 16,
-   "priceMax": 35,
-   "durationMins": 80,
-   "tags": [
-    "family"
-   ]
-  },
-  {
-   "id": "roh--the-nutcracker-peter-wright",
-   "venueId": "roh",
-   "title": "The Nutcracker",
-   "subtitle": "Peter Wright",
-   "genre": "ballet",
-   "space": "Main Stage",
-   "company": "The Royal Ballet",
-   "people": [
-    "Peter Wright",
-    "Pyotr Il’yich Tchaikovsky"
-   ],
-   "description": "Peter Wright’s classic production of this festive family favourite sparkles to the swell of Tchaikovsky’s orchestral score, alongside the glow and grandeur of Julia Trevelyan Oman’s period designs. This Season marks Peter Wright’s centenary.",
-   "image": "https://images.prismic.io/royal-opera-house/acv5qZGXnQHGZI_t_HERO_NUTS_V2_2627_DSC3599_V2.jpg?auto=format,compress&rect=0,1134,5430,4073&w=960&h=720",
-   "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright",
-   "performances": [
-    {
-     "start": "2026-12-29T13:30:00+00:00"
-    },
-    {
-     "start": "2026-12-29T19:00:00+00:00"
-    },
-    {
-     "start": "2026-12-30T19:30:00+00:00"
-    },
-    {
-     "start": "2026-12-31T14:30:00+00:00"
-    },
-    {
-     "start": "2027-01-02T13:30:00+00:00"
-    },
-    {
-     "start": "2027-01-02T19:00:00+00:00"
-    },
-    {
-     "start": "2027-01-05T19:30:00+00:00"
-    },
-    {
-     "start": "2027-01-07T19:30:00+00:00"
-    },
-    {
-     "start": "2027-01-08T19:30:00+00:00"
-    },
-    {
-     "start": "2027-01-12T19:30:00+00:00"
-    },
-    {
-     "start": "2027-01-13T19:30:00+00:00"
-    }
-   ],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-01-13",
-   "priceMin": 14,
-   "priceMax": 214,
-   "durationMins": 130,
-   "tags": [
-    "audio-described",
-    "captioned",
-    "family"
-   ]
-  },
-  {
    "id": "sadlers-wells--ebony-scrooge-zoonation-2026",
    "venueId": "sadlers-wells",
    "title": "Ebony Scrooge",
@@ -389,53 +272,6 @@
    ]
   },
   {
-   "id": "sadlers-wells--the-snowman-2026",
-   "venueId": "sadlers-wells",
-   "title": "The Snowman",
-   "subtitle": "Let your imagination take flight",
-   "genre": "dance",
-   "space": "Peacock Theatre",
-   "people": [],
-   "description": "Join us for the world premiere of a brand-new production of The Snowman™ as it lands in London for Christmas 2026. For 32 years, The Snowman has enchanted theatre audiences, now, discover the next chapter of this much-loved story. Based on Raymond Briggs’ cherished book, The Rep’s sparkling new production features Howard Blake’s iconic score including the classic ‘Walking in the Air’, beautifully crafted puppets and of course, a gravity-defying friendship.",
-   "image": "https://images.sadlerswells.com/uploads/2026/11/Snowman-201026-JP00893-scaled.jpg?resize=960%2C960",
-   "url": "https://www.sadlerswells.com/whats-on/the-snowman-2026/",
-   "performances": [
-    {
-     "start": "2026-12-29T14:30:00+00:00"
-    },
-    {
-     "start": "2026-12-30T11:00:00+00:00"
-    },
-    {
-     "start": "2026-12-30T14:30:00+00:00"
-    },
-    {
-     "start": "2026-12-31T11:00:00+00:00"
-    },
-    {
-     "start": "2026-12-31T14:30:00+00:00"
-    },
-    {
-     "start": "2027-01-02T11:00:00+00:00"
-    },
-    {
-     "start": "2027-01-02T14:30:00+00:00"
-    },
-    {
-     "start": "2027-01-03T11:00:00+00:00"
-    },
-    {
-     "start": "2027-01-03T14:30:00+00:00"
-    }
-   ],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-01-03",
-   "priceMin": 30,
-   "tags": [
-    "premiere"
-   ]
-  },
-  {
    "id": "sadlers-wells--matthew-bournes-new-adventures-cinderella",
    "venueId": "sadlers-wells",
    "title": "Cinderella",
@@ -448,9 +284,6 @@
    "image": "https://images.sadlerswells.com/uploads/2026/06/8429_54_CIND_Sadlers_WebImage_2700x1080px_v1_opt1-scaled.jpg?resize=960%2C960",
    "url": "https://www.sadlerswells.com/whats-on/matthew-bournes-new-adventures-cinderella/",
    "performances": [
-    {
-     "start": "2026-12-29T14:30:00+00:00"
-    },
     {
      "start": "2026-12-29T19:30:00+00:00"
     },
@@ -681,27 +514,271 @@
    "tags": []
   },
   {
-   "id": "bridge--pride",
-   "venueId": "bridge",
-   "title": "Pride The Musical",
+   "id": "globe--the-animals-come-to-the-table",
+   "venueId": "globe",
+   "title": "The Animals Come to the Table",
+   "subtitle": "Timberlake Wertenbaker",
    "genre": "theatre",
+   "space": "Sam Wanamaker Playhouse",
    "people": [
-    "Samuel Barnett",
-    "Joe Boyle",
-    "Billy Cullum",
-    "Matthew Durkan",
-    "Gillian Elisa",
-    "Daniel Forrester",
-    "Dan Hand",
-    "Robin Hayward"
+    "Timberlake Wertenbaker",
+    "Asaf Zohar",
+    "Anthony Lau"
    ],
-   "description": "Pride - A new musical based on an incredible true story",
-   "image": "https://images.ctfassets.net/le9bkneeoxws/1BQ2pRn0Ji8mXLVZIHW2np/4a7ee4bfd28bd211849ef42a21b066bf/PRIDE26_Q4_040_Post_Opening_Ticket_Agent_Buttons_LTD_AND_STAGE_DOOR_1200x600.jpg",
-   "url": "https://www.bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
-   "performances": [],
+   "description": "The world premiere of a daring new play from one of the UK's leading playwrights, Timberlake Wertenbaker, written for the candlelit Sam Wanamaker Playhouse.",
+   "image": "https://images.shakespearesglobe.com/uploads/2026/06/Website_1600x1000_1_TheAnimals.jpg?resize=960%2C600",
+   "url": "https://www.shakespearesglobe.com/whats-on/the-animals-come-to-the-table/",
+   "performances": [
+    {
+     "start": "2026-12-29T19:30:00+00:00"
+    },
+    {
+     "start": "2027-01-01T19:30:00+00:00"
+    },
+    {
+     "start": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "start": "2027-01-02T19:30:00+00:00"
+    },
+    {
+     "start": "2027-01-04T19:30:00+00:00",
+     "note": "Captioned performance"
+    },
+    {
+     "start": "2027-01-05T14:00:00+00:00"
+    },
+    {
+     "start": "2027-01-05T19:30:00+00:00"
+    },
+    {
+     "start": "2027-01-07T19:30:00+00:00"
+    },
+    {
+     "start": "2027-01-08T14:00:00+00:00"
+    },
+    {
+     "start": "2027-01-08T19:30:00+00:00",
+     "note": "Relaxed performance"
+    },
+    {
+     "start": "2027-01-17T13:00:00+00:00",
+     "note": "Relaxed performance"
+    },
+    {
+     "start": "2027-01-17T18:30:00+00:00",
+     "note": "Audio described performance"
+    },
+    {
+     "start": "2027-01-21T19:30:00+00:00"
+    },
+    {
+     "start": "2027-01-22T14:00:00+00:00",
+     "note": "British Sign Language performance"
+    },
+    {
+     "start": "2027-01-23T19:30:00+00:00",
+     "note": "Captioned performance, British Sign Language performance"
+    },
+    {
+     "start": "2027-01-24T13:00:00+00:00"
+    },
+    {
+     "start": "2027-01-24T18:30:00+00:00"
+    }
+   ],
    "runStart": "2026-12-29",
-   "runEnd": "2027-05-08",
+   "runEnd": "2027-01-24",
+   "priceMin": 5,
+   "priceMax": 90,
+   "durationMins": 85,
+   "tags": [
+    "premiere"
+   ]
+  },
+  {
+   "id": "roh--the-magic-flute-david-mcvicar",
+   "venueId": "roh",
+   "title": "The Magic Flute",
+   "subtitle": "Wolfgang Amadeus Mozart",
+   "genre": "opera",
+   "space": "Main Stage",
+   "company": "The Royal Opera",
+   "people": [
+    "Wolfgang Amadeus Mozart",
+    "Emanuel Schikaneder",
+    "David McVicar"
+   ],
+   "description": "An enchanting musical quest for love and freedom. Dalia Stasevska and Julia Jones conduct two exciting casts in David McVicar’s five-star production of Mozart’s beloved family-favourite opera.",
+   "image": "https://images.prismic.io/royal-opera-house/aanBrVxvIZEnjYTI_HERO_FLUTE_2627_300TuuliTakalaasQueenoftheNightinTheMagicFlute-C-ROH2019.PhotographedbyTristramKenton.jpg?auto=format,compress&rect=320,0,4104,3078&w=960&h=720",
+   "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar",
+   "performances": [
+    {
+     "start": "2026-12-30T12:00:00+00:00"
+    },
+    {
+     "start": "2027-01-01T19:00:00+00:00"
+    },
+    {
+     "start": "2027-01-06T19:15:00+00:00"
+    },
+    {
+     "start": "2027-01-08T12:00:00+00:00"
+    },
+    {
+     "start": "2027-01-14T19:15:00+00:00"
+    },
+    {
+     "start": "2027-01-16T19:00:00+00:00"
+    },
+    {
+     "start": "2027-01-23T19:15:00+00:00"
+    },
+    {
+     "start": "2027-02-06T19:15:00+00:00"
+    },
+    {
+     "start": "2027-02-09T19:15:00+00:00"
+    },
+    {
+     "start": "2027-02-11T19:15:00+00:00"
+    },
+    {
+     "start": "2027-02-14T15:00:00+00:00"
+    },
+    {
+     "start": "2027-02-17T19:15:00+00:00"
+    }
+   ],
+   "runStart": "2026-12-30",
+   "runEnd": "2027-02-17",
+   "priceMin": 42,
+   "priceMax": 306,
+   "durationMins": 185,
+   "tags": [
+    "audio-described",
+    "family"
+   ]
+  },
+  {
+   "id": "sadlers-wells--the-snowman-2026",
+   "venueId": "sadlers-wells",
+   "title": "The Snowman",
+   "subtitle": "Let your imagination take flight",
+   "genre": "dance",
+   "space": "Peacock Theatre",
+   "people": [],
+   "description": "Join us for the world premiere of a brand-new production of The Snowman™ as it lands in London for Christmas 2026. For 32 years, The Snowman has enchanted theatre audiences, now, discover the next chapter of this much-loved story. Based on Raymond Briggs’ cherished book, The Rep’s sparkling new production features Howard Blake’s iconic score including the classic ‘Walking in the Air’, beautifully crafted puppets and of course, a gravity-defying friendship.",
+   "image": "https://images.sadlerswells.com/uploads/2026/11/Snowman-201026-JP00893-scaled.jpg?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/the-snowman-2026/",
+   "performances": [
+    {
+     "start": "2026-12-30T11:00:00+00:00"
+    },
+    {
+     "start": "2026-12-30T14:30:00+00:00"
+    },
+    {
+     "start": "2026-12-31T11:00:00+00:00"
+    },
+    {
+     "start": "2026-12-31T14:30:00+00:00"
+    },
+    {
+     "start": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "start": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "start": "2027-01-03T11:00:00+00:00"
+    },
+    {
+     "start": "2027-01-03T14:30:00+00:00"
+    }
+   ],
+   "runStart": "2026-12-30",
+   "runEnd": "2027-01-03",
+   "priceMin": 30,
+   "tags": [
+    "premiere"
+   ]
+  },
+  {
+   "id": "barbican--rachmaninovs-2nd-piano-concerto",
+   "venueId": "barbican",
+   "title": "Rachmaninov’s 2nd Piano Concerto",
+   "subtitle": "Georges Bizet, Sergei Rachmaninov, Edward Elgar",
+   "genre": "classical",
+   "space": "Hall",
+   "company": "Philharmonia Orchestra",
+   "people": [
+    "Georges Bizet",
+    "Sergei Rachmaninov",
+    "Edward Elgar",
+    "Toby Purser",
+    "Sam Armstrong"
+   ],
+   "description": "Enjoy an evening of classical music's most beloved compositions including Elgar’s Enigma Variations and Rachmaninov’s sublime Piano Concerto No.2 Spend an evening with loved ones, enjoying the festive cheer with a beautiful programme celebrating the connections we hold dear. Commence the evening with Elgar's Enigma Variations, 14 musical portraits of the composer’s friends and family, the first of which was dedicated to the composer’s wife Alice. The best known of the variations, No.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/470A2888%20.jpg.avif?itok=HUtRE2Ci",
+   "url": "https://www.barbican.org.uk/whats-on/2026/event/rachmaninovs-2nd-piano-concerto",
+   "performances": [
+    {
+     "start": "2026-12-30T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2026-12-30",
+   "runEnd": "2026-12-30",
+   "priceMin": 26,
    "tags": []
+  },
+  {
+   "id": "globe--pinocchio",
+   "venueId": "globe",
+   "title": "Pinocchio",
+   "subtitle": "Charlie Josephine",
+   "genre": "theatre",
+   "space": "Globe Theatre",
+   "people": [
+    "Charlie Josephine",
+    "Sean Holmes"
+   ],
+   "description": "Our five-star 'truly enchanting' (WhatsOnStage) new musical for the whole family returns to London's iconic Globe Theatre for winter 2026.",
+   "image": "https://images.shakespearesglobe.com/uploads/2026/07/Website_1600x1000_2_Pinocchio_26.jpg?resize=960%2C600",
+   "url": "https://www.shakespearesglobe.com/whats-on/pinocchio/",
+   "performances": [
+    {
+     "start": "2026-12-30T14:30:00+00:00"
+    },
+    {
+     "start": "2026-12-30T18:30:00+00:00",
+     "note": "Captioned performance"
+    },
+    {
+     "start": "2026-12-31T14:30:00+00:00"
+    },
+    {
+     "start": "2027-01-01T17:30:00+00:00"
+    },
+    {
+     "start": "2027-01-02T14:30:00+00:00",
+     "note": "Audio described performance"
+    },
+    {
+     "start": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "start": "2027-01-03T13:30:00+00:00"
+    }
+   ],
+   "runStart": "2026-12-30",
+   "runEnd": "2027-01-03",
+   "priceMin": 5,
+   "priceMax": 90,
+   "durationMins": 130,
+   "tags": [
+    "family"
+   ]
   },
   {
    "id": "globe--julius-caesar",
@@ -718,8 +795,7 @@
    "url": "https://www.shakespearesglobe.com/whats-on/julius-caesar/",
    "performances": [
     {
-     "start": "2026-12-30T14:00:00+00:00",
-     "note": "Time as usual"
+     "start": "2026-12-30T14:00:00+00:00"
     },
     {
      "start": "2026-12-30T19:30:00+00:00",
@@ -819,98 +895,6 @@
    "priceMin": 50,
    "priceMax": 90,
    "durationMins": 90,
-   "tags": []
-  },
-  {
-   "id": "roh--the-magic-flute-david-mcvicar",
-   "venueId": "roh",
-   "title": "The Magic Flute",
-   "subtitle": "Wolfgang Amadeus Mozart",
-   "genre": "opera",
-   "space": "Main Stage",
-   "company": "The Royal Opera",
-   "people": [
-    "Wolfgang Amadeus Mozart",
-    "Emanuel Schikaneder",
-    "David McVicar"
-   ],
-   "description": "An enchanting musical quest for love and freedom. Dalia Stasevska and Julia Jones conduct two exciting casts in David McVicar’s five-star production of Mozart’s beloved family-favourite opera.",
-   "image": "https://images.prismic.io/royal-opera-house/aanBrVxvIZEnjYTI_HERO_FLUTE_2627_300TuuliTakalaasQueenoftheNightinTheMagicFlute-C-ROH2019.PhotographedbyTristramKenton.jpg?auto=format,compress&rect=320,0,4104,3078&w=960&h=720",
-   "url": "https://www.rbo.org.uk/production/the-magic-flute-david-mcvicar",
-   "performances": [
-    {
-     "start": "2026-12-30T12:00:00+00:00"
-    },
-    {
-     "start": "2027-01-01T19:00:00+00:00"
-    },
-    {
-     "start": "2027-01-06T19:15:00+00:00"
-    },
-    {
-     "start": "2027-01-08T12:00:00+00:00"
-    },
-    {
-     "start": "2027-01-14T19:15:00+00:00"
-    },
-    {
-     "start": "2027-01-16T19:00:00+00:00"
-    },
-    {
-     "start": "2027-01-23T19:15:00+00:00"
-    },
-    {
-     "start": "2027-02-06T19:15:00+00:00"
-    },
-    {
-     "start": "2027-02-09T19:15:00+00:00"
-    },
-    {
-     "start": "2027-02-11T19:15:00+00:00"
-    },
-    {
-     "start": "2027-02-14T15:00:00+00:00"
-    },
-    {
-     "start": "2027-02-17T19:15:00+00:00"
-    }
-   ],
-   "runStart": "2026-12-30",
-   "runEnd": "2027-02-17",
-   "priceMin": 20,
-   "priceMax": 306,
-   "durationMins": 185,
-   "tags": [
-    "audio-described",
-    "family"
-   ]
-  },
-  {
-   "id": "barbican--rachmaninovs-2nd-piano-concerto",
-   "venueId": "barbican",
-   "title": "Rachmaninov’s 2nd Piano Concerto",
-   "subtitle": "Georges Bizet, Sergei Rachmaninov, Edward Elgar",
-   "genre": "classical",
-   "space": "Hall",
-   "company": "Philharmonia Orchestra",
-   "people": [
-    "Georges Bizet",
-    "Sergei Rachmaninov",
-    "Edward Elgar",
-    "Toby Purser",
-    "Sam Armstrong"
-   ],
-   "description": "Enjoy an evening of classical music's most beloved compositions including Elgar’s Enigma Variations and Rachmaninov’s sublime Piano Concerto No.2 Spend an evening with loved ones, enjoying the festive cheer with a beautiful programme celebrating the connections we hold dear. Commence the evening with Elgar's Enigma Variations, 14 musical portraits of the composer’s friends and family, the first of which was dedicated to the composer’s wife Alice. The best known of the variations, No.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/470A2888%20.jpg.avif?itok=HUtRE2Ci",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/rachmaninovs-2nd-piano-concerto",
-   "performances": [
-    {
-     "start": "2026-12-30T19:30:00+00:00"
-    }
-   ],
-   "runStart": "2026-12-30",
-   "runEnd": "2026-12-30",
-   "priceMin": 26,
    "tags": []
   },
   {
@@ -1155,29 +1139,6 @@
    "tags": []
   },
   {
-   "id": "wiltons--will-adamsdale-ai-ai-oh",
-   "venueId": "wiltons",
-   "title": "Will Adamsdale: AI AI Oh…",
-   "genre": "theatre",
-   "people": [
-    "Tom Parry"
-   ],
-   "description": "Once upon a time, a washed up writer-comedian-technophobe went off-grid in a confused relocation/mid life crisis. But the grass ain’t always greener. His only hope? His greatest fear. Perrier and Fringe First winner Will Adamsdale makes his Wilton’s debut with this hilarious true(ish) robo-bromance about finally embracing his old enemy technology. A story of bots, block and hitting escape. Directed by Tom Parry.",
-   "image": "https://wiltons.org.uk/wp-content/uploads/2026/10/AI-AI-Oh-Lead-Image-photo-credit-Karen-Allain-2.png",
-   "url": "https://wiltons.org.uk/whats-on/will-adamsdale-ai-ai-oh/",
-   "performances": [
-    {
-     "start": "2027-01-13T19:00:00+00:00"
-    }
-   ],
-   "runStart": "2027-01-13",
-   "runEnd": "2027-01-13",
-   "priceMin": 10.5,
-   "priceMax": 25,
-   "durationMins": 60,
-   "tags": []
-  },
-  {
    "id": "roh--dark-nights",
    "venueId": "roh",
    "title": "Dark Nights",
@@ -1203,6 +1164,29 @@
    "priceMin": 15,
    "priceMax": 25,
    "durationMins": 90,
+   "tags": []
+  },
+  {
+   "id": "wiltons--will-adamsdale-ai-ai-oh",
+   "venueId": "wiltons",
+   "title": "Will Adamsdale: AI AI Oh…",
+   "genre": "theatre",
+   "people": [
+    "Tom Parry"
+   ],
+   "description": "Once upon a time, a washed up writer-comedian-technophobe went off-grid in a confused relocation/mid life crisis. But the grass ain’t always greener. His only hope? His greatest fear. Perrier and Fringe First winner Will Adamsdale makes his Wilton’s debut with this hilarious true(ish) robo-bromance about finally embracing his old enemy technology. A story of bots, block and hitting escape. Directed by Tom Parry.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/10/AI-AI-Oh-Lead-Image-photo-credit-Karen-Allain-2.png",
+   "url": "https://wiltons.org.uk/whats-on/will-adamsdale-ai-ai-oh/",
+   "performances": [
+    {
+     "start": "2027-01-13T19:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-01-13",
+   "runEnd": "2027-01-13",
+   "priceMin": 10.5,
+   "priceMax": 25,
+   "durationMins": 60,
    "tags": []
   },
   {
@@ -1258,6 +1242,56 @@
    "runEnd": "2027-01-16",
    "priceMin": 21.6,
    "priceMax": 31.9,
+   "tags": []
+  },
+  {
+   "id": "almeida--three-and-a-bit",
+   "venueId": "almeida",
+   "title": "Three and a Bit",
+   "subtitle": "By Caryl Churchill, Directed by James Macdonald",
+   "genre": "theatre",
+   "people": [
+    "Matthew Beard",
+    "Lucy Black",
+    "Seamus Dillane",
+    "Louisa Harland",
+    "Lola Jenkins",
+    "Tom Kanji",
+    "Assa Kanouté",
+    "Bill Milner"
+   ],
+   "description": "Go on then. You’re sure you want to? I want to see if you can because I’m sure you can’t. Has Dex met a conjuror with something up his sleeve—or someone much worse? What did Pete do to afford a second-hand robot? Dance with Uncle, or what might happen to you? And A day that can only get better.",
+   "image": "https://images.almeida.co.uk/uploads/2026/10/1600x800_v2-1-scaled.png?fit=1024%2C1024",
+   "url": "https://almeida.co.uk/whats-on/three-and-a-bit/",
+   "performances": [],
+   "runStart": "2027-01-14",
+   "runEnd": "2027-03-13",
+   "tags": []
+  },
+  {
+   "id": "wiltons--the-arcadians-jan-26",
+   "venueId": "wiltons",
+   "title": "The Arcadians",
+   "subtitle": "An Edwardian Fantasy",
+   "genre": "opera",
+   "company": "Opera della Luna",
+   "people": [],
+   "description": "Opera della Luna return to Wilton’s with their specially prepared semi-staged, rehearsed reading of the most successful of all Edwardian musical comedies. Performed with an 11-piece orchestra, the singers will be in costume but sing from music which they carry with them. The company presented this version in 2018 at Wilton’s and it received a huge ovation from a packed house.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/Arcadians-960x580px.jpg",
+   "url": "https://wiltons.org.uk/whats-on/the-arcadians-jan-26/",
+   "performances": [
+    {
+     "start": "2027-01-14T19:00:00+00:00"
+    },
+    {
+     "start": "2027-01-15T19:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-01-14",
+   "runEnd": "2027-01-15",
+   "priceMin": 17,
+   "priceMax": 32,
+   "durationMins": 145,
    "tags": []
   },
   {
@@ -1324,53 +1358,59 @@
    ]
   },
   {
-   "id": "almeida--three-and-a-bit",
-   "venueId": "almeida",
-   "title": "Three and a Bit",
-   "subtitle": "By Caryl Churchill, Directed by James Macdonald",
-   "genre": "theatre",
+   "id": "lso-st-lukes--dutch-masters-lucie-horsch-15-jan-27",
+   "venueId": "lso-st-lukes",
+   "title": "Dutch Masters: Lucie Horsch",
+   "subtitle": "Johann Sebastian Bach, Jacob van Eyck, Anna Amalia of Prussia, Benjamin Britten",
+   "genre": "classical",
+   "space": "Jerwood Hall",
    "people": [
-    "Matthew Beard",
-    "Lucy Black",
-    "Seamus Dillane",
-    "Louisa Harland",
-    "Lola Jenkins",
-    "Tom Kanji",
-    "Assa Kanouté",
-    "Bill Milner"
+    "Johann Sebastian Bach",
+    "Jacob van Eyck",
+    "Anna Amalia of Prussia",
+    "Benjamin Britten",
+    "Lucie Horsch",
+    "Jonathan Cohen"
    ],
-   "description": "Go on then. You’re sure you want to? I want to see if you can because I’m sure you can’t. Has Dex met a conjuror with something up his sleeve—or someone much worse? What did Pete do to afford a second-hand robot? Dance with Uncle, or what might happen to you? And A day that can only get better.",
-   "image": "https://images.almeida.co.uk/uploads/2026/10/1600x800_v2-1-scaled.png?fit=1024%2C1024",
-   "url": "https://almeida.co.uk/whats-on/three-and-a-bit/",
-   "performances": [],
-   "runStart": "2027-01-14",
-   "runEnd": "2027-03-13",
+   "description": "Music by a Dutch bell-maker, a Prussian princess and an Italian nun in this delightful recital for recorder and harpsichord. Jacob van Eyck may be a new name to some: a remarkable figure in 17th-century Utrecht, he was blind, an expert on bells, and a virtuoso recorder player. He wrote ‘Der Flyten Lust-Hof’ (The Flute’s Pleasure Garden) for solo recorder in the 1640s.",
+   "image": "https://images.lso.co.uk/uploads/2026/07/Untitled-design-1.jpg?resize=960%2C600&gravity",
+   "url": "https://www.lso.co.uk/whats-on/dutch-masters-lucie-horsch-15-jan-27/",
+   "performances": [
+    {
+     "start": "2027-01-15T12:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-01-15",
+   "runEnd": "2027-01-15",
+   "priceMin": 15.5,
+   "priceMax": 17.5,
+   "durationMins": 65,
    "tags": []
   },
   {
-   "id": "wiltons--the-arcadians-jan-26",
-   "venueId": "wiltons",
-   "title": "The Arcadians",
-   "subtitle": "An Edwardian Fantasy",
-   "genre": "opera",
-   "company": "Opera della Luna",
-   "people": [],
-   "description": "Opera della Luna return to Wilton’s with their specially prepared semi-staged, rehearsed reading of the most successful of all Edwardian musical comedies. Performed with an 11-piece orchestra, the singers will be in costume but sing from music which they carry with them. The company presented this version in 2018 at Wilton’s and it received a huge ovation from a packed house.",
-   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/Arcadians-960x580px.jpg",
-   "url": "https://wiltons.org.uk/whats-on/the-arcadians-jan-26/",
+   "id": "barbican--beatrice-rana-in-recital",
+   "venueId": "barbican",
+   "title": "Beatrice Rana in Recital",
+   "subtitle": "Johann Sebastian Bach, Claude Debussy, Frederic Chopin",
+   "genre": "classical",
+   "space": "Hall",
+   "people": [
+    "Johann Sebastian Bach",
+    "Claude Debussy",
+    "Frederic Chopin",
+    "Beatrice Rana"
+   ],
+   "description": "Emotion, imagination and mind-boggling skill – this solo programme from Italian pianist Beatrice Rana has everything a piano fan could wish for. Discover why Italian pianist Beatrice Rana is regarded as one of the most exciting performers of her generation. Combining astonishing technical brilliance with sensitivity, imagination and expressive depth, she brings fresh perspective to some of the piano repertoire's most captivating works.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/BR1%20%281%29.jpg.avif?itok=LMFvn02h",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/beatrice-rana-in-recital",
    "performances": [
     {
-     "start": "2027-01-14T19:00:00+00:00"
-    },
-    {
-     "start": "2027-01-15T19:00:00+00:00"
+     "start": "2027-01-15T19:30:00+00:00"
     }
    ],
-   "runStart": "2027-01-14",
+   "runStart": "2027-01-15",
    "runEnd": "2027-01-15",
-   "priceMin": 17,
-   "priceMax": 32,
-   "durationMins": 145,
+   "priceMin": 24,
    "tags": []
   },
   {
@@ -1610,62 +1650,6 @@
    "runEnd": "2027-04-10",
    "priceMin": 5,
    "priceMax": 90,
-   "tags": []
-  },
-  {
-   "id": "lso-st-lukes--dutch-masters-lucie-horsch-15-jan-27",
-   "venueId": "lso-st-lukes",
-   "title": "Dutch Masters: Lucie Horsch",
-   "subtitle": "Johann Sebastian Bach, Jacob van Eyck, Anna Amalia of Prussia, Benjamin Britten",
-   "genre": "classical",
-   "space": "Jerwood Hall",
-   "people": [
-    "Johann Sebastian Bach",
-    "Jacob van Eyck",
-    "Anna Amalia of Prussia",
-    "Benjamin Britten",
-    "Lucie Horsch",
-    "Jonathan Cohen"
-   ],
-   "description": "Music by a Dutch bell-maker, a Prussian princess and an Italian nun in this delightful recital for recorder and harpsichord. Jacob van Eyck may be a new name to some: a remarkable figure in 17th-century Utrecht, he was blind, an expert on bells, and a virtuoso recorder player. He wrote ‘Der Flyten Lust-Hof’ (The Flute’s Pleasure Garden) for solo recorder in the 1640s.",
-   "image": "https://images.lso.co.uk/uploads/2026/07/Untitled-design-1.jpg?resize=960%2C600&gravity",
-   "url": "https://www.lso.co.uk/whats-on/dutch-masters-lucie-horsch-15-jan-27/",
-   "performances": [
-    {
-     "start": "2027-01-15T12:30:00+00:00"
-    }
-   ],
-   "runStart": "2027-01-15",
-   "runEnd": "2027-01-15",
-   "priceMin": 15.5,
-   "priceMax": 17.5,
-   "durationMins": 65,
-   "tags": []
-  },
-  {
-   "id": "barbican--beatrice-rana-in-recital",
-   "venueId": "barbican",
-   "title": "Beatrice Rana in Recital",
-   "subtitle": "Johann Sebastian Bach, Claude Debussy, Frederic Chopin",
-   "genre": "classical",
-   "space": "Hall",
-   "people": [
-    "Johann Sebastian Bach",
-    "Claude Debussy",
-    "Frederic Chopin",
-    "Beatrice Rana"
-   ],
-   "description": "Emotion, imagination and mind-boggling skill – this solo programme from Italian pianist Beatrice Rana has everything a piano fan could wish for. Discover why Italian pianist Beatrice Rana is regarded as one of the most exciting performers of her generation. Combining astonishing technical brilliance with sensitivity, imagination and expressive depth, she brings fresh perspective to some of the piano repertoire's most captivating works.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/BR1%20%281%29.jpg.avif?itok=LMFvn02h",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/beatrice-rana-in-recital",
-   "performances": [
-    {
-     "start": "2027-01-15T19:30:00+00:00"
-    }
-   ],
-   "runStart": "2027-01-15",
-   "runEnd": "2027-01-15",
-   "priceMin": 24,
    "tags": []
   },
   {
@@ -1956,33 +1940,6 @@
    "tags": []
   },
   {
-   "id": "lso-st-lukes--prokofiev-sonatas-giorgi-gigashvili-21-jan-27",
-   "venueId": "lso-st-lukes",
-   "title": "Prokofiev Sonatas: Giorgi Gigashvili",
-   "subtitle": "Frédéric Chopin, Sergei Prokofiev",
-   "genre": "classical",
-   "space": "Jerwood Hall",
-   "people": [
-    "Frédéric Chopin",
-    "Sergei Prokofiev",
-    "Giorgi Gigashvili"
-   ],
-   "description": "Driving energy and courage in the face of conflict: two monumental sonatas from Chopin and Prokofiev. Of Chopin’s three piano sonatas, No 2 is the most well-known, mainly for its famous ‘Funeral March’ in the third movement. Within the context of this powerful and restless work, the melancholy march takes on an even greater poignancy.",
-   "image": "https://images.lso.co.uk/uploads/2026/03/Untitled-design-77.jpg?resize=960%2C600&gravity",
-   "url": "https://www.lso.co.uk/whats-on/prokofiev-sonatas-giorgi-gigashvili-21-jan-27/",
-   "performances": [
-    {
-     "start": "2027-01-21T12:30:00+00:00"
-    }
-   ],
-   "runStart": "2027-01-21",
-   "runEnd": "2027-01-21",
-   "priceMin": 15.5,
-   "priceMax": 17.5,
-   "durationMins": 65,
-   "tags": []
-  },
-  {
    "id": "roh--gotterdammerung-barrie-kosky",
    "venueId": "roh",
    "title": "Götterdämmerung",
@@ -2022,6 +1979,33 @@
    "priceMin": 60,
    "priceMax": 420,
    "durationMins": 370,
+   "tags": []
+  },
+  {
+   "id": "lso-st-lukes--prokofiev-sonatas-giorgi-gigashvili-21-jan-27",
+   "venueId": "lso-st-lukes",
+   "title": "Prokofiev Sonatas: Giorgi Gigashvili",
+   "subtitle": "Frédéric Chopin, Sergei Prokofiev",
+   "genre": "classical",
+   "space": "Jerwood Hall",
+   "people": [
+    "Frédéric Chopin",
+    "Sergei Prokofiev",
+    "Giorgi Gigashvili"
+   ],
+   "description": "Driving energy and courage in the face of conflict: two monumental sonatas from Chopin and Prokofiev. Of Chopin’s three piano sonatas, No 2 is the most well-known, mainly for its famous ‘Funeral March’ in the third movement. Within the context of this powerful and restless work, the melancholy march takes on an even greater poignancy.",
+   "image": "https://images.lso.co.uk/uploads/2026/03/Untitled-design-77.jpg?resize=960%2C600&gravity",
+   "url": "https://www.lso.co.uk/whats-on/prokofiev-sonatas-giorgi-gigashvili-21-jan-27/",
+   "performances": [
+    {
+     "start": "2027-01-21T12:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-01-21",
+   "runEnd": "2027-01-21",
+   "priceMin": 15.5,
+   "priceMax": 17.5,
+   "durationMins": 65,
    "tags": []
   },
   {
@@ -2207,38 +2191,6 @@
    ]
   },
   {
-   "id": "wiltons--wolf-country",
-   "venueId": "wiltons",
-   "title": "Wolf Country",
-   "genre": "theatre",
-   "people": [
-    "Jane Thornton"
-   ],
-   "description": "A brand new comedy about friendship, Yorkshire and what drives our fears Country-music mega fan Alice and no-nonsense nurse Eddy are best friends who are happy with things staying exactly as they are. But with a potential werewolf running rampant around their small Yorkshire town, it doesn’t look like anything will stay the same for long… Eddy doesn’t care for all the rumours and conspiracies, but Alice is straight down the rabbit hole, especially after meeting self-proclaimed Werewolf expert…",
-   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/Wolf-Country-Brochure-Image-Landscape.png",
-   "url": "https://wiltons.org.uk/whats-on/wolf-country/",
-   "performances": [
-    {
-     "start": "2027-01-25T19:00:00+00:00"
-    },
-    {
-     "start": "2027-01-26T19:00:00+00:00"
-    },
-    {
-     "start": "2027-01-27T14:00:00+00:00"
-    },
-    {
-     "start": "2027-01-27T19:00:00+00:00"
-    }
-   ],
-   "runStart": "2027-01-25",
-   "runEnd": "2027-01-27",
-   "priceMin": 8.5,
-   "priceMax": 25,
-   "durationMins": 105,
-   "tags": []
-  },
-  {
    "id": "roh--landmarks-unmissable-ashton",
    "venueId": "roh",
    "title": "Landmarks: Unmissable Ashton",
@@ -2287,6 +2239,38 @@
    "priceMin": 7,
    "priceMax": 153,
    "durationMins": 165,
+   "tags": []
+  },
+  {
+   "id": "wiltons--wolf-country",
+   "venueId": "wiltons",
+   "title": "Wolf Country",
+   "genre": "theatre",
+   "people": [
+    "Jane Thornton"
+   ],
+   "description": "A brand new comedy about friendship, Yorkshire and what drives our fears Country-music mega fan Alice and no-nonsense nurse Eddy are best friends who are happy with things staying exactly as they are. But with a potential werewolf running rampant around their small Yorkshire town, it doesn’t look like anything will stay the same for long… Eddy doesn’t care for all the rumours and conspiracies, but Alice is straight down the rabbit hole, especially after meeting self-proclaimed Werewolf expert…",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/Wolf-Country-Brochure-Image-Landscape.png",
+   "url": "https://wiltons.org.uk/whats-on/wolf-country/",
+   "performances": [
+    {
+     "start": "2027-01-25T19:00:00+00:00"
+    },
+    {
+     "start": "2027-01-26T19:00:00+00:00"
+    },
+    {
+     "start": "2027-01-27T14:00:00+00:00"
+    },
+    {
+     "start": "2027-01-27T19:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-01-25",
+   "runEnd": "2027-01-27",
+   "priceMin": 8.5,
+   "priceMax": 25,
+   "durationMins": 105,
    "tags": []
   },
   {
@@ -3671,6 +3655,37 @@
    "tags": []
   },
   {
+   "id": "lso-st-lukes--12-ensemble-now-it-is-you-who-are-far-away",
+   "venueId": "lso-st-lukes",
+   "title": "12 Ensemble: Now It Is You Who Are Far Away",
+   "subtitle": "John Dowland, Edmund Finnis, Elif Kardilağ, Kaija Saariaho",
+   "genre": "classical",
+   "space": "Jerwood Hall",
+   "company": "12 Ensemble",
+   "people": [
+    "John Dowland",
+    "Edmund Finnis",
+    "Elif Kardilağ",
+    "Kaija Saariaho"
+   ],
+   "description": "Spanning almost two centuries of musical thought, this new programme from 12 Ensemble reflects on the shifting boundaries between old and new, exploring the relationship between tradition and radicalism, the familiar and the unknown, and our enduring pursuit of the unattainable. At its centre is Kaija Saariaho’s Vers toi qui es si loin, drawn from her opera L’Amour de loin, which reimagines a medieval story of love and longing.",
+   "image": "https://images.lso.co.uk/uploads/2026/12/file-2-scaled.png?resize=960%2C600&gravity",
+   "url": "https://www.lso.co.uk/whats-on/12-ensemble-now-it-is-you-who-are-far-away/",
+   "performances": [
+    {
+     "start": "2027-02-13T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-13",
+   "runEnd": "2027-02-13",
+   "priceMin": 14,
+   "priceMax": 21.5,
+   "durationMins": 75,
+   "tags": [
+    "premiere"
+   ]
+  },
+  {
    "id": "coliseum--breaking-the-waves",
    "venueId": "coliseum",
    "title": "Breaking the Waves",
@@ -3713,37 +3728,6 @@
    "priceMin": 15,
    "durationMins": 155,
    "tags": []
-  },
-  {
-   "id": "lso-st-lukes--12-ensemble-now-it-is-you-who-are-far-away",
-   "venueId": "lso-st-lukes",
-   "title": "12 Ensemble: Now It Is You Who Are Far Away",
-   "subtitle": "John Dowland, Edmund Finnis, Elif Kardilağ, Kaija Saariaho",
-   "genre": "classical",
-   "space": "Jerwood Hall",
-   "company": "12 Ensemble",
-   "people": [
-    "John Dowland",
-    "Edmund Finnis",
-    "Elif Kardilağ",
-    "Kaija Saariaho"
-   ],
-   "description": "Spanning almost two centuries of musical thought, this new programme from 12 Ensemble reflects on the shifting boundaries between old and new, exploring the relationship between tradition and radicalism, the familiar and the unknown, and our enduring pursuit of the unattainable. At its centre is Kaija Saariaho’s Vers toi qui es si loin, drawn from her opera L’Amour de loin, which reimagines a medieval story of love and longing.",
-   "image": "https://images.lso.co.uk/uploads/2026/12/file-2-scaled.png?resize=960%2C600&gravity",
-   "url": "https://www.lso.co.uk/whats-on/12-ensemble-now-it-is-you-who-are-far-away/",
-   "performances": [
-    {
-     "start": "2027-02-13T19:30:00+00:00"
-    }
-   ],
-   "runStart": "2027-02-13",
-   "runEnd": "2027-02-13",
-   "priceMin": 14,
-   "priceMax": 21.5,
-   "durationMins": 75,
-   "tags": [
-    "premiere"
-   ]
   },
   {
    "id": "barbican--london-symphony-orchestra-family-concert",
@@ -4013,6 +3997,107 @@
    "tags": []
   },
   {
+   "id": "lso-st-lukes--fidelio-orchestra-triple-beethoven",
+   "venueId": "lso-st-lukes",
+   "title": "Fidelio Orchestra: Triple Beethoven",
+   "subtitle": "Ludwig van Beethoven",
+   "genre": "classical",
+   "space": "Jerwood Hall",
+   "company": "Fidelio Orchestra",
+   "people": [
+    "Ludwig van Beethoven",
+    "Raffaello Morales",
+    "Jaga Klimaszewska",
+    "William Lui"
+   ],
+   "description": "The Fidelio Orchestra opens its 2027 season with a homage to the composer it gets its name from: Ludwig van Beethoven. For this occasion they have chosen the iconic Triple Concerto (the only piece of its genre), played and conducted from the piano by Raffaello Morales, together with concertmaster Jaga Klimaszewska and Principal Cello William Lui.",
+   "image": "https://images.lso.co.uk/uploads/2026/11/Fidelio-Triple-Beethoven-masthead-image.jpg?resize=960%2C600&gravity",
+   "url": "https://www.lso.co.uk/whats-on/fidelio-orchestra-triple-beethoven/",
+   "performances": [
+    {
+     "start": "2027-02-20T19:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-20",
+   "runEnd": "2027-02-20",
+   "priceMin": 11.5,
+   "priceMax": 21.5,
+   "durationMins": 120,
+   "tags": []
+  },
+  {
+   "id": "sadlers-wells--breakin-convention-back-to-the-lab-2027",
+   "venueId": "sadlers-wells",
+   "title": "Breakin’ Convention: Back to the Lab 2027",
+   "subtitle": "Back to the Lab invites you to witness and influence the development of four brand-new works by exciting hip hop theatre artists: Yuyao Huang – China, Joshua Nash – UK, Marina Melero – Madrid, Corey Owens – UK",
+   "genre": "dance",
+   "space": "Lilian Baylis Studio",
+   "people": [],
+   "description": "This showcase is the culmination of a two-week choreographic intensive, where artists have had the opportunity to test, learn and try new approaches to making work under the expert guidance of Breakin’ Convention’s faculty of celebrated mentors. Facilitated by Artistic Director Jonzi D, the audience is encouraged to share their thoughts and reflections on the works they’ve seen, to help guide the artists as they hone their craft.",
+   "image": "https://images.sadlerswells.com/uploads/2026/12/back_to_the_lab-scaled.jpg?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/breakin-convention-back-to-the-lab-2027/",
+   "performances": [
+    {
+     "start": "2027-02-20T19:45:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-20",
+   "runEnd": "2027-02-20",
+   "priceMin": 8,
+   "tags": []
+  },
+  {
+   "id": "barbican--gbsr-duo-james-weeks-blue-hours",
+   "venueId": "barbican",
+   "title": "GBSR Duo: James Weeks’ Blue Hours",
+   "genre": "classical",
+   "space": "St Giles' Cripplegate",
+   "people": [
+    "GBSR Duo"
+   ],
+   "description": "As afternoon turns to evening, listen to James Weeks’ Blue Hours unfold in St Giles’ Cripplegate, watching the changing sky through its stained glass windows. Blue Hours invites sustained listening and a chance to slow down, settle in and become immersed in sound.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Shausen%20SR%20gong%20%C2%A9%20Damian%20Griffiths%20%281%29.jpg.avif?itok=XygnAN-U",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/gbsr-duo-james-weeks-blue-hours",
+   "performances": [
+    {
+     "start": "2027-02-20T15:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-20",
+   "runEnd": "2027-02-20",
+   "priceMin": 31.5,
+   "tags": []
+  },
+  {
+   "id": "barbican--robert-levin-in-residence-bach-reimagined",
+   "venueId": "barbican",
+   "title": "Robert Levin in Residence: Bach Reimagined",
+   "subtitle": "JS Bach",
+   "genre": "classical",
+   "space": "Milton Court Concert Hall",
+   "people": [
+    "JS Bach",
+    "Eclectic Voices",
+    "Scott Stroman",
+    "Robert Levin",
+    "David Dolan",
+    "Emma Kirkby",
+    "Piran Legg"
+   ],
+   "description": "Enjoy an evening of Bach’s music, performed by acclaimed singers and instrumentalists, culminating in the composer's thrilling Magnificat. Conductor Scott Stroman leads adventurous choir Eclectic Voices and the Blaze Ensemble in a continuing creative collaboration with pianists Robert Levin and David Dolan, both renowned for their work in classical elaboration and improvisation.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/ScottStroman_S01_005_crop_exp%20copy.jpg.avif?itok=OwjIUbLT",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/robert-levin-in-residence-bach-reimagined",
+   "performances": [
+    {
+     "start": "2027-02-20T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-20",
+   "runEnd": "2027-02-20",
+   "priceMin": 30,
+   "tags": []
+  },
+  {
    "id": "globe--king-john",
    "venueId": "globe",
    "title": "King John",
@@ -4164,107 +4249,6 @@
    "runEnd": "2027-04-11",
    "priceMin": 5,
    "priceMax": 90,
-   "tags": []
-  },
-  {
-   "id": "lso-st-lukes--fidelio-orchestra-triple-beethoven",
-   "venueId": "lso-st-lukes",
-   "title": "Fidelio Orchestra: Triple Beethoven",
-   "subtitle": "Ludwig van Beethoven",
-   "genre": "classical",
-   "space": "Jerwood Hall",
-   "company": "Fidelio Orchestra",
-   "people": [
-    "Ludwig van Beethoven",
-    "Raffaello Morales",
-    "Jaga Klimaszewska",
-    "William Lui"
-   ],
-   "description": "The Fidelio Orchestra opens its 2027 season with a homage to the composer it gets its name from: Ludwig van Beethoven. For this occasion they have chosen the iconic Triple Concerto (the only piece of its genre), played and conducted from the piano by Raffaello Morales, together with concertmaster Jaga Klimaszewska and Principal Cello William Lui.",
-   "image": "https://images.lso.co.uk/uploads/2026/11/Fidelio-Triple-Beethoven-masthead-image.jpg?resize=960%2C600&gravity",
-   "url": "https://www.lso.co.uk/whats-on/fidelio-orchestra-triple-beethoven/",
-   "performances": [
-    {
-     "start": "2027-02-20T19:00:00+00:00"
-    }
-   ],
-   "runStart": "2027-02-20",
-   "runEnd": "2027-02-20",
-   "priceMin": 11.5,
-   "priceMax": 21.5,
-   "durationMins": 120,
-   "tags": []
-  },
-  {
-   "id": "sadlers-wells--breakin-convention-back-to-the-lab-2027",
-   "venueId": "sadlers-wells",
-   "title": "Breakin’ Convention: Back to the Lab 2027",
-   "subtitle": "Back to the Lab invites you to witness and influence the development of four brand-new works by exciting hip hop theatre artists: Yuyao Huang – China, Joshua Nash – UK, Marina Melero – Madrid, Corey Owens – UK",
-   "genre": "dance",
-   "space": "Lilian Baylis Studio",
-   "people": [],
-   "description": "This showcase is the culmination of a two-week choreographic intensive, where artists have had the opportunity to test, learn and try new approaches to making work under the expert guidance of Breakin’ Convention’s faculty of celebrated mentors. Facilitated by Artistic Director Jonzi D, the audience is encouraged to share their thoughts and reflections on the works they’ve seen, to help guide the artists as they hone their craft.",
-   "image": "https://images.sadlerswells.com/uploads/2026/12/back_to_the_lab-scaled.jpg?resize=960%2C960",
-   "url": "https://www.sadlerswells.com/whats-on/breakin-convention-back-to-the-lab-2027/",
-   "performances": [
-    {
-     "start": "2027-02-20T19:45:00+00:00"
-    }
-   ],
-   "runStart": "2027-02-20",
-   "runEnd": "2027-02-20",
-   "priceMin": 8,
-   "tags": []
-  },
-  {
-   "id": "barbican--gbsr-duo-james-weeks-blue-hours",
-   "venueId": "barbican",
-   "title": "GBSR Duo: James Weeks’ Blue Hours",
-   "genre": "classical",
-   "space": "St Giles' Cripplegate",
-   "people": [
-    "GBSR Duo"
-   ],
-   "description": "As afternoon turns to evening, listen to James Weeks’ Blue Hours unfold in St Giles’ Cripplegate, watching the changing sky through its stained glass windows. Blue Hours invites sustained listening and a chance to slow down, settle in and become immersed in sound.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/Shausen%20SR%20gong%20%C2%A9%20Damian%20Griffiths%20%281%29.jpg.avif?itok=XygnAN-U",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/gbsr-duo-james-weeks-blue-hours",
-   "performances": [
-    {
-     "start": "2027-02-20T15:30:00+00:00"
-    }
-   ],
-   "runStart": "2027-02-20",
-   "runEnd": "2027-02-20",
-   "priceMin": 31.5,
-   "tags": []
-  },
-  {
-   "id": "barbican--robert-levin-in-residence-bach-reimagined",
-   "venueId": "barbican",
-   "title": "Robert Levin in Residence: Bach Reimagined",
-   "subtitle": "JS Bach",
-   "genre": "classical",
-   "space": "Milton Court Concert Hall",
-   "people": [
-    "JS Bach",
-    "Eclectic Voices",
-    "Scott Stroman",
-    "Robert Levin",
-    "David Dolan",
-    "Emma Kirkby",
-    "Piran Legg"
-   ],
-   "description": "Enjoy an evening of Bach’s music, performed by acclaimed singers and instrumentalists, culminating in the composer's thrilling Magnificat. Conductor Scott Stroman leads adventurous choir Eclectic Voices and the Blaze Ensemble in a continuing creative collaboration with pianists Robert Levin and David Dolan, both renowned for their work in classical elaboration and improvisation.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/ScottStroman_S01_005_crop_exp%20copy.jpg.avif?itok=OwjIUbLT",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/robert-levin-in-residence-bach-reimagined",
-   "performances": [
-    {
-     "start": "2027-02-20T19:30:00+00:00"
-    }
-   ],
-   "runStart": "2027-02-20",
-   "runEnd": "2027-02-20",
-   "priceMin": 30,
    "tags": []
   },
   {
@@ -4879,6 +4863,58 @@
    "tags": []
   },
   {
+   "id": "roh--les-boreades-rb-schlather",
+   "venueId": "roh",
+   "title": "Les Boréades",
+   "subtitle": "Jean-Philippe Rameau",
+   "genre": "opera",
+   "space": "Linbury Theatre",
+   "people": [
+    "Jean-Philippe Rameau",
+    "R. B. Schlather",
+    "Liz Roche"
+   ],
+   "description": "A defiant queen and meddlesome gods. R.B. Schlather directs a new production of Rameau’s most brilliant opera – the first work by the French composer to be performed at Covent Garden by The Royal Opera. Camille Delaforge conducts a stellar cast, bringing this rarely-performed Baroque gem to sparkling life.",
+   "image": "https://images.prismic.io/royal-opera-house/adeRpJ1ZCF7ETBjP_LesBoreades_stills_334314_nikolay.jpg?auto=format%2Ccompress&rect=0%2C0%2C4096%2C3072&w=960&h=720",
+   "url": "https://www.rbo.org.uk/production/les-boreades-rb-schlather",
+   "performances": [
+    {
+     "start": "2027-03-04T19:15:00+00:00"
+    },
+    {
+     "start": "2027-03-05T19:15:00+00:00"
+    },
+    {
+     "start": "2027-03-07T14:00:00+00:00"
+    },
+    {
+     "start": "2027-03-08T19:15:00+00:00"
+    },
+    {
+     "start": "2027-03-10T19:15:00+00:00"
+    },
+    {
+     "start": "2027-03-11T19:15:00+00:00"
+    },
+    {
+     "start": "2027-03-13T19:15:00+00:00"
+    },
+    {
+     "start": "2027-03-14T14:00:00+00:00",
+     "note": "Relaxed performance"
+    }
+   ],
+   "runStart": "2027-03-04",
+   "runEnd": "2027-03-14",
+   "priceMin": 14,
+   "priceMax": 135,
+   "durationMins": 140,
+   "tags": [
+    "audio-described",
+    "new-production"
+   ]
+  },
+  {
    "id": "coliseum--trial-by-jury-the-zoo",
    "venueId": "coliseum",
    "title": "Trial by Jury & The Zoo",
@@ -4930,6 +4966,63 @@
    "tags": [
     "relaxed"
    ]
+  },
+  {
+   "id": "sadlers-wells--company-wayne-mcgregor-deepstaria-2027",
+   "venueId": "sadlers-wells",
+   "title": "Deepstaria",
+   "subtitle": "Company Wayne McGregor",
+   "genre": "dance",
+   "space": "Sadler's Wells Theatre",
+   "company": "Company Wayne McGregor",
+   "people": [],
+   "description": "Since the beginning of time, humankind has had a fascination with the void. From deep sea to deep space, these dark mysterious zones ignite both our imagination and our desire to explore our world to its limits. In returning to our stage Deepstaria – a title inspired by an enigmatic species of jellyfish with a stellar-sounding name – Wayne McGregor conjures a highly sensory, meditative pure dance and acoustic experience which reflects on our profound relationship with the void and our own…",
+   "image": "https://images.sadlerswells.com/uploads/2026/09/LEAD-IMAGE-Deepstaria-Company-Wayne-McGregor--Ravi-Deepres-2700-x-1080px-scaled.png?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/company-wayne-mcgregor-deepstaria-2027/",
+   "performances": [
+    {
+     "start": "2027-03-04T19:30:00+00:00"
+    },
+    {
+     "start": "2027-03-05T19:30:00+00:00"
+    },
+    {
+     "start": "2027-03-06T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-04",
+   "runEnd": "2027-03-06",
+   "priceMin": 15,
+   "tags": []
+  },
+  {
+   "id": "barbican--witness",
+   "venueId": "barbican",
+   "title": "WITNESS",
+   "genre": "theatre",
+   "space": "The Pit",
+   "people": [],
+   "description": "A powerful theatrical adaptation of Alex Wheatle’s novella exploring courage, loyalty and the price of telling the truth. Following an exclusion for a fight he did not start, Cornell finds himself in a Pupil Referral Unit full of young people who have been marginalised from mainstream schools. Here, Cornell is befriended by Ryan, a boy whose family hold a fearsome reputation.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/Witness_1.jpg.avif?itok=sShP1OKF",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/witness",
+   "performances": [
+    {
+     "start": "2027-03-04T19:30:00+00:00"
+    },
+    {
+     "start": "2027-03-05T19:30:00+00:00"
+    },
+    {
+     "start": "2027-03-06T14:00:00+00:00"
+    },
+    {
+     "start": "2027-03-06T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-04",
+   "runEnd": "2027-03-06",
+   "priceMin": 21.5,
+   "tags": []
   },
   {
    "id": "globe--playing-shakespeare-a-midsummer-nights-dream",
@@ -5021,142 +5114,6 @@
    "tags": []
   },
   {
-   "id": "roh--les-boreades-rb-schlather",
-   "venueId": "roh",
-   "title": "Les Boréades",
-   "subtitle": "Jean-Philippe Rameau",
-   "genre": "opera",
-   "space": "Linbury Theatre",
-   "people": [
-    "Jean-Philippe Rameau",
-    "R. B. Schlather",
-    "Liz Roche"
-   ],
-   "description": "A defiant queen and meddlesome gods. R.B. Schlather directs a new production of Rameau’s most brilliant opera – the first work by the French composer to be performed at Covent Garden by The Royal Opera. Camille Delaforge conducts a stellar cast, bringing this rarely-performed Baroque gem to sparkling life.",
-   "image": "https://images.prismic.io/royal-opera-house/adeRpJ1ZCF7ETBjP_LesBoreades_stills_334314_nikolay.jpg?auto=format%2Ccompress&rect=0%2C0%2C4096%2C3072&w=960&h=720",
-   "url": "https://www.rbo.org.uk/production/les-boreades-rb-schlather",
-   "performances": [
-    {
-     "start": "2027-03-04T19:15:00+00:00"
-    },
-    {
-     "start": "2027-03-05T19:15:00+00:00"
-    },
-    {
-     "start": "2027-03-07T14:00:00+00:00"
-    },
-    {
-     "start": "2027-03-08T19:15:00+00:00"
-    },
-    {
-     "start": "2027-03-10T19:15:00+00:00"
-    },
-    {
-     "start": "2027-03-11T19:15:00+00:00"
-    },
-    {
-     "start": "2027-03-13T19:15:00+00:00"
-    },
-    {
-     "start": "2027-03-14T14:00:00+00:00",
-     "note": "Relaxed performance"
-    }
-   ],
-   "runStart": "2027-03-04",
-   "runEnd": "2027-03-14",
-   "priceMin": 14,
-   "priceMax": 135,
-   "durationMins": 140,
-   "tags": [
-    "audio-described",
-    "new-production"
-   ]
-  },
-  {
-   "id": "sadlers-wells--company-wayne-mcgregor-deepstaria-2027",
-   "venueId": "sadlers-wells",
-   "title": "Deepstaria",
-   "subtitle": "Company Wayne McGregor",
-   "genre": "dance",
-   "space": "Sadler's Wells Theatre",
-   "company": "Company Wayne McGregor",
-   "people": [],
-   "description": "Since the beginning of time, humankind has had a fascination with the void. From deep sea to deep space, these dark mysterious zones ignite both our imagination and our desire to explore our world to its limits. In returning to our stage Deepstaria – a title inspired by an enigmatic species of jellyfish with a stellar-sounding name – Wayne McGregor conjures a highly sensory, meditative pure dance and acoustic experience which reflects on our profound relationship with the void and our own…",
-   "image": "https://images.sadlerswells.com/uploads/2026/09/LEAD-IMAGE-Deepstaria-Company-Wayne-McGregor--Ravi-Deepres-2700-x-1080px-scaled.png?resize=960%2C960",
-   "url": "https://www.sadlerswells.com/whats-on/company-wayne-mcgregor-deepstaria-2027/",
-   "performances": [
-    {
-     "start": "2027-03-04T19:30:00+00:00"
-    },
-    {
-     "start": "2027-03-05T19:30:00+00:00"
-    },
-    {
-     "start": "2027-03-06T19:30:00+00:00"
-    }
-   ],
-   "runStart": "2027-03-04",
-   "runEnd": "2027-03-06",
-   "priceMin": 15,
-   "tags": []
-  },
-  {
-   "id": "barbican--witness",
-   "venueId": "barbican",
-   "title": "WITNESS",
-   "genre": "theatre",
-   "space": "The Pit",
-   "people": [],
-   "description": "A powerful theatrical adaptation of Alex Wheatle’s novella exploring courage, loyalty and the price of telling the truth. Following an exclusion for a fight he did not start, Cornell finds himself in a Pupil Referral Unit full of young people who have been marginalised from mainstream schools. Here, Cornell is befriended by Ryan, a boy whose family hold a fearsome reputation.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/Witness_1.jpg.avif?itok=sShP1OKF",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/witness",
-   "performances": [
-    {
-     "start": "2027-03-04T19:30:00+00:00"
-    },
-    {
-     "start": "2027-03-05T19:30:00+00:00"
-    },
-    {
-     "start": "2027-03-06T14:00:00+00:00"
-    },
-    {
-     "start": "2027-03-06T19:30:00+00:00"
-    }
-   ],
-   "runStart": "2027-03-04",
-   "runEnd": "2027-03-06",
-   "priceMin": 21.5,
-   "tags": []
-  },
-  {
-   "id": "lso-st-lukes--dutch-masters-van-baerle-trio-5-mar-27",
-   "venueId": "lso-st-lukes",
-   "title": "Dutch Masters: Van Baerle Trio",
-   "subtitle": "Robert Schumann, Johannes Brahms",
-   "genre": "classical",
-   "space": "Jerwood Hall",
-   "company": "Van Baerle Trio",
-   "people": [
-    "Robert Schumann",
-    "Johannes Brahms"
-   ],
-   "description": "Romantic chamber music at its finest: Schumann’s engrossing canons and Brahms at his most lyrical. In the 1840s Schumann had become ‘engrossed’, as he put it, in the study of counterpoint – the weaving together of separate musical lines. He wrote his six Canonic Études for the ‘pedal piano’, an instrument which, like the organ, had an extra set of pedals – and therefore an additional musical line.",
-   "image": "https://images.lso.co.uk/uploads/2026/07/Untitled-design-2.jpg?resize=960%2C600&gravity",
-   "url": "https://www.lso.co.uk/whats-on/dutch-masters-van-baerle-trio-5-mar-27/",
-   "performances": [
-    {
-     "start": "2027-03-05T12:30:00+00:00"
-    }
-   ],
-   "runStart": "2027-03-05",
-   "runEnd": "2027-03-05",
-   "priceMin": 15.5,
-   "priceMax": 17.5,
-   "durationMins": 65,
-   "tags": []
-  },
-  {
    "id": "roh--il-trittico-richard-jones",
    "venueId": "roh",
    "title": "Il trittico",
@@ -5193,6 +5150,33 @@
    "priceMin": 12,
    "priceMax": 306,
    "durationMins": 220,
+   "tags": []
+  },
+  {
+   "id": "lso-st-lukes--dutch-masters-van-baerle-trio-5-mar-27",
+   "venueId": "lso-st-lukes",
+   "title": "Dutch Masters: Van Baerle Trio",
+   "subtitle": "Robert Schumann, Johannes Brahms",
+   "genre": "classical",
+   "space": "Jerwood Hall",
+   "company": "Van Baerle Trio",
+   "people": [
+    "Robert Schumann",
+    "Johannes Brahms"
+   ],
+   "description": "Romantic chamber music at its finest: Schumann’s engrossing canons and Brahms at his most lyrical. In the 1840s Schumann had become ‘engrossed’, as he put it, in the study of counterpoint – the weaving together of separate musical lines. He wrote his six Canonic Études for the ‘pedal piano’, an instrument which, like the organ, had an extra set of pedals – and therefore an additional musical line.",
+   "image": "https://images.lso.co.uk/uploads/2026/07/Untitled-design-2.jpg?resize=960%2C600&gravity",
+   "url": "https://www.lso.co.uk/whats-on/dutch-masters-van-baerle-trio-5-mar-27/",
+   "performances": [
+    {
+     "start": "2027-03-05T12:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-05",
+   "runEnd": "2027-03-05",
+   "priceMin": 15.5,
+   "priceMax": 17.5,
+   "durationMins": 65,
    "tags": []
   },
   {
@@ -6217,51 +6201,6 @@
    "tags": []
   },
   {
-   "id": "almeida--beyond-caring",
-   "venueId": "almeida",
-   "title": "Beyond Caring",
-   "subtitle": "By Alexander Zeldin",
-   "genre": "theatre",
-   "people": [
-    "Alexander Zeldin"
-   ],
-   "description": "Why do we call it the beast? Cos you’ve got to tame it, yeah, control it. Get it to listen to you. Susan, Grace, and Becky clock in for the night shift, contract cleaners at a meat-packing factory, alongside Phil and their unrelenting supervisor Ian. Under the harsh fluorescent lights, they find themselves getting closer to one another in their snatched tea breaks. The question is: What will it take to make it to the end of the shift?",
-   "image": "https://images.almeida.co.uk/uploads/2026/10/theinequalities-digitalrollout-Hind_1600-x-640.jpg?fit=1024%2C1024",
-   "url": "https://almeida.co.uk/whats-on/beyond-caring/",
-   "performances": [],
-   "runStart": "2027-03-22",
-   "runEnd": "2027-05-22",
-   "durationMins": 105,
-   "tags": []
-  },
-  {
-   "id": "wiltons--the-actress",
-   "venueId": "wiltons",
-   "title": "The Actress",
-   "genre": "theatre",
-   "people": [],
-   "description": "London, 1660. Charles II has reopened the theatres, and for the first time in history, women are allowed to perform on the English stage. Determined to outmanoeuvre his rival, Thomas Killigrew resolves to cast a real woman in a leading role. But finding the right actress proves no easy task. Respectable women refuse to risk the scandal, while the local prostitutes are dismissed as unsuitable.",
-   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/ACTRESS-1920X1160-1024x619.png",
-   "url": "https://wiltons.org.uk/whats-on/the-actress/",
-   "performances": [
-    {
-     "start": "2027-03-22T19:00:00+00:00"
-    },
-    {
-     "start": "2027-03-23T14:00:00+00:00"
-    },
-    {
-     "start": "2027-03-23T19:00:00+00:00"
-    }
-   ],
-   "runStart": "2027-03-22",
-   "runEnd": "2027-03-23",
-   "priceMin": 13.5,
-   "priceMax": 28,
-   "durationMins": 110,
-   "tags": []
-  },
-  {
    "id": "roh--ballet-black-27",
    "venueId": "roh",
    "title": "Ballet Black: Unbound",
@@ -6339,6 +6278,51 @@
     "audio-described",
     "captioned"
    ]
+  },
+  {
+   "id": "almeida--beyond-caring",
+   "venueId": "almeida",
+   "title": "Beyond Caring",
+   "subtitle": "By Alexander Zeldin",
+   "genre": "theatre",
+   "people": [
+    "Alexander Zeldin"
+   ],
+   "description": "Why do we call it the beast? Cos you’ve got to tame it, yeah, control it. Get it to listen to you. Susan, Grace, and Becky clock in for the night shift, contract cleaners at a meat-packing factory, alongside Phil and their unrelenting supervisor Ian. Under the harsh fluorescent lights, they find themselves getting closer to one another in their snatched tea breaks. The question is: What will it take to make it to the end of the shift?",
+   "image": "https://images.almeida.co.uk/uploads/2026/10/theinequalities-digitalrollout-Hind_1600-x-640.jpg?fit=1024%2C1024",
+   "url": "https://almeida.co.uk/whats-on/beyond-caring/",
+   "performances": [],
+   "runStart": "2027-03-22",
+   "runEnd": "2027-05-22",
+   "durationMins": 105,
+   "tags": []
+  },
+  {
+   "id": "wiltons--the-actress",
+   "venueId": "wiltons",
+   "title": "The Actress",
+   "genre": "theatre",
+   "people": [],
+   "description": "London, 1660. Charles II has reopened the theatres, and for the first time in history, women are allowed to perform on the English stage. Determined to outmanoeuvre his rival, Thomas Killigrew resolves to cast a real woman in a leading role. But finding the right actress proves no easy task. Respectable women refuse to risk the scandal, while the local prostitutes are dismissed as unsuitable.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/09/ACTRESS-1920X1160-1024x619.png",
+   "url": "https://wiltons.org.uk/whats-on/the-actress/",
+   "performances": [
+    {
+     "start": "2027-03-22T19:00:00+00:00"
+    },
+    {
+     "start": "2027-03-23T14:00:00+00:00"
+    },
+    {
+     "start": "2027-03-23T19:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-22",
+   "runEnd": "2027-03-23",
+   "priceMin": 13.5,
+   "priceMax": 28,
+   "durationMins": 110,
+   "tags": []
   },
   {
    "id": "cadogan-hall--goldsmiths-choral-union-a-child-of-our-time",
@@ -7942,6 +7926,28 @@
    "tags": []
   },
   {
+   "id": "roh--jette-parker-artists-25-a-musical-retrospective",
+   "venueId": "roh",
+   "title": "Jette Parker Artists @ 25: A Musical Retrospective",
+   "genre": "opera",
+   "space": "Linbury Theatre",
+   "people": [],
+   "description": "The 2026/27 Season marks the 25-year anniversary of the Jette Parker Artists Programme. As part of the celebrations current and Former Jette Parker Artists join with guest artists in an unmissable retrospective of 25 years of exceptional music making.",
+   "image": "https://images.prismic.io/royal-opera-house/acFtdZGXnQHGY3jX_JPA_RBO_111025_FIRST_YEARS_1017.jpg?auto=format,compress&rect=4,0,8976,6732&w=960&h=720",
+   "url": "https://www.rbo.org.uk/production/jette-parker-artists-25-a-musical-retrospective",
+   "performances": [
+    {
+     "start": "2027-04-20T19:00:00+01:00"
+    },
+    {
+     "start": "2027-04-21T19:00:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-20",
+   "runEnd": "2027-04-21",
+   "tags": []
+  },
+  {
    "id": "wiltons--the-law-of-mayhem",
    "venueId": "wiltons",
    "title": "The Law of Mayhem",
@@ -7982,28 +7988,6 @@
    "priceMin": 15.5,
    "priceMax": 30,
    "durationMins": 110,
-   "tags": []
-  },
-  {
-   "id": "roh--jette-parker-artists-25-a-musical-retrospective",
-   "venueId": "roh",
-   "title": "Jette Parker Artists @ 25: A Musical Retrospective",
-   "genre": "opera",
-   "space": "Linbury Theatre",
-   "people": [],
-   "description": "The 2026/27 Season marks the 25-year anniversary of the Jette Parker Artists Programme. As part of the celebrations current and Former Jette Parker Artists join with guest artists in an unmissable retrospective of 25 years of exceptional music making.",
-   "image": "https://images.prismic.io/royal-opera-house/acFtdZGXnQHGY3jX_JPA_RBO_111025_FIRST_YEARS_1017.jpg?auto=format,compress&rect=4,0,8976,6732&w=960&h=720",
-   "url": "https://www.rbo.org.uk/production/jette-parker-artists-25-a-musical-retrospective",
-   "performances": [
-    {
-     "start": "2027-04-20T19:00:00+01:00"
-    },
-    {
-     "start": "2027-04-21T19:00:00+01:00"
-    }
-   ],
-   "runStart": "2027-04-20",
-   "runEnd": "2027-04-21",
    "tags": []
   },
   {
@@ -10282,96 +10266,6 @@
    ]
   },
   {
-   "id": "globe--mother-courage-and-her-children",
-   "venueId": "globe",
-   "title": "Mother Courage and Her Children",
-   "subtitle": "Bertolt Brecht",
-   "genre": "theatre",
-   "space": "Globe Theatre",
-   "people": [
-    "Bertolt Brecht",
-    "James Maloney",
-    "Elle While"
-   ],
-   "description": "Michelle Terry returns as Mother Courage for a strictly limited run of Brecht's protest play in London's iconic Globe Theatre.",
-   "image": "https://images.shakespearesglobe.com/uploads/2026/01/Website_1600x1000_2_Mother-Courage-2027.jpg?resize=960%2C600",
-   "url": "https://www.shakespearesglobe.com/whats-on/mother-courage-and-her-children/",
-   "performances": [
-    {
-     "start": "2027-06-10T19:30:00+01:00"
-    },
-    {
-     "start": "2027-06-11T19:30:00+01:00"
-    },
-    {
-     "start": "2027-06-12T19:30:00+01:00"
-    },
-    {
-     "start": "2027-06-14T19:30:00+01:00"
-    },
-    {
-     "start": "2027-06-15T19:30:00+01:00"
-    },
-    {
-     "start": "2027-06-16T19:30:00+01:00"
-    },
-    {
-     "start": "2027-06-18T19:30:00+01:00"
-    },
-    {
-     "start": "2027-06-19T14:00:00+01:00"
-    },
-    {
-     "start": "2027-06-24T19:30:00+01:00"
-    },
-    {
-     "start": "2027-06-25T14:00:00+01:00"
-    },
-    {
-     "start": "2027-06-26T19:30:00+01:00"
-    },
-    {
-     "start": "2027-06-29T19:30:00+01:00"
-    },
-    {
-     "start": "2027-06-30T14:00:00+01:00",
-     "note": "Audio described performance, Relaxed performance"
-    },
-    {
-     "start": "2027-07-02T19:30:00+01:00",
-     "note": "British Sign Language performance"
-    },
-    {
-     "start": "2027-07-03T14:00:00+01:00"
-    },
-    {
-     "start": "2027-07-12T19:30:00+01:00",
-     "note": "Captioned performance"
-    },
-    {
-     "start": "2027-07-14T19:30:00+01:00"
-    },
-    {
-     "start": "2027-07-15T14:00:00+01:00"
-    },
-    {
-     "start": "2027-07-16T19:30:00+01:00"
-    },
-    {
-     "start": "2027-07-17T14:00:00+01:00"
-    },
-    {
-     "start": "2027-07-17T19:30:00+01:00"
-    }
-   ],
-   "runStart": "2027-06-10",
-   "runEnd": "2027-07-17",
-   "priceMin": 5,
-   "priceMax": 94,
-   "durationMins": 150,
-   "tags": []
-  },
-  {
    "id": "cadogan-hall--royal-philharmonic-orchestra-2026-27-brahms-violin-concerto",
    "venueId": "cadogan-hall",
    "title": "Royal Philharmonic Orchestra",
@@ -10682,6 +10576,96 @@
    "tags": []
   },
   {
+   "id": "globe--mother-courage-and-her-children",
+   "venueId": "globe",
+   "title": "Mother Courage and Her Children",
+   "subtitle": "Bertolt Brecht",
+   "genre": "theatre",
+   "space": "Globe Theatre",
+   "people": [
+    "Bertolt Brecht",
+    "James Maloney",
+    "Elle While"
+   ],
+   "description": "Michelle Terry returns as Mother Courage for a strictly limited run of Brecht's protest play in London's iconic Globe Theatre.",
+   "image": "https://images.shakespearesglobe.com/uploads/2026/01/Website_1600x1000_2_Mother-Courage-2027.jpg?resize=960%2C600",
+   "url": "https://www.shakespearesglobe.com/whats-on/mother-courage-and-her-children/",
+   "performances": [
+    {
+     "start": "2027-06-10T19:30:00+01:00"
+    },
+    {
+     "start": "2027-06-11T19:30:00+01:00"
+    },
+    {
+     "start": "2027-06-12T19:30:00+01:00"
+    },
+    {
+     "start": "2027-06-14T19:30:00+01:00"
+    },
+    {
+     "start": "2027-06-15T19:30:00+01:00"
+    },
+    {
+     "start": "2027-06-16T19:30:00+01:00"
+    },
+    {
+     "start": "2027-06-18T19:30:00+01:00"
+    },
+    {
+     "start": "2027-06-19T14:00:00+01:00"
+    },
+    {
+     "start": "2027-06-24T19:30:00+01:00"
+    },
+    {
+     "start": "2027-06-25T14:00:00+01:00"
+    },
+    {
+     "start": "2027-06-26T19:30:00+01:00"
+    },
+    {
+     "start": "2027-06-29T19:30:00+01:00"
+    },
+    {
+     "start": "2027-06-30T14:00:00+01:00",
+     "note": "Audio described performance, Relaxed performance"
+    },
+    {
+     "start": "2027-07-02T19:30:00+01:00",
+     "note": "British Sign Language performance"
+    },
+    {
+     "start": "2027-07-03T14:00:00+01:00"
+    },
+    {
+     "start": "2027-07-12T19:30:00+01:00",
+     "note": "Captioned performance"
+    },
+    {
+     "start": "2027-07-14T19:30:00+01:00"
+    },
+    {
+     "start": "2027-07-15T14:00:00+01:00"
+    },
+    {
+     "start": "2027-07-16T19:30:00+01:00"
+    },
+    {
+     "start": "2027-07-17T14:00:00+01:00"
+    },
+    {
+     "start": "2027-07-17T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-06-10",
+   "runEnd": "2027-07-17",
+   "priceMin": 5,
+   "priceMax": 94,
+   "durationMins": 150,
+   "tags": []
+  },
+  {
    "id": "roh--next-generation-festival-27",
    "venueId": "roh",
    "title": "Next Generation Festival 2027",
@@ -10869,34 +10853,6 @@
    "tags": []
   },
   {
-   "id": "lso-st-lukes--jeneba-kanneh-mason-17-jun-27",
-   "venueId": "lso-st-lukes",
-   "title": "Jeneba Kanneh-Mason",
-   "subtitle": "Domenico Scarlatti, Wolfgang Amadeus Mozart, Frédéric Chopin",
-   "genre": "classical",
-   "space": "Jerwood Hall",
-   "people": [
-    "Domenico Scarlatti",
-    "Wolfgang Amadeus Mozart",
-    "Frédéric Chopin",
-    "Jeneba Kanneh-Mason"
-   ],
-   "description": "Bracing vigour from Scarlatti, pristine elegance from Mozart, and a whole world of emotion from Chopin. Domenico Scarlatti’s Sonata in E minor is small in size yet large in impact. In a ‘perpetual motion’ style, it crackles with energy throughout.",
-   "image": "https://images.lso.co.uk/uploads/2026/03/270617-Jeneba-Kanneh-Mason-Johanna-Berghorn-Sony-Music-Entertainment-aspect-ratio-2000-949.jpg?resize=960%2C600&gravity",
-   "url": "https://www.lso.co.uk/whats-on/jeneba-kanneh-mason-17-jun-27/",
-   "performances": [
-    {
-     "start": "2027-06-17T12:30:00+01:00"
-    }
-   ],
-   "runStart": "2027-06-17",
-   "runEnd": "2027-06-17",
-   "priceMin": 15.5,
-   "priceMax": 17.5,
-   "durationMins": 65,
-   "tags": []
-  },
-  {
    "id": "roh--heritage-classics",
    "venueId": "roh",
    "title": "Heritage Classics",
@@ -10941,6 +10897,34 @@
    "tags": []
   },
   {
+   "id": "lso-st-lukes--jeneba-kanneh-mason-17-jun-27",
+   "venueId": "lso-st-lukes",
+   "title": "Jeneba Kanneh-Mason",
+   "subtitle": "Domenico Scarlatti, Wolfgang Amadeus Mozart, Frédéric Chopin",
+   "genre": "classical",
+   "space": "Jerwood Hall",
+   "people": [
+    "Domenico Scarlatti",
+    "Wolfgang Amadeus Mozart",
+    "Frédéric Chopin",
+    "Jeneba Kanneh-Mason"
+   ],
+   "description": "Bracing vigour from Scarlatti, pristine elegance from Mozart, and a whole world of emotion from Chopin. Domenico Scarlatti’s Sonata in E minor is small in size yet large in impact. In a ‘perpetual motion’ style, it crackles with energy throughout.",
+   "image": "https://images.lso.co.uk/uploads/2026/03/270617-Jeneba-Kanneh-Mason-Johanna-Berghorn-Sony-Music-Entertainment-aspect-ratio-2000-949.jpg?resize=960%2C600&gravity",
+   "url": "https://www.lso.co.uk/whats-on/jeneba-kanneh-mason-17-jun-27/",
+   "performances": [
+    {
+     "start": "2027-06-17T12:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-06-17",
+   "runEnd": "2027-06-17",
+   "priceMin": 15.5,
+   "priceMax": 17.5,
+   "durationMins": 65,
+   "tags": []
+  },
+  {
    "id": "barbican--london-symphony-orchestraelim-chan",
    "venueId": "barbican",
    "title": "London Symphony Orchestra/Elim Chan",
@@ -10968,33 +10952,6 @@
    "runEnd": "2027-06-17",
    "priceMin": 22,
    "tags": []
-  },
-  {
-   "id": "lso-st-lukes--free-friday-lunchtime-concert-18-june-27",
-   "venueId": "lso-st-lukes",
-   "title": "Free Friday Lunchtime Concert",
-   "subtitle": "LSO Discovery",
-   "genre": "classical",
-   "space": "Jerwood Hall",
-   "people": [
-    "Rachel Leach"
-   ],
-   "description": "Curious about instrumental music? Looking to make lunchtime musical? Try a bite-size, informal concert, performed by a small group of musicians.",
-   "image": "https://images.lso.co.uk/uploads/2026/03/Free_Friday_R8A5503.jpg?resize=960%2C600&gravity",
-   "url": "https://www.lso.co.uk/whats-on/free-friday-lunchtime-concert-18-june-27/",
-   "performances": [
-    {
-     "start": "2027-06-18T12:30:00+01:00"
-    }
-   ],
-   "runStart": "2027-06-18",
-   "runEnd": "2027-06-18",
-   "priceMin": 0,
-   "priceMax": 0,
-   "durationMins": 45,
-   "tags": [
-    "free"
-   ]
   },
   {
    "id": "roh--hercules-barrie-kosky",
@@ -11042,6 +10999,33 @@
    "durationMins": 210,
    "tags": [
     "new-production"
+   ]
+  },
+  {
+   "id": "lso-st-lukes--free-friday-lunchtime-concert-18-june-27",
+   "venueId": "lso-st-lukes",
+   "title": "Free Friday Lunchtime Concert",
+   "subtitle": "LSO Discovery",
+   "genre": "classical",
+   "space": "Jerwood Hall",
+   "people": [
+    "Rachel Leach"
+   ],
+   "description": "Curious about instrumental music? Looking to make lunchtime musical? Try a bite-size, informal concert, performed by a small group of musicians.",
+   "image": "https://images.lso.co.uk/uploads/2026/03/Free_Friday_R8A5503.jpg?resize=960%2C600&gravity",
+   "url": "https://www.lso.co.uk/whats-on/free-friday-lunchtime-concert-18-june-27/",
+   "performances": [
+    {
+     "start": "2027-06-18T12:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-06-18",
+   "runEnd": "2027-06-18",
+   "priceMin": 0,
+   "priceMax": 0,
+   "durationMins": 45,
+   "tags": [
+    "free"
    ]
   },
   {
