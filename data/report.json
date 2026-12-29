@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:02:29.045Z",
+  "generatedAt": "2026-12-29T21:05:26.087Z",
   "report": {
     "bridge": {
       "ok": true,
@@ -7,7 +7,7 @@
       "withPerformances": 0,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 1815
+      "ms": 92
     },
     "manual": {
       "ok": true,
@@ -17,7 +17,7 @@
     },
     "saved:national-theatre": {
       "ok": true,
-      "events": 4,
+      "events": 8,
       "invalid": 0,
       "files": 1,
       "newestFile": "2026-12-29"

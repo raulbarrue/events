@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T21:02:29.042Z",
+ "generatedAt": "2026-12-29T21:05:26.074Z",
  "events": [
   {
    "id": "old-vic--a-christmas-carol-2026",
@@ -4061,6 +4061,22 @@
    "tags": []
   },
   {
+   "id": "national-theatre--suddenly-last-summer",
+   "venueId": "national-theatre",
+   "title": "Suddenly Last Summer",
+   "genre": "theatre",
+   "space": "Olivier Theatre",
+   "people": [],
+   "description": "A haunting tale of family, trauma and competing truths. Michael Grandage directs Emma Corrin and Harriet Walter in Tennessee Williams' gripping masterpiece.",
+   "image": "https://images.nationaltheatre.org.uk/uploads/2026/12/Suddenly-Last-Summer-National-Theatre-2000x2000-1.jpg?resize=900%2C900&gravity",
+   "url": "https://www.nationaltheatre.org.uk/productions/suddenly-last-summer/",
+   "performances": [],
+   "runStart": "2027-02-19",
+   "runEnd": "2027-04-24",
+   "tags": [],
+   "manual": true
+  },
+  {
    "id": "lso-st-lukes--fidelio-orchestra-triple-beethoven",
    "venueId": "lso-st-lukes",
    "title": "Fidelio Orchestra: Triple Beethoven",
@@ -4671,6 +4687,22 @@
    "tags": []
   },
   {
+   "id": "national-theatre--mr-loverman",
+   "venueId": "national-theatre",
+   "title": "Mr Loverman",
+   "genre": "theatre",
+   "space": "Lyttelton Theatre",
+   "people": [],
+   "description": "A funny and moving portrayal of a life lived and the joy of finding yourself. This stunning adaptation by Natasha Gordon is directed by Paulette Randall MBE, featuring Danny Sapani and Gary Beadle.",
+   "image": "https://images.nationaltheatre.org.uk/uploads/2026/09/Mr-Loverman-National-Theatre-1500x1500-1.jpg?resize=900%2C900&gravity",
+   "url": "https://www.nationaltheatre.org.uk/productions/mr-loverman/",
+   "performances": [],
+   "runStart": "2027-02-25",
+   "runEnd": "2027-04-24",
+   "tags": [],
+   "manual": true
+  },
+  {
    "id": "barbican--jukka-pekka-saraste-conducts-shostakovichs-fourth-symphony",
    "venueId": "barbican",
    "title": "Jukka-Pekka Saraste conducts Shostakovich’s Fourth Symphony",
@@ -4786,6 +4818,23 @@
    "priceMax": 36.5,
    "durationMins": 125,
    "tags": []
+  },
+  {
+   "id": "national-theatre--glorious-madness",
+   "venueId": "national-theatre",
+   "title": "Glorious Madness",
+   "genre": "theatre",
+   "space": "Dorfman Theatre",
+   "people": [],
+   "description": "The world-premiere of a new musical featuring the songs of Joan Armatrading. Directed by Phyllida Lloyd (MAMMA MIA!) and written by Iman Qureshi (The Ministry of Lesbian Affairs). Booking opens January 2027.",
+   "image": "https://images.nationaltheatre.org.uk/uploads/2026/10/NTCS_NC_SeptOnsale_WebAssets_2000-x-1250_GM-aspect-ratio-900-900.jpg?resize=900%2C900&gravity",
+   "url": "https://www.nationaltheatre.org.uk/productions/glorious-madness/",
+   "performances": [],
+   "runStart": "2027-03-01",
+   "runEnd": "2027-05-31",
+   "datesApproximate": true,
+   "tags": [],
+   "manual": true
   },
   {
    "id": "cadogan-hall--london-firebird-orchestra-15-years-of-firebird",
@@ -12345,6 +12394,22 @@
    "priceMax": 44.5,
    "durationMins": 120,
    "tags": []
+  },
+  {
+   "id": "national-theatre--west-side-story",
+   "venueId": "national-theatre",
+   "title": "West Side Story",
+   "genre": "theatre",
+   "space": "Olivier Theatre",
+   "people": [],
+   "description": "The American masterpiece returns to the stage reuniting directors Marianne Elliott and Miranda Cromwell.",
+   "image": "https://images.nationaltheatre.org.uk/uploads/2026/10/West-Side-Story-musical-National-Theatre-2027-mobile-1.jpg?resize=900%2C900&gravity",
+   "url": "https://www.nationaltheatre.org.uk/productions/west-side-story/",
+   "performances": [],
+   "runStart": "2027-11-12",
+   "runEnd": "2028-02-12",
+   "tags": [],
+   "manual": true
   },
   {
    "id": "almeida--the-winslow-boy",

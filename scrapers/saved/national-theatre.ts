@@ -8,8 +8,19 @@ import { makeId, cleanText, parsePrice, parseUkDate, finalise } from "../lib/uti
 const OWN_THEATRES = /^(Olivier|Lyttelton|Dorfman)( Theatre)?$/i;
 
 /** "Until 13 January 2027" | "30 January — 24 April 2027" | "14 February 2027" → run dates */
-function runDates(text: string, today: string): { runStart: string; runEnd: string } | null {
+const SEASONS: Record<string, [string, string, number]> = { spring: ["03-01", "05-31", 0], summer: ["06-01", "08-31", 0], autumn: ["09-01", "11-30", 0], winter: ["12-01", "02-28", 1] };
+
+function runDates(text: string, today: string): { runStart: string; runEnd: string; datesApproximate?: true } | null {
   const t = text.replace(/\s+/g, " ").trim();
+  // "From Spring 2027", "Autumn 2027": only a season is known → approximate window, kept out of day views.
+  const season = t.match(/(spring|summer|autumn|winter)\s+(\d{4})/i);
+  if (season) {
+    const [a, b, roll] = SEASONS[season[1].toLowerCase()]; const y = Number(season[2]);
+    return { runStart: `${y}-${a}`, runEnd: `${y + roll}-${b}`, datesApproximate: true };
+  }
+  // "From 14 February 2027": start known, end not → approximate.
+  const from = t.match(/^From (.+)$/i);
+  if (from) { const start = parseUkDate(from[1]); return start ? { runStart: start, runEnd: start, datesApproximate: true } : null; }
   const until = t.match(/^Until (.+)$/i);
   if (until) { const end = parseUkDate(until[1]); return end ? { runStart: today, runEnd: end } : null; }
   const [a, b] = t.split(/\s*[—–-]\s*/);
