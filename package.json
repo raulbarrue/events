@@ -9,7 +9,8 @@
     "site": "cd web && npm run dev",
     "build": "cd web && npm run build",
     "update": "npm run scrape && npm run covers && npm run build",
-    "covers": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scrapers/covers.ts"
+    "covers": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scrapers/covers.ts",
+    "health": "tsx scrapers/health.ts"
   },
   "keywords": [],
   "author": "",
