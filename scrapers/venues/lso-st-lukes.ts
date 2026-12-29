@@ -1,4 +1,5 @@
 // LSO St Luke's: lso.co.uk What's On filtered by location, then each concert page (plain GETs).
+import * as cheerio from "cheerio";
 import pLimit from "p-limit";
 import type { Scraper, Event, Performance } from "../schema.js";
 import { getDom } from "../lib/http.js";
@@ -64,16 +65,30 @@ async function detail(card: Card): Promise<Event | null> {
   details.find("p").each((_, p) => {
     if (/^\s*(doors|the concert will|discounts)/i.test($(p).text())) return false; // programme ends here
     if (/£/.test($(p).text())) return false;
-    $(p).find("strong").each((_, s) => {
-      const name = $(s).text().replace(/\s+/g, " ").trim().replace(/\s+arr\.?\s.*$/i, "");
+    // The markup is hand-written (bold tags straddle <br>s), so work line by line with bold markers \x01 \x02.
+    const marked = ($(p).html() ?? "").replace(/\s+/g, " ").replace(/<br[^>]*>/g, "\n")
+      .replace(/<(strong|b)(\s[^>]*)?>/g, "\x01").replace(/<\/(strong|b)>/g, "\x02");
+    const lines = cheerio.load(marked, null, false).text()
+      .replace(/\x01([ \t]*)\n/g, "\n\x01").replace(/\n([ \t]*)\x02/g, "\x02\n")
+      .replace(/\x02([ \t\xa0]*)\x01/g, "$1").split("\n").map((l) => l.trim()).filter(Boolean);
+    lines.forEach((line, i) => {
+      const m = line.match(/^\x01([^\x02]*)\x02?(.*)$/);
+      if (!m) return;
+      const name = m[1].replace(/\s+/g, " ").trim().replace(/\s+arr\.?\s.*$/i, "").replace(/:$/, "");
       if (!name || name.length > 60 || /^(interval|the |new work|presented|programme|first|second)/i.test(name)) return;
-      const next = (s as any).next;
-      const role = next?.type === "text" ? next.data.trim() : "";
+      const rest = m[2].replace(/[\x01\x02]/g, "").trim();
+      const workFollows = lines[i + 1] !== undefined && !lines[i + 1].startsWith("\x01");
       if (ENSEMBLE.test(name)) company ??= name;
-      else if (role) performers.push(name);
-      else composers.push(name);
+      else if (/^[a-z]/.test(rest)) performers.push(name); // "Jane Doe violin"
+      else if (rest || workFollows) composers.push(name);
+      else performers.push(name);
     });
   });
+  // Prose form: "New music from <strong>A</strong>, <strong>B</strong> and <strong>C</strong>".
+  const prose = details.find("p").first();
+  if (!composers.length && !performers.length && /^\s*new (music|works?) (from|by)/i.test(prose.text())) {
+    prose.find("strong").each((_, s) => { composers.push($(s).text().trim()); });
+  }
   const comp = [...new Set(composers)];
 
   const text = details.text();

@@ -1,8 +1,8 @@
 // Source: server-rendered HTML. The PERFORMANCES section of /whats-on/ lists productions per playhouse;
-// each production page has a "Dates & Tickets" list with dated times. robots.txt asks for Crawl-delay: 10.
+// each production page has a "Dates & Tickets" list with dated times. get() honours the site's Crawl-delay.
 import * as cheerio from "cheerio";
 import type { Scraper, Event, Performance, Genre } from "../schema.js";
-import { get, sleep } from "../lib/http.js";
+import { get } from "../lib/http.js";
 import { makeId, cleanText, londonIso, parsePrice, finalise } from "../lib/util.js";
 
 const BASE = "https://www.shakespearesglobe.com";
@@ -128,7 +128,6 @@ const scraper: Scraper = {
 
     const events: Event[] = [];
     for (const [url, c] of cards) {
-      await sleep(10_000); // robots.txt Crawl-delay
       const e = await production(url, c.title, c.space, c.image, c.blurb);
       if (e) events.push(e);
     }

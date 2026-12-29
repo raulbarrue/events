@@ -28,6 +28,10 @@ const outFile = new URL("../data/events.json", import.meta.url);
 let previous: Event[] = [];
 try { previous = JSON.parse(await readFile(outFile, "utf8")).events ?? []; } catch {}
 
+/** Central quality filter: commercial film-music, tribute and candlelight-style shows are out of scope everywhere. */
+const LOWBROW = /\bmusic of (hans )?zimmer|zimmer vs|john williams|film music|movie (music|classics)|symphonic cinema|in concert:? (the )?film|\bcandlelight\b|\btribute\b|\bvs\.? williams|disney|video game|anime|\bABBA\b|queen symphonic|motown|musicals? (gala|in concert)|west end (stars|gala)/i;
+const isLowbrow = (e: Event) => LOWBROW.test(`${e.title} ${e.subtitle ?? ""}`);
+
 const report: Record<string, any> = {};
 const fresh: Event[] = [];
 await Promise.all(scrapers.map(async (s) => {
@@ -37,7 +41,7 @@ await Promise.all(scrapers.map(async (s) => {
     const ok: Event[] = []; const errors: string[] = [];
     for (const r of raw) {
       const p = Event.safeParse(r);
-      if (p.success) ok.push(p.data); else errors.push(`${(r as any)?.title ?? "?"}: ${p.error.issues.map((i) => i.path.join(".") + " " + i.message).join("; ")}`);
+      if (p.success) { if (!isLowbrow(p.data)) ok.push(p.data); } else errors.push(`${(r as any)?.title ?? "?"}: ${p.error.issues.map((i) => i.path.join(".") + " " + i.message).join("; ")}`);
     }
     const ids = new Set<string>(); const deduped = ok.filter((e) => !ids.has(e.id) && ids.add(e.id));
     fresh.push(...deduped);

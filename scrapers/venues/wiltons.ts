@@ -80,8 +80,12 @@ async function detail(item: { url: string; slug: string; title: string }, cats: 
   // Skip press quotes, star ratings and "X presents" lines when building the blurb.
   const blurb = paras.filter((p) => p.length > 60 && !/^[“"‘'★]|^Presented by|^Photo|★/.test(p)).slice(0, 3).join(" ");
   const company = text.match(/(Opera della Luna|Charles Court Opera|The Fourth Choir|Proteus)/)?.[1];
-  const people = [...body.text().replace(/\s+/g, " ").matchAll(
-    /(?:[Dd]irected (?:(?:&|and) choreographed )?by(?: CCO’s Artistic Director,)?|Director:|\bBy|writer)\s+([A-Z][\p{L}’'-]+(?: [A-Z][\p{L}’'-]+){1,2})/gu)].map((m) => m[1]);
+  // Match credits line by line so a name can't run into the next sentence.
+  const lines = body.clone();
+  lines.find("br").replaceWith("\n");
+  lines.find("p, h2, h3, div").append("\n");
+  const people = lines.text().split("\n").flatMap((line) => [...line.replace(/\s+/g, " ").matchAll(
+    /(?:[Dd]irected (?:(?:&|and) choreographed )?by(?: CCO’s Artistic Director,)?|Director:|^\s*By|acclaimed writer)\s+([A-Z][\p{L}’'-]+(?: [A-Z][\p{L}’'-]+){1,2})/gu)].map((m) => m[1]));
   const subtitle = head && !/^(presented by|the little match girl)/i.test(head) && head.toLowerCase() !== item.title.toLowerCase() && head.length < 80 ? head : company;
 
   const tags: string[] = [];
