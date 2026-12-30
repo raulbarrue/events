@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T21:45:12.519Z",
+ "generatedAt": "2026-12-30T12:55:17.163Z",
  "events": [
   {
    "id": "old-vic--a-christmas-carol-2026",
@@ -50,7 +50,7 @@
    "image": "https://images.ctfassets.net/le9bkneeoxws/1BQ2pRn0Ji8mXLVZIHW2np/4a7ee4bfd28bd211849ef42a21b066bf/PRIDE26_Q4_040_Post_Opening_Ticket_Agent_Buttons_LTD_AND_STAGE_DOOR_1200x600.jpg",
    "url": "https://www.bridgetheatre.co.uk/en-GB/event/musical/pride-tickets",
    "performances": [],
-   "runStart": "2026-12-29",
+   "runStart": "2026-12-30",
    "runEnd": "2027-05-08",
    "tags": []
   },
@@ -70,12 +70,6 @@
    "image": "https://images.prismic.io/royal-opera-house/acv5qZGXnQHGZI_t_HERO_NUTS_V2_2627_DSC3599_V2.jpg?auto=format,compress&rect=0,1134,5430,4073&w=960&h=720",
    "url": "https://www.rbo.org.uk/production/the-nutcracker-peter-wright",
    "performances": [
-    {
-     "start": "2026-12-29T13:30:00+00:00"
-    },
-    {
-     "start": "2026-12-29T19:00:00+00:00"
-    },
     {
      "start": "2026-12-30T19:30:00+00:00"
     },
@@ -104,7 +98,7 @@
      "start": "2027-01-13T19:30:00+00:00"
     }
    ],
-   "runStart": "2026-12-29",
+   "runStart": "2026-12-30",
    "runEnd": "2027-01-13",
    "priceMin": 36,
    "priceMax": 214,
@@ -114,303 +108,6 @@
     "captioned",
     "family"
    ]
-  },
-  {
-   "id": "wiltons--the-little-match-girl",
-   "venueId": "wiltons",
-   "title": "The Little Match Girl",
-   "genre": "dance",
-   "people": [
-    "Arthur Pita"
-   ],
-   "description": "Enter the enchanting world of The Little Match Girl this Christmas in the uniquely stunning setting of Wilton’s Music Hall. On a snow-covere Christmas Eve in an imaginary Italian town, a young girl journeys through the streets with just one final match to keep her warm. Along the way she encounters moments of humanity and hardship in a moving winter tale of hope, compassion and imagination.",
-   "image": "https://wiltons.org.uk/wp-content/uploads/2026/05/TLMG-Social-1920x1080-1.jpg",
-   "url": "https://wiltons.org.uk/whats-on/the-little-match-girl/",
-   "performances": [
-    {
-     "start": "2026-12-29T19:00:00+00:00"
-    },
-    {
-     "start": "2026-12-30T14:00:00+00:00"
-    },
-    {
-     "start": "2026-12-30T19:00:00+00:00"
-    },
-    {
-     "start": "2026-12-31T13:30:00+00:00"
-    },
-    {
-     "start": "2027-01-02T14:00:00+00:00"
-    },
-    {
-     "start": "2027-01-02T19:00:00+00:00"
-    }
-   ],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-01-02",
-   "priceMin": 16,
-   "priceMax": 35,
-   "durationMins": 80,
-   "tags": [
-    "family"
-   ]
-  },
-  {
-   "id": "barbican--beethovens-ninth",
-   "venueId": "barbican",
-   "title": "Beethoven’s Ninth",
-   "subtitle": "Beethoven",
-   "genre": "classical",
-   "space": "Hall",
-   "company": "Philharmonia Orchestra",
-   "people": [
-    "Beethoven",
-    "Christopher Warren-Green",
-    "Martin James Bartlett",
-    "Felicity Tomkins",
-    "Samantha Price",
-    "Seán Tester",
-    "Andri Björn Róbertsson",
-    "Coro Spezzato"
-   ],
-   "description": "Celebrate the power and passion of Beethoven’s greatest works in an unforgettable and monumental evening of music and majesty. This all-Beethoven programme features two towering masterpieces performed by the Philharmonia Orchestra under the baton of Christopher Warren-Green. The evening opens with the bold and commanding Piano Concerto No. 5 ‘Emperor’, a work of heroic spirit and lyrical beauty.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-05/CL_2027_Raymond%20Gubbay_Beethoven%20Ninth.png.avif?itok=yijK_Am4",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/beethovens-ninth",
-   "performances": [
-    {
-     "start": "2026-12-29T19:30:00+00:00"
-    }
-   ],
-   "runStart": "2026-12-29",
-   "runEnd": "2026-12-29",
-   "priceMin": 27.5,
-   "tags": []
-  },
-  {
-   "id": "barbican--hamlet-hail-to-the-thief",
-   "venueId": "barbican",
-   "title": "Hamlet Hail to the Thief",
-   "genre": "theatre",
-   "space": "Barbican Theatre",
-   "people": [
-    "Jess Williams",
-    "Samuel Blenkin",
-    "Ami Tredrea",
-    "Paul Hilton",
-    "Claudia Harrison",
-    "Alby Baldwin",
-    "Brandon Grace",
-    "Felipe Pacheco"
-   ],
-   "description": "Shakespeare’s great tragedy and Radiohead’s critically acclaimed album collide for a mesmerising live experience that fuses theatre, music and movement. In this frenetic distillation of Shakespeare's masterpiece, music becomes part of the narrative.",
-   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/HHTTT_BarbicanWebsite_0.jpg.avif?itok=VwC6MP8G",
-   "url": "https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief",
-   "performances": [
-    {
-     "start": "2026-12-29T14:30:00+00:00"
-    },
-    {
-     "start": "2026-12-29T19:45:00+00:00"
-    },
-    {
-     "start": "2026-12-30T14:30:00+00:00"
-    },
-    {
-     "start": "2026-12-30T19:45:00+00:00"
-    },
-    {
-     "start": "2026-12-31T14:30:00+00:00"
-    },
-    {
-     "start": "2027-01-02T14:30:00+00:00"
-    },
-    {
-     "start": "2027-01-02T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-04T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-05T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-06T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-07T14:30:00+00:00"
-    },
-    {
-     "start": "2027-01-07T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-08T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-09T14:30:00+00:00"
-    },
-    {
-     "start": "2027-01-09T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-11T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-12T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-13T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-14T14:30:00+00:00"
-    },
-    {
-     "start": "2027-01-14T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-15T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-16T14:30:00+00:00"
-    },
-    {
-     "start": "2027-01-16T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-18T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-19T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-20T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-21T14:30:00+00:00"
-    },
-    {
-     "start": "2027-01-21T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-22T19:45:00+00:00"
-    },
-    {
-     "start": "2027-01-23T14:30:00+00:00"
-    },
-    {
-     "start": "2027-01-23T19:45:00+00:00"
-    }
-   ],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-01-23",
-   "priceMin": 34,
-   "tags": []
-  },
-  {
-   "id": "donmar--the-kings-ransom",
-   "venueId": "donmar",
-   "title": "The King's Ransom",
-   "subtitle": "by Stuart Slade",
-   "genre": "theatre",
-   "people": [
-    "Stuart Slade"
-   ],
-   "description": "Inspired by one of the strangest crime stories in American history, this new play is a Southern-fried dark comedy about grief, redemption and spectacularly bad decisions.",
-   "image": "https://donmar-warehouse.transforms.svdcdn.com/production/Productions/The-Kings-Ransom/Artwork/DON26_Q3_001_A-King%E2%80%99s-Ransom-Web-Assets-2260x972-1.jpg?w=1100&h=680&q=100&auto=format&fit=crop&dm=1790679731&s=333a6b4d034fc2e02c47a59ab9b6536e",
-   "url": "https://www.donmarwarehouse.com/events/the-kings-ransom",
-   "performances": [],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-02-06",
-   "tags": [],
-   "manual": true
-  },
-  {
-   "id": "national-theatre--cloud-9",
-   "venueId": "national-theatre",
-   "title": "Cloud 9",
-   "genre": "theatre",
-   "space": "Lyttelton Theatre",
-   "people": [],
-   "description": "What happens when identity, power and desire collide across time? Caryl Churchill’s daring classic is reimagined by Dominic Cooke in a bold new production.",
-   "image": "https://images.nationaltheatre.org.uk/uploads/2026/05/Cloud-9-National-Theatre-1500x1500-1.jpg?resize=900%2C900&gravity",
-   "url": "https://www.nationaltheatre.org.uk/productions/cloud-9/",
-   "performances": [],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-01-13",
-   "tags": [],
-   "manual": true
-  },
-  {
-   "id": "national-theatre--the-jungle-book",
-   "venueId": "national-theatre",
-   "title": "The Jungle Book",
-   "genre": "theatre",
-   "space": "Olivier Theatre",
-   "people": [],
-   "description": "This autumn, the beloved tale is reimagined and this thrilling new adaptation brings the jungle roaring to life on the Olivier stage.",
-   "image": "https://images.nationaltheatre.org.uk/uploads/2026/03/The-Jungle-Book-National-Theatre-2000x2000-1.jpg?resize=900%2C900&gravity",
-   "url": "https://www.nationaltheatre.org.uk/productions/the-jungle-book/",
-   "performances": [],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-02-06",
-   "tags": [],
-   "manual": true
-  },
-  {
-   "id": "national-theatre--the-rise-and-fall-of-little-voice",
-   "venueId": "national-theatre",
-   "title": "The Rise and Fall of Little Voice",
-   "genre": "theatre",
-   "space": "Dorfman Theatre",
-   "people": [],
-   "description": "Jim Cartwright’s modern classic returns in a major new production featuring Francesca Mills (Silent Witness), directed by Robert Hastie (Standing at the Sky’s Edge).",
-   "image": "https://images.nationaltheatre.org.uk/uploads/2026/08/The-Rise-and-Fall-of-Little-Voice-National-Theatre-aw2-1500x1500-1.jpg?resize=900%2C900&gravity",
-   "url": "https://www.nationaltheatre.org.uk/productions/the-rise-and-fall-of-little-voice/",
-   "performances": [],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-01-23",
-   "tags": [],
-   "manual": true
-  },
-  {
-   "id": "wigmore-hall--202612291930",
-   "venueId": "wigmore-hall",
-   "title": "Jonathan Leibovitz clarinet; Eylam Keshet piano",
-   "subtitle": "Ben-Haim, Debussy, Hindemith and Ravel",
-   "genre": "classical",
-   "people": [
-    "Jonathan Leibovitz",
-    "Eylam Keshet"
-   ],
-   "description": "",
-   "image": "https://admin.wigmore-hall.org.uk/images/AWtepkBD_LpH3LVy4ART4LJjN-w=/6733/width-800/.phpref53048sizewebextjpgpage1alternative-1watermarkedknoattachtruevaccess_k_hpHJdl3",
-   "url": "https://www.wigmore-hall.org.uk/whats-on/202612291930",
-   "performances": [
-    {
-     "start": "2026-12-29T19:30:00+00:00"
-    }
-   ],
-   "runStart": "2026-12-29",
-   "runEnd": "2026-12-29",
-   "priceMin": 18,
-   "priceMax": 40,
-   "tags": [],
-   "manual": true
-  },
-  {
-   "id": "young-vic--eurotrash",
-   "venueId": "young-vic",
-   "title": "Eurotrash",
-   "genre": "theatre",
-   "space": "Main House",
-   "people": [],
-   "description": "",
-   "image": "https://www.youngvic.org/images/Dx4Ky97yi1EoBJCUnx2JH4z-wbk=/153/fill-1560x1200/EC_YoungVic_Eurotrash_PressImages_A5Landscape.jpg",
-   "url": "https://www.youngvic.org/whats-on/eurotrash/",
-   "performances": [],
-   "runStart": "2026-12-29",
-   "runEnd": "2027-01-09",
-   "tags": [],
-   "manual": true
   },
   {
    "id": "roh--the-magic-flute-david-mcvicar",
@@ -468,11 +165,48 @@
    ],
    "runStart": "2026-12-30",
    "runEnd": "2027-02-17",
-   "priceMin": 12,
+   "priceMin": 42,
    "priceMax": 306,
    "durationMins": 185,
    "tags": [
     "audio-described",
+    "family"
+   ]
+  },
+  {
+   "id": "wiltons--the-little-match-girl",
+   "venueId": "wiltons",
+   "title": "The Little Match Girl",
+   "genre": "dance",
+   "people": [
+    "Arthur Pita"
+   ],
+   "description": "Enter the enchanting world of The Little Match Girl this Christmas in the uniquely stunning setting of Wilton’s Music Hall. On a snow-covere Christmas Eve in an imaginary Italian town, a young girl journeys through the streets with just one final match to keep her warm. Along the way she encounters moments of humanity and hardship in a moving winter tale of hope, compassion and imagination.",
+   "image": "https://wiltons.org.uk/wp-content/uploads/2026/05/TLMG-Social-1920x1080-1.jpg",
+   "url": "https://wiltons.org.uk/whats-on/the-little-match-girl/",
+   "performances": [
+    {
+     "start": "2026-12-30T14:00:00+00:00"
+    },
+    {
+     "start": "2026-12-30T19:00:00+00:00"
+    },
+    {
+     "start": "2026-12-31T13:30:00+00:00"
+    },
+    {
+     "start": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "start": "2027-01-02T19:00:00+00:00"
+    }
+   ],
+   "runStart": "2026-12-30",
+   "runEnd": "2027-01-02",
+   "priceMin": 16,
+   "priceMax": 35,
+   "durationMins": 80,
+   "tags": [
     "family"
    ]
   },
@@ -599,9 +333,6 @@
    "url": "https://www.sadlerswells.com/whats-on/the-snowman-2026/",
    "performances": [
     {
-     "start": "2026-12-30T11:00:00+00:00"
-    },
-    {
      "start": "2026-12-30T14:30:00+00:00"
     },
     {
@@ -625,7 +356,7 @@
    ],
    "runStart": "2026-12-30",
    "runEnd": "2027-01-03",
-   "priceMin": 30,
+   "priceMin": 45,
    "tags": [
     "premiere"
    ]
@@ -748,6 +479,119 @@
    "tags": []
   },
   {
+   "id": "barbican--hamlet-hail-to-the-thief",
+   "venueId": "barbican",
+   "title": "Hamlet Hail to the Thief",
+   "genre": "theatre",
+   "space": "Barbican Theatre",
+   "people": [
+    "Jess Williams",
+    "Samuel Blenkin",
+    "Ami Tredrea",
+    "Paul Hilton",
+    "Claudia Harrison",
+    "Alby Baldwin",
+    "Brandon Grace",
+    "Felipe Pacheco"
+   ],
+   "description": "Shakespeare’s great tragedy and Radiohead’s critically acclaimed album collide for a mesmerising live experience that fuses theatre, music and movement. In this frenetic distillation of Shakespeare's masterpiece, music becomes part of the narrative.",
+   "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-09/HHTTT_BarbicanWebsite_0.jpg.avif?itok=VwC6MP8G",
+   "url": "https://www.barbican.org.uk/whats-on/2026/event/hamlet-hail-to-the-thief",
+   "performances": [
+    {
+     "start": "2026-12-30T14:30:00+00:00"
+    },
+    {
+     "start": "2026-12-30T19:45:00+00:00"
+    },
+    {
+     "start": "2026-12-31T14:30:00+00:00"
+    },
+    {
+     "start": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "start": "2027-01-02T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-04T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-05T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-06T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-07T14:30:00+00:00"
+    },
+    {
+     "start": "2027-01-07T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-08T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-09T14:30:00+00:00"
+    },
+    {
+     "start": "2027-01-09T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-11T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-12T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-13T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-14T14:30:00+00:00"
+    },
+    {
+     "start": "2027-01-14T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-15T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-16T14:30:00+00:00"
+    },
+    {
+     "start": "2027-01-16T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-18T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-19T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-20T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-21T14:30:00+00:00"
+    },
+    {
+     "start": "2027-01-21T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-22T19:45:00+00:00"
+    },
+    {
+     "start": "2027-01-23T14:30:00+00:00"
+    },
+    {
+     "start": "2027-01-23T19:45:00+00:00"
+    }
+   ],
+   "runStart": "2026-12-30",
+   "runEnd": "2027-01-23",
+   "priceMin": 34,
+   "tags": []
+  },
+  {
    "id": "globe--pinocchio",
    "venueId": "globe",
    "title": "Pinocchio",
@@ -810,20 +654,17 @@
    "url": "https://www.shakespearesglobe.com/whats-on/julius-caesar/",
    "performances": [
     {
-     "start": "2026-12-30T14:00:00+00:00",
-     "note": "Time as usual"
+     "start": "2026-12-30T14:00:00+00:00"
     },
     {
      "start": "2026-12-30T19:30:00+00:00",
      "note": "Time as usual"
     },
     {
-     "start": "2027-01-03T13:00:00+00:00",
-     "note": "Time as usual"
+     "start": "2027-01-03T13:00:00+00:00"
     },
     {
-     "start": "2027-01-03T18:30:00+00:00",
-     "note": "Time as usual"
+     "start": "2027-01-03T18:30:00+00:00"
     },
     {
      "start": "2027-01-06T14:00:00+00:00"
@@ -905,10 +746,76 @@
    ],
    "runStart": "2026-12-30",
    "runEnd": "2027-02-14",
-   "priceMin": 50,
+   "priceMin": 10,
    "priceMax": 90,
    "durationMins": 90,
    "tags": []
+  },
+  {
+   "id": "donmar--the-kings-ransom",
+   "venueId": "donmar",
+   "title": "The King's Ransom",
+   "subtitle": "by Stuart Slade",
+   "genre": "theatre",
+   "people": [
+    "Stuart Slade"
+   ],
+   "description": "Inspired by one of the strangest crime stories in American history, this new play is a Southern-fried dark comedy about grief, redemption and spectacularly bad decisions.",
+   "image": "https://donmar-warehouse.transforms.svdcdn.com/production/Productions/The-Kings-Ransom/Artwork/DON26_Q3_001_A-King%E2%80%99s-Ransom-Web-Assets-2260x972-1.jpg?w=1100&h=680&q=100&auto=format&fit=crop&dm=1790679731&s=333a6b4d034fc2e02c47a59ab9b6536e",
+   "url": "https://www.donmarwarehouse.com/events/the-kings-ransom",
+   "performances": [],
+   "runStart": "2026-12-30",
+   "runEnd": "2027-02-06",
+   "tags": [],
+   "manual": true
+  },
+  {
+   "id": "national-theatre--cloud-9",
+   "venueId": "national-theatre",
+   "title": "Cloud 9",
+   "genre": "theatre",
+   "space": "Lyttelton Theatre",
+   "people": [],
+   "description": "What happens when identity, power and desire collide across time? Caryl Churchill’s daring classic is reimagined by Dominic Cooke in a bold new production.",
+   "image": "https://images.nationaltheatre.org.uk/uploads/2026/05/Cloud-9-National-Theatre-1500x1500-1.jpg?resize=900%2C900&gravity",
+   "url": "https://www.nationaltheatre.org.uk/productions/cloud-9/",
+   "performances": [],
+   "runStart": "2026-12-30",
+   "runEnd": "2027-01-13",
+   "tags": [],
+   "manual": true
+  },
+  {
+   "id": "national-theatre--the-jungle-book",
+   "venueId": "national-theatre",
+   "title": "The Jungle Book",
+   "genre": "theatre",
+   "space": "Olivier Theatre",
+   "people": [],
+   "description": "This autumn, the beloved tale is reimagined and this thrilling new adaptation brings the jungle roaring to life on the Olivier stage.",
+   "image": "https://images.nationaltheatre.org.uk/uploads/2026/03/The-Jungle-Book-National-Theatre-2000x2000-1.jpg?resize=900%2C900&gravity",
+   "url": "https://www.nationaltheatre.org.uk/productions/the-jungle-book/",
+   "performances": [],
+   "runStart": "2026-12-30",
+   "runEnd": "2027-02-06",
+   "tags": [],
+   "manual": true
+  },
+  {
+   "id": "national-theatre--the-rise-and-fall-of-little-voice",
+   "venueId": "national-theatre",
+   "title": "The Rise and Fall of Little Voice",
+   "genre": "theatre",
+   "space": "Dorfman Theatre",
+   "people": [],
+   "description": "Jim Cartwright’s modern classic returns in a major new production featuring Francesca Mills (Silent Witness), directed by Robert Hastie (Standing at the Sky’s Edge).",
+   "image": "https://images.nationaltheatre.org.uk/uploads/2026/08/The-Rise-and-Fall-of-Little-Voice-National-Theatre-aw2-1500x1500-1.jpg?resize=900%2C900&gravity",
+   "url": "https://www.nationaltheatre.org.uk/productions/the-rise-and-fall-of-little-voice/",
+   "performances": [],
+   "runStart": "2026-12-30",
+   "runEnd": "2027-01-23",
+   "tags": [],
+   "manual": true
   },
   {
    "id": "wigmore-hall--202612301930",
@@ -931,6 +838,22 @@
    "runEnd": "2026-12-30",
    "priceMin": 18,
    "priceMax": 40,
+   "tags": [],
+   "manual": true
+  },
+  {
+   "id": "young-vic--eurotrash",
+   "venueId": "young-vic",
+   "title": "Eurotrash",
+   "genre": "theatre",
+   "space": "Main House",
+   "people": [],
+   "description": "",
+   "image": "https://www.youngvic.org/images/Dx4Ky97yi1EoBJCUnx2JH4z-wbk=/153/fill-1560x1200/EC_YoungVic_Eurotrash_PressImages_A5Landscape.jpg",
+   "url": "https://www.youngvic.org/whats-on/eurotrash/",
+   "performances": [],
+   "runStart": "2026-12-30",
+   "runEnd": "2027-01-09",
    "tags": [],
    "manual": true
   },
@@ -2724,37 +2647,6 @@
    "manual": true
   },
   {
-   "id": "cadogan-hall--royal-philharmonic-orchestra-2026-27-vasily-petrenko-conducts-beethoven-5",
-   "venueId": "cadogan-hall",
-   "title": "Royal Philharmonic Orchestra",
-   "subtitle": "Vasily Petrenko conducts Beethoven 5",
-   "genre": "classical",
-   "company": "Royal Philharmonic Orchestra",
-   "people": [
-    "Rimskaya-Korsakova",
-    "Prokofiev",
-    "Beethoven",
-    "Vasily Petrenko",
-    "Jan Lisiecki"
-   ],
-   "description": "Beethoven’s Fifth: Vasily Petrenko and the RPO play the classic to end all classics. ‘Thus fate knocks at the door’: even if you’ve never heard a Beethoven symphony, you’ll know the shattering four notes that open his Fifth. But if that’s all you know, you’re in for the ride of your life, as Vasily Petrenko conducts the symphony that redefined classical music – a white-knuckle ride from despair to triumph, told in music so powerful that it left Beethoven’s contemporaries gasping for breath.",
-   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/04/270120_RPO.jpg",
-   "url": "https://cadoganhall.com/whats-on/royal-philharmonic-orchestra-2026-27-vasily-petrenko-conducts-beethoven-5/",
-   "performances": [
-    {
-     "start": "2027-01-20T19:30:00+00:00"
-    }
-   ],
-   "runStart": "2027-01-20",
-   "runEnd": "2027-01-20",
-   "priceMin": 24.5,
-   "priceMax": 64.5,
-   "durationMins": 130,
-   "tags": [
-    "premiere"
-   ]
-  },
-  {
    "id": "sadlers-wells--martha-graham-dance-programme-a",
    "venueId": "sadlers-wells",
    "title": "Inner Landscape - Programme A",
@@ -2819,6 +2711,37 @@
    "runEnd": "2027-01-23",
    "priceMin": 15,
    "tags": []
+  },
+  {
+   "id": "cadogan-hall--royal-philharmonic-orchestra-2026-27-vasily-petrenko-conducts-beethoven-5",
+   "venueId": "cadogan-hall",
+   "title": "Royal Philharmonic Orchestra",
+   "subtitle": "Vasily Petrenko conducts Beethoven 5",
+   "genre": "classical",
+   "company": "Royal Philharmonic Orchestra",
+   "people": [
+    "Rimskaya-Korsakova",
+    "Prokofiev",
+    "Beethoven",
+    "Vasily Petrenko",
+    "Jan Lisiecki"
+   ],
+   "description": "Beethoven’s Fifth: Vasily Petrenko and the RPO play the classic to end all classics. ‘Thus fate knocks at the door’: even if you’ve never heard a Beethoven symphony, you’ll know the shattering four notes that open his Fifth. But if that’s all you know, you’re in for the ride of your life, as Vasily Petrenko conducts the symphony that redefined classical music – a white-knuckle ride from despair to triumph, told in music so powerful that it left Beethoven’s contemporaries gasping for breath.",
+   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/04/270120_RPO.jpg",
+   "url": "https://cadoganhall.com/whats-on/royal-philharmonic-orchestra-2026-27-vasily-petrenko-conducts-beethoven-5/",
+   "performances": [
+    {
+     "start": "2027-01-20T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-01-20",
+   "runEnd": "2027-01-20",
+   "priceMin": 24.5,
+   "priceMax": 64.5,
+   "durationMins": 130,
+   "tags": [
+    "premiere"
+   ]
   },
   {
    "id": "southbank--lpo-sibeliuss-first",
@@ -3599,6 +3522,27 @@
    ]
   },
   {
+   "id": "sadlers-wells--threshold",
+   "venueId": "sadlers-wells",
+   "title": "THRESHOLD",
+   "subtitle": "Threshold is a new platform for young emerging Hip Hop Dance Theatre Choreographers.",
+   "genre": "dance",
+   "space": "Lilian Baylis Studio",
+   "people": [],
+   "description": "The programme brings together 9 artists and their individual works for an evening showcasing the breadth, creativity and individuality of hip-hop theatre.",
+   "image": "https://images.sadlerswells.com/uploads/2026/11/THRESHOLD-PROMO-scaled.jpg?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/threshold/",
+   "performances": [
+    {
+     "start": "2027-01-27T19:15:00+00:00"
+    }
+   ],
+   "runStart": "2027-01-27",
+   "runEnd": "2027-01-27",
+   "priceMin": 20,
+   "tags": []
+  },
+  {
    "id": "cadogan-hall--the-mozartists-the-truth-about-love",
    "venueId": "cadogan-hall",
    "title": "The Mozartists: The Truth about Love",
@@ -3628,27 +3572,6 @@
    "priceMin": 22.5,
    "priceMax": 64.5,
    "durationMins": 120,
-   "tags": []
-  },
-  {
-   "id": "sadlers-wells--threshold",
-   "venueId": "sadlers-wells",
-   "title": "THRESHOLD",
-   "subtitle": "Threshold is a new platform for young emerging Hip Hop Dance Theatre Choreographers.",
-   "genre": "dance",
-   "space": "Lilian Baylis Studio",
-   "people": [],
-   "description": "The programme brings together 9 artists and their individual works for an evening showcasing the breadth, creativity and individuality of hip-hop theatre.",
-   "image": "https://images.sadlerswells.com/uploads/2026/11/THRESHOLD-PROMO-scaled.jpg?resize=960%2C960",
-   "url": "https://www.sadlerswells.com/whats-on/threshold/",
-   "performances": [
-    {
-     "start": "2027-01-27T19:15:00+00:00"
-    }
-   ],
-   "runStart": "2027-01-27",
-   "runEnd": "2027-01-27",
-   "priceMin": 20,
    "tags": []
   },
   {
@@ -4269,35 +4192,6 @@
    "manual": true
   },
   {
-   "id": "cadogan-hall--choral-at-cadogan-2026-27-voces8-lets-fly-away",
-   "venueId": "cadogan-hall",
-   "title": "VOCES8",
-   "subtitle": "Let’s Fly Away",
-   "genre": "classical",
-   "people": [
-    "Byrd",
-    "Mendelssohn",
-    "Arvo Pärt",
-    "Nat ‘King’ Cole (arr. Clements)",
-    "VOCES8"
-   ],
-   "description": "The ever-versatile and always entertaining vocal ensemble VOCES8 celebrates the extraordinary breadth and variety of the human voice. Taking its title from the final invitation of ‘Come Fly with Me’, made famous by Frank Sinatra, Let’s Fly Away is an exhilarating ride. Spanning over five centuries of music, the programme moves freely between sacred polyphony and jazz standards, romantic choral writing and contemporary song, folk tunes and pop classics.",
-   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/07/270202_VOCES8.jpg",
-   "url": "https://cadoganhall.com/whats-on/choral-at-cadogan-2026-27-voces8-lets-fly-away/",
-   "performances": [
-    {
-     "start": "2027-02-02T19:30:00+00:00"
-    }
-   ],
-   "runStart": "2027-02-02",
-   "runEnd": "2027-02-02",
-   "priceMin": 22.5,
-   "priceMax": 22.5,
-   "tags": [
-    "premiere"
-   ]
-  },
-  {
    "id": "sadlers-wells--shimmering-production-islands",
    "venueId": "sadlers-wells",
    "title": "Islands",
@@ -4346,6 +4240,35 @@
    "runEnd": "2027-02-03",
    "priceMin": 15,
    "tags": []
+  },
+  {
+   "id": "cadogan-hall--choral-at-cadogan-2026-27-voces8-lets-fly-away",
+   "venueId": "cadogan-hall",
+   "title": "VOCES8",
+   "subtitle": "Let’s Fly Away",
+   "genre": "classical",
+   "people": [
+    "Byrd",
+    "Mendelssohn",
+    "Arvo Pärt",
+    "Nat ‘King’ Cole (arr. Clements)",
+    "VOCES8"
+   ],
+   "description": "The ever-versatile and always entertaining vocal ensemble VOCES8 celebrates the extraordinary breadth and variety of the human voice. Taking its title from the final invitation of ‘Come Fly with Me’, made famous by Frank Sinatra, Let’s Fly Away is an exhilarating ride. Spanning over five centuries of music, the programme moves freely between sacred polyphony and jazz standards, romantic choral writing and contemporary song, folk tunes and pop classics.",
+   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/07/270202_VOCES8.jpg",
+   "url": "https://cadoganhall.com/whats-on/choral-at-cadogan-2026-27-voces8-lets-fly-away/",
+   "performances": [
+    {
+     "start": "2027-02-02T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-02",
+   "runEnd": "2027-02-02",
+   "priceMin": 22.5,
+   "priceMax": 22.5,
+   "tags": [
+    "premiere"
+   ]
   },
   {
    "id": "wigmore-hall--202702021300",
@@ -5465,34 +5388,6 @@
    "tags": []
   },
   {
-   "id": "cadogan-hall--zios-2026-27-strasbourg-philharmonic",
-   "venueId": "cadogan-hall",
-   "title": "Strasbourg Philharmonic Orchestra",
-   "subtitle": "with Maria Ioudenitch, violin",
-   "genre": "classical",
-   "company": "Strasbourg Philharmonic Orchestra",
-   "people": [
-    "Saint-Saëns",
-    "Prokofiev",
-    "Rachmaninov",
-    "Aziz Shokhakimov",
-    "Maria Ioudenitch"
-   ],
-   "description": "Rachmaninov’s Symphony wears its heart on its sleeve. It simply flies by, each unforgettable melody seemingly lovelier than the last. It’s an hour-long slice of unabashed Romanticism that grabs your attention from the ominous opening bars to its thunderous conclusion. There are darker undercurrents in this stream of inspiration, though, as Rachmaninov’s obsession with the Gregorian funeral chant, the Dies irae, sometimes bubbles to the surface.",
-   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/04/270211_ZIOS_Ioudenitch.jpg",
-   "url": "https://cadoganhall.com/whats-on/zios-2026-27-strasbourg-philharmonic/",
-   "performances": [
-    {
-     "start": "2027-02-11T19:30:00+00:00"
-    }
-   ],
-   "runStart": "2027-02-11",
-   "runEnd": "2027-02-11",
-   "priceMin": 22.5,
-   "priceMax": 22.5,
-   "tags": []
-  },
-  {
    "id": "sadlers-wells--pina-bausch-palermo-palermo",
    "venueId": "sadlers-wells",
    "title": "Palermo Palermo",
@@ -5540,6 +5435,34 @@
    "tags": [
     "audio-described"
    ]
+  },
+  {
+   "id": "cadogan-hall--zios-2026-27-strasbourg-philharmonic",
+   "venueId": "cadogan-hall",
+   "title": "Strasbourg Philharmonic Orchestra",
+   "subtitle": "with Maria Ioudenitch, violin",
+   "genre": "classical",
+   "company": "Strasbourg Philharmonic Orchestra",
+   "people": [
+    "Saint-Saëns",
+    "Prokofiev",
+    "Rachmaninov",
+    "Aziz Shokhakimov",
+    "Maria Ioudenitch"
+   ],
+   "description": "Rachmaninov’s Symphony wears its heart on its sleeve. It simply flies by, each unforgettable melody seemingly lovelier than the last. It’s an hour-long slice of unabashed Romanticism that grabs your attention from the ominous opening bars to its thunderous conclusion. There are darker undercurrents in this stream of inspiration, though, as Rachmaninov’s obsession with the Gregorian funeral chant, the Dies irae, sometimes bubbles to the surface.",
+   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/04/270211_ZIOS_Ioudenitch.jpg",
+   "url": "https://cadoganhall.com/whats-on/zios-2026-27-strasbourg-philharmonic/",
+   "performances": [
+    {
+     "start": "2027-02-11T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-11",
+   "runEnd": "2027-02-11",
+   "priceMin": 22.5,
+   "priceMax": 22.5,
+   "tags": []
   },
   {
    "id": "southbank--phil-steve-reich-at-90",
@@ -5974,6 +5897,28 @@
    "runEnd": "2027-02-25",
    "priceMin": 15,
    "durationMins": 155,
+   "tags": []
+  },
+  {
+   "id": "sadlers-wells--kandyan-pahim-path",
+   "venueId": "sadlers-wells",
+   "title": "Pahim Path 2027",
+   "subtitle": "Kandyan Dancers Company",
+   "genre": "dance",
+   "space": "Lilian Baylis Studio",
+   "company": "Kandyan Dancers Company",
+   "people": [],
+   "description": "Marking a historic milestone for Sri Lankan dance in the UK, Dilini Seneviratne’s Kandyan Dancers Company presents Pahim Path 2027, bringing the traditional Kandyan dance graduation ceremony to Sadler’s Wells for the first time. Rooted in centuries-old traditions, the Pahim Path ceremony marks an important milestone in a dancer’s journey, recognising years of dedicated training, discipline and commitment to the art form.",
+   "image": "https://images.sadlerswells.com/uploads/2026/12/kandyan-dancers-guest.jpg?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/kandyan-pahim-path/",
+   "performances": [
+    {
+     "start": "2027-02-13T17:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-13",
+   "runEnd": "2027-02-13",
+   "priceMin": 12,
    "tags": []
   },
   {
@@ -7459,34 +7404,6 @@
    "manual": true
   },
   {
-   "id": "cadogan-hall--royal-philharmonic-orchestra-2026-27-beethoven-and-dvorak",
-   "venueId": "cadogan-hall",
-   "title": "Royal Philharmonic Orchestra",
-   "subtitle": "Beethoven and Dvořák",
-   "genre": "classical",
-   "company": "Royal Philharmonic Orchestra",
-   "people": [
-    "Beethoven",
-    "Smetana",
-    "Dvořák",
-    "Sunwook Kim"
-   ],
-   "description": "Pure sonic sunshine, as the inimitable Sunwook Kim conducts (and plays) Beethoven. Enjoy Dvořák’s ‘New World’ Symphony? Now discover his symphony from the old world! Dvořák simply couldn’t stop writing good tunes, and his Eighth Symphony begins with a hymn and ends with an all-out knees-up. In between, you’ll hear birdsong, thunder, village bands and graceful waltzes: this is folk music turned to symphonic gold, and it’s the perfect complement to Smetana’s joyous comedy overture.",
-   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/04/270225_RPO.jpg",
-   "url": "https://cadoganhall.com/whats-on/royal-philharmonic-orchestra-2026-27-beethoven-and-dvorak/",
-   "performances": [
-    {
-     "start": "2027-02-25T19:30:00+00:00"
-    }
-   ],
-   "runStart": "2027-02-25",
-   "runEnd": "2027-02-25",
-   "priceMin": 24.5,
-   "priceMax": 64.5,
-   "durationMins": 130,
-   "tags": []
-  },
-  {
    "id": "sadlers-wells--sao-paulo-dance-company-brazilian-perspectives",
    "venueId": "sadlers-wells",
    "title": "Brazilian Perspectives",
@@ -7517,6 +7434,34 @@
    "tags": [
     "audio-described"
    ]
+  },
+  {
+   "id": "cadogan-hall--royal-philharmonic-orchestra-2026-27-beethoven-and-dvorak",
+   "venueId": "cadogan-hall",
+   "title": "Royal Philharmonic Orchestra",
+   "subtitle": "Beethoven and Dvořák",
+   "genre": "classical",
+   "company": "Royal Philharmonic Orchestra",
+   "people": [
+    "Beethoven",
+    "Smetana",
+    "Dvořák",
+    "Sunwook Kim"
+   ],
+   "description": "Pure sonic sunshine, as the inimitable Sunwook Kim conducts (and plays) Beethoven. Enjoy Dvořák’s ‘New World’ Symphony? Now discover his symphony from the old world! Dvořák simply couldn’t stop writing good tunes, and his Eighth Symphony begins with a hymn and ends with an all-out knees-up. In between, you’ll hear birdsong, thunder, village bands and graceful waltzes: this is folk music turned to symphonic gold, and it’s the perfect complement to Smetana’s joyous comedy overture.",
+   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/04/270225_RPO.jpg",
+   "url": "https://cadoganhall.com/whats-on/royal-philharmonic-orchestra-2026-27-beethoven-and-dvorak/",
+   "performances": [
+    {
+     "start": "2027-02-25T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-02-25",
+   "runEnd": "2027-02-25",
+   "priceMin": 24.5,
+   "priceMax": 64.5,
+   "durationMins": 130,
+   "tags": []
   },
   {
    "id": "cockpit--1984",
@@ -7787,7 +7732,7 @@
    ],
    "description": "Quatuor Diotima returns to the Hall with music by two musical visionaries, Beethoven and Ligeti. Get ready to give your ears a workout – the kind that leaves you glowing and energised.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/quatuor-diotima-2023-%40michel_nguyen_photographe-4-980x653.jpg.avif?itok=YYDBd9kT",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/quatuor-diotima-perform-beethoven-and-ligeti",
+   "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/quatuor-diotima-perform-beethoven-and-ligeti",
    "performances": [
     {
      "start": "2027-02-27T19:30:00+00:00"
@@ -8231,7 +8176,7 @@
    ],
    "description": "Obsession, in all its enveloping and all-encompassing forms, is explored by La Tempête in this towering performance of light, music and movement. La Tempête and its founder Simon-Pierre Bestion are a vocal and instrumental ensemble driven to explore highly personal and deeply committed works.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/OBSESSION_%28c%29%20Fran%C3%A7ois%20le%20Guen%204.jpg.avif?itok=63s5nVqy",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/compagnie-la-tempete-obsession",
+   "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/compagnie-la-tempete-obsession",
    "performances": [
     {
      "start": "2027-03-03T19:30:00+00:00"
@@ -9309,7 +9254,7 @@
    ],
    "description": "The Boston Symphony Orchestra’s residency pairs two giants who changed the course of classical music: Beethoven and Stravinsky. Superstar Lang Lang kicks off with Beethoven’s First Piano Concerto.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Lang%20Lang%20%C2%A9Sonja%20Mueller%203_0.jpg.avif?itok=ubN8iDeZ",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/boston-symphony-orchestra-beethoven-piano-concerto-no-1-p",
+   "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/boston-symphony-orchestra-beethoven-piano-concerto-no-1-p",
    "performances": [
     {
      "start": "2027-03-11T19:30:00+00:00"
@@ -9418,7 +9363,7 @@
    ],
    "description": "Lang Lang, the Boston Symphony Orchestra and their Music Director Andris Nelsons team up for the second night of their residency pairing masterpieces by Beethoven and Stravinsky. Beethoven was just 17 when he began work on his first piano concerto – published as No 2.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Andris%20Nelsons%20%26%20BSO%20%C2%A9%20Robert%20Torres.jpg.avif?itok=_rbRyuDw",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/boston-symphony-orchestra-beethoven-piano-concerto-no-2-f",
+   "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/boston-symphony-orchestra-beethoven-piano-concerto-no-2-f",
    "performances": [
     {
      "start": "2027-03-12T19:30:00+00:00"
@@ -9487,7 +9432,7 @@
    ],
    "description": "The Boston Symphony Orchestra’s residency reaches its climax with Beethoven’s best-loved symphony and Stravinsky’s electrifying Rite of Spring. ‘Relaxing classics’ this most definitely is not.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Andris%20Nelsons%20%26%20BSO%20%C2%A9%20Robert%20Torres.jpeg.avif?itok=LGUX7KzD",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/boston-symphony-orchestra-beethoven-the-rite-of-spring",
+   "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/boston-symphony-orchestra-beethoven-the-rite-of-spring",
    "performances": [
     {
      "start": "2027-03-13T19:30:00+00:00"
@@ -9866,7 +9811,7 @@
    ],
    "description": "Pure, sweet, serene, hear a radiant blend of unaccompanied voices rise in song. VOCES8 combines with its Foundation Choir to share its heavenly sound in music exploring prayer.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/VOCES8%20%26%20VOCES8%20Scholars%20photo%20credit%20Andrew%20Wilkinson.jpg.avif?itok=ECcN6o8U",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/the-voces8-foundation-choir-hear-my-prayer",
+   "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/the-voces8-foundation-choir-hear-my-prayer",
    "performances": [
     {
      "start": "2027-03-16T19:30:00+00:00"
@@ -9927,6 +9872,34 @@
    "manual": true
   },
   {
+   "id": "sadlers-wells--boris-charmatz-muette",
+   "venueId": "sadlers-wells",
+   "title": "Muette",
+   "subtitle": "Boris Charmatz | Terrain",
+   "genre": "dance",
+   "space": "Lilian Baylis Studio",
+   "company": "Boris Charmatz | Terrain",
+   "people": [],
+   "description": "Following SOMNOLE – a whistled solo balanced on the tip of his lips – Boris Charmatz continues his exploration of breath, silence and movement in Muette. In this stripped-back solo, the body expresses what words cannot. Charmatz’s face and skin reveal a flow of emotions as he responds to the shocks and uncertainties of the world around him. Unable to speak, he creates a dance held at the edge of breath: fragile, tense and full of feeling.",
+   "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Terrain_BorisCharmatz_Muette--Laurent-Philippe_05.jpg?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/boris-charmatz-muette/",
+   "performances": [
+    {
+     "start": "2027-03-17T20:00:00+00:00"
+    },
+    {
+     "start": "2027-03-18T20:00:00+00:00"
+    },
+    {
+     "start": "2027-03-19T20:00:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-17",
+   "runEnd": "2027-03-19",
+   "priceMin": 18,
+   "tags": []
+  },
+  {
    "id": "cadogan-hall--young-musicians-symphony-orchestra-with-zvjezdan-vojvodic",
    "venueId": "cadogan-hall",
    "title": "Young Musicians Symphony Orchestra",
@@ -9953,34 +9926,6 @@
    "priceMin": 4.5,
    "priceMax": 19.5,
    "durationMins": 120,
-   "tags": []
-  },
-  {
-   "id": "sadlers-wells--boris-charmatz-muette",
-   "venueId": "sadlers-wells",
-   "title": "Muette",
-   "subtitle": "Boris Charmatz | Terrain",
-   "genre": "dance",
-   "space": "Lilian Baylis Studio",
-   "company": "Boris Charmatz | Terrain",
-   "people": [],
-   "description": "Following SOMNOLE – a whistled solo balanced on the tip of his lips – Boris Charmatz continues his exploration of breath, silence and movement in Muette. In this stripped-back solo, the body expresses what words cannot. Charmatz’s face and skin reveal a flow of emotions as he responds to the shocks and uncertainties of the world around him. Unable to speak, he creates a dance held at the edge of breath: fragile, tense and full of feeling.",
-   "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Terrain_BorisCharmatz_Muette--Laurent-Philippe_05.jpg?resize=960%2C960",
-   "url": "https://www.sadlerswells.com/whats-on/boris-charmatz-muette/",
-   "performances": [
-    {
-     "start": "2027-03-17T20:00:00+00:00"
-    },
-    {
-     "start": "2027-03-18T20:00:00+00:00"
-    },
-    {
-     "start": "2027-03-19T20:00:00+00:00"
-    }
-   ],
-   "runStart": "2027-03-17",
-   "runEnd": "2027-03-19",
-   "priceMin": 18,
    "tags": []
   },
   {
@@ -10089,36 +10034,6 @@
    "manual": true
   },
   {
-   "id": "cadogan-hall--song-of-the-golden-flower-a-secular-spiritual-oratorio",
-   "venueId": "cadogan-hall",
-   "title": "Song of the Golden Flower",
-   "subtitle": "A Secular-Spiritual Oratorio",
-   "genre": "classical",
-   "company": "North Sea Voices and Orchestra",
-   "people": [
-    "Susannah Self",
-    "Nadine Benjamin MBE",
-    "Alex Jones",
-    "Ely Collegium Guest choirs"
-   ],
-   "description": "A profoundly moving major new work by Susannah Self, who is fast emerging as one of the most accomplished composers of choral music in the UK. Her beautiful and accessible music has been enjoyed by audiences over many years, earning rapturous reviews. Drawing from many sources, this full-length oratorio unifies them with a simplicity and directness which is uplifting and inspiring.",
-   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/10/270319_Susannah_Self.jpg",
-   "url": "https://cadoganhall.com/whats-on/song-of-the-golden-flower-a-secular-spiritual-oratorio/",
-   "performances": [
-    {
-     "start": "2027-03-18T19:30:00+00:00"
-    }
-   ],
-   "runStart": "2027-03-18",
-   "runEnd": "2027-03-18",
-   "priceMin": 20.5,
-   "priceMax": 20.5,
-   "durationMins": 100,
-   "tags": [
-    "premiere"
-   ]
-  },
-  {
    "id": "sadlers-wells--big-live-the-great-gatsby",
    "venueId": "sadlers-wells",
    "title": "The Great Gatsby",
@@ -10196,6 +10111,36 @@
    "runEnd": "2027-04-03",
    "priceMin": 15,
    "tags": []
+  },
+  {
+   "id": "cadogan-hall--song-of-the-golden-flower-a-secular-spiritual-oratorio",
+   "venueId": "cadogan-hall",
+   "title": "Song of the Golden Flower",
+   "subtitle": "A Secular-Spiritual Oratorio",
+   "genre": "classical",
+   "company": "North Sea Voices and Orchestra",
+   "people": [
+    "Susannah Self",
+    "Nadine Benjamin MBE",
+    "Alex Jones",
+    "Ely Collegium Guest choirs"
+   ],
+   "description": "A profoundly moving major new work by Susannah Self, who is fast emerging as one of the most accomplished composers of choral music in the UK. Her beautiful and accessible music has been enjoyed by audiences over many years, earning rapturous reviews. Drawing from many sources, this full-length oratorio unifies them with a simplicity and directness which is uplifting and inspiring.",
+   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/10/270319_Susannah_Self.jpg",
+   "url": "https://cadoganhall.com/whats-on/song-of-the-golden-flower-a-secular-spiritual-oratorio/",
+   "performances": [
+    {
+     "start": "2027-03-18T19:30:00+00:00"
+    }
+   ],
+   "runStart": "2027-03-18",
+   "runEnd": "2027-03-18",
+   "priceMin": 20.5,
+   "priceMax": 20.5,
+   "durationMins": 100,
+   "tags": [
+    "premiere"
+   ]
   },
   {
    "id": "southbank--phil-beethoven-6-and-tippetts-rose-lake",
@@ -11957,34 +11902,6 @@
    "manual": true
   },
   {
-   "id": "cadogan-hall--choral-at-cadogan-2026-27-the-sixteen-and-britten-sinfonia-james-macmillan-staba",
-   "venueId": "cadogan-hall",
-   "title": "The Sixteen & Britten Sinfonia",
-   "subtitle": "MacMillan Stabat Mater",
-   "genre": "classical",
-   "company": "The Sixteen",
-   "people": [
-    "Palestrina",
-    "Shostakovich",
-    "Sir James MacMillan",
-    "Britten Sinfonia",
-    "Harry Christophers"
-   ],
-   "description": "An emotionally charged Eastertide sequence, culminating in searingly direct and affecting work of our times – an instant 21st-century classic. Sir James MacMillan eloquently captures the intensity of Mary’s sorrow at the death of her son, a grief both personal and universal, recognisable to hundreds of thousands of parents around the world in troubled times of migration and war.",
-   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/07/270401_the_sixteen.jpg",
-   "url": "https://cadoganhall.com/whats-on/choral-at-cadogan-2026-27-the-sixteen-and-britten-sinfonia-james-macmillan-stabat-mater/",
-   "performances": [
-    {
-     "start": "2027-04-01T19:30:00+01:00"
-    }
-   ],
-   "runStart": "2027-04-01",
-   "runEnd": "2027-04-01",
-   "priceMin": 26.5,
-   "priceMax": 26.5,
-   "tags": []
-  },
-  {
    "id": "sadlers-wells--enb-my-first-ballet-cinderella",
    "venueId": "sadlers-wells",
    "title": "My First Ballet: Cinderella",
@@ -12081,6 +11998,34 @@
     "audio-described",
     "family"
    ]
+  },
+  {
+   "id": "cadogan-hall--choral-at-cadogan-2026-27-the-sixteen-and-britten-sinfonia-james-macmillan-staba",
+   "venueId": "cadogan-hall",
+   "title": "The Sixteen & Britten Sinfonia",
+   "subtitle": "MacMillan Stabat Mater",
+   "genre": "classical",
+   "company": "The Sixteen",
+   "people": [
+    "Palestrina",
+    "Shostakovich",
+    "Sir James MacMillan",
+    "Britten Sinfonia",
+    "Harry Christophers"
+   ],
+   "description": "An emotionally charged Eastertide sequence, culminating in searingly direct and affecting work of our times – an instant 21st-century classic. Sir James MacMillan eloquently captures the intensity of Mary’s sorrow at the death of her son, a grief both personal and universal, recognisable to hundreds of thousands of parents around the world in troubled times of migration and war.",
+   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/07/270401_the_sixteen.jpg",
+   "url": "https://cadoganhall.com/whats-on/choral-at-cadogan-2026-27-the-sixteen-and-britten-sinfonia-james-macmillan-stabat-mater/",
+   "performances": [
+    {
+     "start": "2027-04-01T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-01",
+   "runEnd": "2027-04-01",
+   "priceMin": 26.5,
+   "priceMax": 26.5,
+   "tags": []
   },
   {
    "id": "southbank--phil-sibelius-lemminkainen-with-santtu-matias-rouvali",
@@ -12463,7 +12408,7 @@
    ],
    "description": "A dream team assembles for a two-night residency featuring Rachmaninoff and Smetana’s greatest hits - a highlight of London’s cultural calendar. When pianist Seong-Jin Cho first played with the Czech Philharmonic, Gramophone’s Orchestra of the Year in 2024, he says ‘they instantly became one of my favourite orchestras in the world’. He joins them for their third Barbican residency, playing Rachmaninoff’s gorgeous Second Piano Concerto, full of memorable tunes and heart-on-sleeve emotion.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-04/Semyon%20Bychkov%20with%20Czech%20Philharmonic%20%28c%29%20Marco%20Borggreve%2010.jpg.avif?itok=cTMF80P6",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/czech-philharmonic-bartered-bride-rachmaninoff-concerto-2",
+   "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/czech-philharmonic-bartered-bride-rachmaninoff-concerto-2",
    "performances": [
     {
      "start": "2027-04-05T19:30:00+01:00"
@@ -12646,7 +12591,7 @@
    ],
    "description": "The second evening of the Czech Philharmonic’s residency is brimming with blockbuster tunes that will stir your soul whether it’s your first experience of live orchestral music or your 500th. ‘What I try to do when writing down my music is to make it say simply and directly that which is in my heart when I am composing’, said Rachmaninoff.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Seong-Jin%20Cho%205%20%28c%29%20Christopher%20Koestlin%20%26%20DG.jpg.avif?itok=RdyfY43Q",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/czech-philharmonic-vltava-rachmaninoffs-paganini",
+   "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/czech-philharmonic-vltava-rachmaninoffs-paganini",
    "performances": [
     {
      "start": "2027-04-06T19:30:00+01:00"
@@ -14019,7 +13964,7 @@
    ],
    "description": "Enter the elegant world of French Baroque opera with a mythic drama of impossible love, presented by the effervescent Les Talens Lyriques led by Christophe Rousset. Hippolyte et Aricie was Rameau’s first opera, premiered when he was 50 years old.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/DSC5638-scaled.jpg.avif?itok=qFyrtrlZ",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/les-talens-lyriques-rameaus-hippolyte-et-aricie",
+   "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/les-talens-lyriques-rameaus-hippolyte-et-aricie",
    "performances": [
     {
      "start": "2027-04-19T19:00:00+01:00"
@@ -14193,35 +14138,6 @@
    "manual": true
   },
   {
-   "id": "cadogan-hall--english-chamber-orchestra-mozart-arnold-and-gipps",
-   "venueId": "cadogan-hall",
-   "title": "English Chamber Orchestra",
-   "subtitle": "Mozart, Arnold & Gipps",
-   "genre": "classical",
-   "company": "English Chamber Orchestra",
-   "people": [
-    "Arnold",
-    "Mozart",
-    "Gipps",
-    "Roberto Forés Veses",
-    "Alon Kariv"
-   ],
-   "description": "Mozart’s timeless genius in dialogue with British musical innovation. In this series of three concerts, hear works that sometimes echo, sometimes reinvent and sometimes challenge the clarity, balance and expressive freedom of the Classical era. Malcolm Arnold’s Serenade for Small Orchestra is featured in the opening concert as it brings wit, colour and character to a musical form with roots stretching back to Mozart’s own time.",
-   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/10/270421_ECO2.jpg",
-   "url": "https://cadoganhall.com/whats-on/english-chamber-orchestra-mozart-arnold-and-gipps/",
-   "performances": [
-    {
-     "start": "2027-04-21T19:30:00+01:00"
-    }
-   ],
-   "runStart": "2027-04-21",
-   "runEnd": "2027-04-21",
-   "priceMin": 4.5,
-   "priceMax": 19.5,
-   "durationMins": 110,
-   "tags": []
-  },
-  {
    "id": "sadlers-wells--kidd-pivot-crystal-pite-jonathon-young-assembly-hall-2027",
    "venueId": "sadlers-wells",
    "title": "Assembly Hall",
@@ -14254,6 +14170,35 @@
    "tags": [
     "captioned"
    ]
+  },
+  {
+   "id": "cadogan-hall--english-chamber-orchestra-mozart-arnold-and-gipps",
+   "venueId": "cadogan-hall",
+   "title": "English Chamber Orchestra",
+   "subtitle": "Mozart, Arnold & Gipps",
+   "genre": "classical",
+   "company": "English Chamber Orchestra",
+   "people": [
+    "Arnold",
+    "Mozart",
+    "Gipps",
+    "Roberto Forés Veses",
+    "Alon Kariv"
+   ],
+   "description": "Mozart’s timeless genius in dialogue with British musical innovation. In this series of three concerts, hear works that sometimes echo, sometimes reinvent and sometimes challenge the clarity, balance and expressive freedom of the Classical era. Malcolm Arnold’s Serenade for Small Orchestra is featured in the opening concert as it brings wit, colour and character to a musical form with roots stretching back to Mozart’s own time.",
+   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/10/270421_ECO2.jpg",
+   "url": "https://cadoganhall.com/whats-on/english-chamber-orchestra-mozart-arnold-and-gipps/",
+   "performances": [
+    {
+     "start": "2027-04-21T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-21",
+   "runEnd": "2027-04-21",
+   "priceMin": 4.5,
+   "priceMax": 19.5,
+   "durationMins": 110,
+   "tags": []
   },
   {
    "id": "southbank--lpo-the-sleeping-beauty",
@@ -14351,6 +14296,34 @@
    "tags": []
   },
   {
+   "id": "sadlers-wells--matsena-kabel-2027",
+   "venueId": "sadlers-wells",
+   "title": "KABEL",
+   "subtitle": "Matsena",
+   "genre": "dance",
+   "space": "Sadler's Wells East",
+   "company": "Matsena",
+   "people": [],
+   "description": "Following a successful New York run this year, Matsena returns to Sadler’s Wells East with this reimagining of Cain and Abel, the classic tale of sibling rivalry that has rippled across time. With a vivid blend of hip hop, contemporary and traditional African dance styles, seamlessly combined with text, Kabel explores primal emotions. It’s about love, joy, jealousy and rage. About bodies becoming battlefields when bonds are shattered. About violence that’s both inexplicable and inevitable.",
+   "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Kabel-Matsena--Kirsten-McTernan-2700x1080-1-scaled.jpg?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/matsena-kabel-2027/",
+   "performances": [
+    {
+     "start": "2027-04-22T19:30:00+01:00"
+    },
+    {
+     "start": "2027-04-23T19:30:00+01:00"
+    },
+    {
+     "start": "2027-04-24T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-22",
+   "runEnd": "2027-04-24",
+   "priceMin": 15,
+   "tags": []
+  },
+  {
    "id": "cadogan-hall--royal-philharmonic-orchestra-2026-27-beethoven-9",
    "venueId": "cadogan-hall",
    "title": "Royal Philharmonic Orchestra",
@@ -14380,34 +14353,6 @@
    "priceMin": 24.5,
    "priceMax": 64.5,
    "durationMins": 130,
-   "tags": []
-  },
-  {
-   "id": "sadlers-wells--matsena-kabel-2027",
-   "venueId": "sadlers-wells",
-   "title": "KABEL",
-   "subtitle": "Matsena",
-   "genre": "dance",
-   "space": "Sadler's Wells East",
-   "company": "Matsena",
-   "people": [],
-   "description": "Following a successful New York run this year, Matsena returns to Sadler’s Wells East with this reimagining of Cain and Abel, the classic tale of sibling rivalry that has rippled across time. With a vivid blend of hip hop, contemporary and traditional African dance styles, seamlessly combined with text, Kabel explores primal emotions. It’s about love, joy, jealousy and rage. About bodies becoming battlefields when bonds are shattered. About violence that’s both inexplicable and inevitable.",
-   "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Kabel-Matsena--Kirsten-McTernan-2700x1080-1-scaled.jpg?resize=960%2C960",
-   "url": "https://www.sadlerswells.com/whats-on/matsena-kabel-2027/",
-   "performances": [
-    {
-     "start": "2027-04-22T19:30:00+01:00"
-    },
-    {
-     "start": "2027-04-23T19:30:00+01:00"
-    },
-    {
-     "start": "2027-04-24T19:30:00+01:00"
-    }
-   ],
-   "runStart": "2027-04-22",
-   "runEnd": "2027-04-24",
-   "priceMin": 15,
    "tags": []
   },
   {
@@ -14453,7 +14398,7 @@
    ],
    "description": "Experience the myth of Orpheus reimagined, where Monteverdi’s music meets Indian classical music. Step into the world of Orpheus, the legendary musician whose music could move gods and mortals alike. Jasdeep Singh Degun ’s thrilling reimagining of Monteverdi’s beautiful baroque masterpiece brings music drawn from the Indian classical tradition, Performed by an international ensemble made of Indian Classical artists, Opera singers, and Opera North musicians.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-04/Orpheus%2012.jpg.avif?itok=W8TnkepB",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/jasdeep-singh-degun-x-claudio-monteverdi-orpheus",
+   "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/jasdeep-singh-degun-x-claudio-monteverdi-orpheus",
    "performances": [
     {
      "start": "2027-04-22T19:00:00+01:00"
@@ -14782,7 +14727,7 @@
    ],
    "description": "The BBC Singers present a concert of repertoire based on musical settings of the biblical texts of the Lamentations of Jeremiah. Alongside Thomas Tallis’s iconic work are contemporary by Cassandra Miller and Nico Muhly responses that reflect on grief, loss and renewal. Produced by the BBC Singers.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Blues%20with%20branding.jpg.avif?itok=fXI0qDJm",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/bbc-singers-voices-of-lament",
+   "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/bbc-singers-voices-of-lament",
    "performances": [
     {
      "start": "2027-04-25T15:00:00+01:00"
@@ -15009,32 +14954,6 @@
    "tags": []
   },
   {
-   "id": "cadogan-hall--choral-at-cadogan-2026-27-the-tallis-scholars-english-polyphony",
-   "venueId": "cadogan-hall",
-   "title": "The Tallis Scholars",
-   "subtitle": "English Polyphony",
-   "genre": "classical",
-   "company": "The Tallis Scholars",
-   "people": [
-    "Taverner",
-    "Tallis",
-    "Peter Phillips"
-   ],
-   "description": "Three composers who have formed the cornerstone of this revered choir’s repertoire for over 50 years form a dazzling portrait of English early music. “English sacred music of the 16th century has formed the backbone of everything The Tallis Scholars have done, right from the beginning,” writes Peter Phillips, their founder and conductor.",
-   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/07/270428_TallisScholars_HugoGlendinning.jpg",
-   "url": "https://cadoganhall.com/whats-on/choral-at-cadogan-2026-27-the-tallis-scholars-english-polyphony/",
-   "performances": [
-    {
-     "start": "2027-04-28T19:30:00+01:00"
-    }
-   ],
-   "runStart": "2027-04-28",
-   "runEnd": "2027-04-28",
-   "priceMin": 21.5,
-   "priceMax": 21.5,
-   "tags": []
-  },
-  {
    "id": "sadlers-wells--phoenix-dance-sincerely",
    "venueId": "sadlers-wells",
    "title": "Sincerely, The Breakfast Club",
@@ -15067,6 +14986,32 @@
    "runStart": "2027-04-28",
    "runEnd": "2027-05-01",
    "priceMin": 15,
+   "tags": []
+  },
+  {
+   "id": "cadogan-hall--choral-at-cadogan-2026-27-the-tallis-scholars-english-polyphony",
+   "venueId": "cadogan-hall",
+   "title": "The Tallis Scholars",
+   "subtitle": "English Polyphony",
+   "genre": "classical",
+   "company": "The Tallis Scholars",
+   "people": [
+    "Taverner",
+    "Tallis",
+    "Peter Phillips"
+   ],
+   "description": "Three composers who have formed the cornerstone of this revered choir’s repertoire for over 50 years form a dazzling portrait of English early music. “English sacred music of the 16th century has formed the backbone of everything The Tallis Scholars have done, right from the beginning,” writes Peter Phillips, their founder and conductor.",
+   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/07/270428_TallisScholars_HugoGlendinning.jpg",
+   "url": "https://cadoganhall.com/whats-on/choral-at-cadogan-2026-27-the-tallis-scholars-english-polyphony/",
+   "performances": [
+    {
+     "start": "2027-04-28T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-04-28",
+   "runEnd": "2027-04-28",
+   "priceMin": 21.5,
+   "priceMax": 21.5,
    "tags": []
   },
   {
@@ -16371,6 +16316,37 @@
    "manual": true
   },
   {
+   "id": "sadlers-wells--goteborgsoperans-hammer",
+   "venueId": "sadlers-wells",
+   "title": "Hammer by Alexander Ekman",
+   "subtitle": "GöteborgsOperans Danskompani",
+   "genre": "dance",
+   "space": "Sadler's Wells Theatre",
+   "company": "GöteborgsOperans Danskompani",
+   "people": [],
+   "description": "Following sold-out performances in Gothenburg and internationally, GöteborgsOperans Danskompani presents their seminal work Hammer by Alexander Ekman, a story in two-acts of what fulfilment means – and how it looks – in the modern era. Performed by a 31-piece ensemble from twenty different countries, a community lives in harmony, sharing joy as they run, play and dance. Then, enter: the modern age – and with it, surveillance.",
+   "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Hammer-by-Alexander-Eckman--Tito-Stengel-2700-x-1080-scaled.jpg?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/goteborgsoperans-hammer/",
+   "performances": [
+    {
+     "start": "2027-05-12T19:30:00+01:00"
+    },
+    {
+     "start": "2027-05-13T19:30:00+01:00"
+    },
+    {
+     "start": "2027-05-14T19:30:00+01:00"
+    },
+    {
+     "start": "2027-05-15T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-05-12",
+   "runEnd": "2027-05-15",
+   "priceMin": 15,
+   "tags": []
+  },
+  {
    "id": "cadogan-hall--grand-opera-gala-with-the-royal-philharmonic-orchestra",
    "venueId": "cadogan-hall",
    "title": "Grand Opera Gala",
@@ -16400,37 +16376,6 @@
    "priceMin": 29.5,
    "priceMax": 59.5,
    "durationMins": 140,
-   "tags": []
-  },
-  {
-   "id": "sadlers-wells--goteborgsoperans-hammer",
-   "venueId": "sadlers-wells",
-   "title": "Hammer by Alexander Ekman",
-   "subtitle": "GöteborgsOperans Danskompani",
-   "genre": "dance",
-   "space": "Sadler's Wells Theatre",
-   "company": "GöteborgsOperans Danskompani",
-   "people": [],
-   "description": "Following sold-out performances in Gothenburg and internationally, GöteborgsOperans Danskompani presents their seminal work Hammer by Alexander Ekman, a story in two-acts of what fulfilment means – and how it looks – in the modern era. Performed by a 31-piece ensemble from twenty different countries, a community lives in harmony, sharing joy as they run, play and dance. Then, enter: the modern age – and with it, surveillance.",
-   "image": "https://images.sadlerswells.com/uploads/2026/10/LEAD-IMAGE-Hammer-by-Alexander-Eckman--Tito-Stengel-2700-x-1080-scaled.jpg?resize=960%2C960",
-   "url": "https://www.sadlerswells.com/whats-on/goteborgsoperans-hammer/",
-   "performances": [
-    {
-     "start": "2027-05-12T19:30:00+01:00"
-    },
-    {
-     "start": "2027-05-13T19:30:00+01:00"
-    },
-    {
-     "start": "2027-05-14T19:30:00+01:00"
-    },
-    {
-     "start": "2027-05-15T19:30:00+01:00"
-    }
-   ],
-   "runStart": "2027-05-12",
-   "runEnd": "2027-05-15",
-   "priceMin": 15,
    "tags": []
   },
   {
@@ -18115,7 +18060,7 @@
    ],
    "description": "With his Third Symphony, Beethoven forever changed the possibilities of Western music. Hear a superstar of the piano and a phenomenal orchestra give voice to a majestic creative transformation.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Lang%20Lang%20%C2%A9Sonja%20Mueller.jpg.avif?itok=U0sgCFKP",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/gewandhausorchester-beethovens-piano-concerto",
+   "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/gewandhausorchester-beethovens-piano-concerto",
    "performances": [
     {
      "start": "2027-06-01T19:30:00+01:00"
@@ -18363,7 +18308,7 @@
    ],
    "description": "Two giants of the concert hall, the Gewandhausorchester and household-name pianist Lang Lang, perform Beethoven’s last and greatest piano concerto. With Andris Nelsons steering the Gewandhaus, you’ll be swept along on waves of glorious sound. The evening begins with the composer’s crowd-pleasing Pastoral Symphony.",
    "image": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-03/Gewandhausorchester%20Leipzig%20%C2%A9%20Jens%20Gerber.jpg.avif?itok=p1JbCPw0",
-   "url": "https://www.barbican.org.uk/whats-on/2027/event/gewandhausorchester-beethovens-symphony-no-6-concerto",
+   "url": "https://www.barbican.org.uk/index%2Ephp/whats-on/2027/event/gewandhausorchester-beethovens-symphony-no-6-concerto",
    "performances": [
     {
      "start": "2027-06-03T19:30:00+01:00"
@@ -20427,6 +20372,34 @@
    "manual": true
   },
   {
+   "id": "sadlers-wells--ewa-dziarnowska-this-resting-patience",
+   "venueId": "sadlers-wells",
+   "title": "This resting, patience",
+   "subtitle": "Ewa Dziarnowska",
+   "genre": "dance",
+   "space": "Sadler's Wells East",
+   "company": "Ewa Dziarnowska",
+   "people": [],
+   "description": "This resting, patience is part moving art installation, part dance and part somatic striptease. Created by Berlin-based Polish choreographer Ewa Dziarnowska, it is a choreographic exploration of physical desire and longing, hope and loss. Dressed in blue, Eva and collaborator Leah Marojević ebb and flow in the middle of the blue carpet-covered space while Dionne Warwick sings What the World Needs Now on repeat. Generous and attentive, they play with attraction, repetition, form, and feeling.",
+   "image": "https://images.sadlerswells.com/uploads/2026/11/LEAD-IMAGE-This-resting-patience-Ewa-Dwinowska-Spyros-Rennt-2700x1080-1-scaled_960x960_acf_cropped.jpg?resize=960%2C960",
+   "url": "https://www.sadlerswells.com/whats-on/ewa-dziarnowska-this-resting-patience/",
+   "performances": [
+    {
+     "start": "2027-06-24T19:00:00+01:00"
+    },
+    {
+     "start": "2027-06-25T19:00:00+01:00"
+    },
+    {
+     "start": "2027-06-26T16:00:00+01:00"
+    }
+   ],
+   "runStart": "2027-06-24",
+   "runEnd": "2027-06-26",
+   "priceMin": 25,
+   "tags": []
+  },
+  {
    "id": "cadogan-hall--royal-philharmonic-orchestra-2026-27-tchaikovsky-2",
    "venueId": "cadogan-hall",
    "title": "Royal Philharmonic Orchestra",
@@ -20453,34 +20426,6 @@
    "priceMin": 24.5,
    "priceMax": 64.5,
    "durationMins": 130,
-   "tags": []
-  },
-  {
-   "id": "sadlers-wells--ewa-dziarnowska-this-resting-patience",
-   "venueId": "sadlers-wells",
-   "title": "This resting, patience",
-   "subtitle": "Ewa Dziarnowska",
-   "genre": "dance",
-   "space": "Sadler's Wells East",
-   "company": "Ewa Dziarnowska",
-   "people": [],
-   "description": "This resting, patience is part moving art installation, part dance and part somatic striptease. Created by Berlin-based Polish choreographer Ewa Dziarnowska, it is a choreographic exploration of physical desire and longing, hope and loss. Dressed in blue, Eva and collaborator Leah Marojević ebb and flow in the middle of the blue carpet-covered space while Dionne Warwick sings What the World Needs Now on repeat. Generous and attentive, they play with attraction, repetition, form, and feeling.",
-   "image": "https://images.sadlerswells.com/uploads/2026/11/LEAD-IMAGE-This-resting-patience-Ewa-Dwinowska-Spyros-Rennt-2700x1080-1-scaled_960x960_acf_cropped.jpg?resize=960%2C960",
-   "url": "https://www.sadlerswells.com/whats-on/ewa-dziarnowska-this-resting-patience/",
-   "performances": [
-    {
-     "start": "2027-06-24T19:00:00+01:00"
-    },
-    {
-     "start": "2027-06-25T19:00:00+01:00"
-    },
-    {
-     "start": "2027-06-26T16:00:00+01:00"
-    }
-   ],
-   "runStart": "2027-06-24",
-   "runEnd": "2027-06-26",
-   "priceMin": 25,
    "tags": []
   },
   {
@@ -22790,33 +22735,6 @@
    "tags": []
   },
   {
-   "id": "cadogan-hall--beethoven-200-iii-with-the-royal-philharmonic-orchestra",
-   "venueId": "cadogan-hall",
-   "title": "Beethoven 200: III",
-   "subtitle": "With the Royal Philharmonic Orchestra",
-   "genre": "classical",
-   "company": "Royal Philharmonic Orchestra",
-   "people": [
-    "Beethoven",
-    "Elizabeth Sombart",
-    "Michalis Economou"
-   ],
-   "description": "The third of four all-Beethoven concerts with the Royal Philharmonic Orchestra marking 200 years since the composer’s death. The driving rhythms of the Coriolan Overture open this concert conducted by Michalis Economou, followed by the dramatic Third Piano Concerto and the powerful, iconic Fifth Symphony. The first five bars of Beethoven’s Fifth Symphony portend something mysterious and momentous. The three short notes, one long, are often considered to represent Fate knocking at the door.",
-   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/03/270209_BEETHOVEN200.jpg",
-   "url": "https://cadoganhall.com/whats-on/beethoven-200-iii-with-the-royal-philharmonic-orchestra/",
-   "performances": [
-    {
-     "start": "2027-10-05T19:30:00+01:00"
-    }
-   ],
-   "runStart": "2027-10-05",
-   "runEnd": "2027-10-05",
-   "priceMin": 22.5,
-   "priceMax": 62.5,
-   "durationMins": 100,
-   "tags": []
-  },
-  {
    "id": "sadlers-wells--its-a-sin-rambert",
    "venueId": "sadlers-wells",
    "title": "It's a Sin",
@@ -22878,6 +22796,33 @@
     "audio-described",
     "captioned"
    ]
+  },
+  {
+   "id": "cadogan-hall--beethoven-200-iii-with-the-royal-philharmonic-orchestra",
+   "venueId": "cadogan-hall",
+   "title": "Beethoven 200: III",
+   "subtitle": "With the Royal Philharmonic Orchestra",
+   "genre": "classical",
+   "company": "Royal Philharmonic Orchestra",
+   "people": [
+    "Beethoven",
+    "Elizabeth Sombart",
+    "Michalis Economou"
+   ],
+   "description": "The third of four all-Beethoven concerts with the Royal Philharmonic Orchestra marking 200 years since the composer’s death. The driving rhythms of the Coriolan Overture open this concert conducted by Michalis Economou, followed by the dramatic Third Piano Concerto and the powerful, iconic Fifth Symphony. The first five bars of Beethoven’s Fifth Symphony portend something mysterious and momentous. The three short notes, one long, are often considered to represent Fate knocking at the door.",
+   "image": "https://assets.cadoganhall.com/wp-content/uploads/2026/03/270209_BEETHOVEN200.jpg",
+   "url": "https://cadoganhall.com/whats-on/beethoven-200-iii-with-the-royal-philharmonic-orchestra/",
+   "performances": [
+    {
+     "start": "2027-10-05T19:30:00+01:00"
+    }
+   ],
+   "runStart": "2027-10-05",
+   "runEnd": "2027-10-05",
+   "priceMin": 22.5,
+   "priceMax": 62.5,
+   "durationMins": 100,
+   "tags": []
   },
   {
    "id": "cadogan-hall--english-chamber-orchestra-mozart-berkeley-and-smyth",
