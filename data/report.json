@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:12:10.620Z",
+  "generatedAt": "2027-01-01T13:45:11.918Z",
   "report": {
     "bridge": {
       "ok": true,
@@ -7,23 +7,7 @@
       "withPerformances": 0,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 704
-    },
-    "roh": {
-      "ok": true,
-      "events": 34,
-      "withPerformances": 33,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 4977
-    },
-    "old-vic": {
-      "ok": true,
-      "events": 5,
-      "withPerformances": 0,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 5009
+      "ms": 1323
     },
     "lso-st-lukes": {
       "ok": true,
@@ -31,7 +15,23 @@
       "withPerformances": 29,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 6382
+      "ms": 5563
+    },
+    "old-vic": {
+      "ok": true,
+      "events": 5,
+      "withPerformances": 0,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 5952
+    },
+    "roh": {
+      "ok": true,
+      "events": 34,
+      "withPerformances": 33,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 6557
     },
     "almeida": {
       "ok": true,
@@ -39,39 +39,7 @@
       "withPerformances": 0,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 6547
-    },
-    "wiltons": {
-      "ok": true,
-      "events": 12,
-      "withPerformances": 12,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 13490
-    },
-    "barbican": {
-      "ok": true,
-      "events": 118,
-      "withPerformances": 117,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 14317
-    },
-    "cadogan-hall": {
-      "ok": true,
-      "events": 56,
-      "withPerformances": 56,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 16757
-    },
-    "sadlers-wells": {
-      "ok": true,
-      "events": 51,
-      "withPerformances": 50,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 17606
+      "ms": 8270
     },
     "coliseum": {
       "ok": true,
@@ -79,7 +47,15 @@
       "withPerformances": 7,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 18374
+      "ms": 11154
+    },
+    "wiltons": {
+      "ok": true,
+      "events": 12,
+      "withPerformances": 12,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 15156
     },
     "southbank": {
       "ok": true,
@@ -87,7 +63,31 @@
       "withPerformances": 48,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 24631
+      "ms": 16606
+    },
+    "barbican": {
+      "ok": true,
+      "events": 118,
+      "withPerformances": 117,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 22361
+    },
+    "sadlers-wells": {
+      "ok": true,
+      "events": 51,
+      "withPerformances": 50,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 23912
+    },
+    "cadogan-hall": {
+      "ok": true,
+      "events": 56,
+      "withPerformances": 56,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 24058
     },
     "globe": {
       "ok": true,
@@ -95,7 +95,7 @@
       "withPerformances": 7,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 81132
+      "ms": 80721
     },
     "cockpit": {
       "ok": true,
@@ -103,7 +103,7 @@
       "withPerformances": 18,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 257435
+      "ms": 266991
     },
     "manual": {
       "ok": true,
@@ -116,56 +116,56 @@
       "events": 2,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2026-12-31"
+      "newestFile": "2027-01-01"
     },
     "saved:kings-place": {
       "ok": true,
       "events": 6,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2026-12-31"
+      "newestFile": "2027-01-01"
     },
     "saved:national-theatre": {
       "ok": true,
       "events": 8,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2026-12-31"
+      "newestFile": "2027-01-01"
     },
     "saved:royal-albert-hall": {
       "ok": true,
       "events": 0,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2026-12-31"
+      "newestFile": "2027-01-01"
     },
     "saved:royal-court": {
       "ok": true,
       "events": 8,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2026-12-31"
+      "newestFile": "2027-01-01"
     },
     "saved:the-place": {
       "ok": true,
       "events": 13,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2026-12-31"
+      "newestFile": "2027-01-01"
     },
     "saved:wigmore-hall": {
       "ok": true,
-      "events": 373,
+      "events": 372,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2026-12-31"
+      "newestFile": "2027-01-01"
     },
     "saved:young-vic": {
       "ok": true,
       "events": 7,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2026-12-31"
+      "newestFile": "2027-01-01"
     }
   }
 }
