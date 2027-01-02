@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:45:11.918Z",
+  "generatedAt": "2027-01-02T12:19:43.607Z",
   "report": {
     "bridge": {
       "ok": true,
@@ -7,15 +7,7 @@
       "withPerformances": 0,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 1323
-    },
-    "lso-st-lukes": {
-      "ok": true,
-      "events": 29,
-      "withPerformances": 29,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 5563
+      "ms": 901
     },
     "old-vic": {
       "ok": true,
@@ -23,7 +15,7 @@
       "withPerformances": 0,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 5952
+      "ms": 5132
     },
     "roh": {
       "ok": true,
@@ -31,7 +23,15 @@
       "withPerformances": 33,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 6557
+      "ms": 5781
+    },
+    "lso-st-lukes": {
+      "ok": true,
+      "events": 29,
+      "withPerformances": 29,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 6821
     },
     "almeida": {
       "ok": true,
@@ -39,7 +39,7 @@
       "withPerformances": 0,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 8270
+      "ms": 7790
     },
     "coliseum": {
       "ok": true,
@@ -47,7 +47,7 @@
       "withPerformances": 7,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 11154
+      "ms": 13957
     },
     "wiltons": {
       "ok": true,
@@ -55,23 +55,15 @@
       "withPerformances": 12,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 15156
+      "ms": 14300
     },
-    "southbank": {
+    "cadogan-hall": {
       "ok": true,
-      "events": 48,
-      "withPerformances": 48,
+      "events": 55,
+      "withPerformances": 55,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 16606
-    },
-    "barbican": {
-      "ok": true,
-      "events": 118,
-      "withPerformances": 117,
-      "invalid": 0,
-      "invalidSamples": [],
-      "ms": 22361
+      "ms": 14397
     },
     "sadlers-wells": {
       "ok": true,
@@ -79,15 +71,23 @@
       "withPerformances": 50,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 23912
+      "ms": 17005
     },
-    "cadogan-hall": {
+    "barbican": {
       "ok": true,
-      "events": 56,
-      "withPerformances": 56,
+      "events": 117,
+      "withPerformances": 116,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 24058
+      "ms": 21529
+    },
+    "southbank": {
+      "ok": true,
+      "events": 48,
+      "withPerformances": 48,
+      "invalid": 0,
+      "invalidSamples": [],
+      "ms": 27980
     },
     "globe": {
       "ok": true,
@@ -95,7 +95,7 @@
       "withPerformances": 7,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 80721
+      "ms": 80486
     },
     "cockpit": {
       "ok": true,
@@ -103,7 +103,7 @@
       "withPerformances": 18,
       "invalid": 0,
       "invalidSamples": [],
-      "ms": 266991
+      "ms": 260820
     },
     "manual": {
       "ok": true,
@@ -116,56 +116,56 @@
       "events": 2,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2027-01-01"
+      "newestFile": "2027-01-02"
     },
     "saved:kings-place": {
       "ok": true,
       "events": 6,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2027-01-01"
+      "newestFile": "2027-01-02"
     },
     "saved:national-theatre": {
       "ok": true,
       "events": 8,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2027-01-01"
+      "newestFile": "2027-01-02"
     },
     "saved:royal-albert-hall": {
       "ok": true,
       "events": 0,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2027-01-01"
+      "newestFile": "2027-01-02"
     },
     "saved:royal-court": {
       "ok": true,
       "events": 8,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2027-01-01"
+      "newestFile": "2027-01-02"
     },
     "saved:the-place": {
       "ok": true,
       "events": 13,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2027-01-01"
+      "newestFile": "2027-01-02"
     },
     "saved:wigmore-hall": {
       "ok": true,
       "events": 372,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2027-01-01"
+      "newestFile": "2027-01-02"
     },
     "saved:young-vic": {
       "ok": true,
       "events": 7,
       "invalid": 0,
       "files": 1,
-      "newestFile": "2027-01-01"
+      "newestFile": "2027-01-02"
     }
   }
 }
